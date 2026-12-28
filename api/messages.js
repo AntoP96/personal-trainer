@@ -2,7 +2,8 @@ import { json, readJson, route } from '../lib/auth.js';
 import { allowed, query } from '../lib/db.js';
 import { notify, originOf } from '../lib/push.js';
 
-// Messaggi fra una persona e il suo trainer. Li leggono solo loro due: nessun ruolo, admin compreso, apre le conversazioni altrui.
+// Messaggi fra una persona e il suo trainer. Nessun ruolo, admin compreso, ha una pagina per aprire le conversazioni altrui.
+// Un admin può però reimpostare una password ed entrare come quella persona: resta scritto nel registro delle modifiche.
 // Se il trainer cambia si apre una conversazione nuova: il nuovo non vede quella precedente.
 // I messaggi durano 30 giorni: quelli più vecchi non si vedono più e si cancellano al primo invio o accesso successivo.
 const KEEP = "at > now() - interval '30 days'";
@@ -25,7 +26,7 @@ export const GET = route(async (request, me) => {
     return json({ mine: by[''] || 0, clients: Object.fromEntries(Object.entries(by).filter(([k]) => k)) });
   }
   const t = await thread(me, p.get('with'));
-  if (!t) return p.get('with') ? json({ error: 'Persona non trovata' }, 404) : json({ peer: null, rows: [], more: false });
+  if (!t) return p.get('with') ? json({ error: 'personNotFound' }, 404) : json({ peer: null, rows: [], more: false });
   const before = Number(p.get('before')) || Number.MAX_SAFE_INTEGER;
   const { rows } = await query(`SELECT id, at, from_trainer, body, seen FROM pt_msgs WHERE client_id = $1 AND trainer_id = $2 AND id < $3 AND ${KEEP} ORDER BY id DESC LIMIT 51`, [t.client, t.trainer, before]);
   const list = rows.slice(0, 50).reverse().map((r) => ({ id: Number(r.id), at: r.at, mine: r.from_trainer === t.coach, text: r.body, seen: r.seen }));
@@ -37,15 +38,15 @@ export const GET = route(async (request, me) => {
 
 export const POST = route(async (request, me) => {
   const b = await readJson(request, 16384), text = typeof b?.text === 'string' ? b.text.replaceAll('\0', '').trim() : '';
-  if (!text || text.length > 2000) return json({ error: 'Il messaggio deve avere da 1 a 2000 caratteri' }, 400);
-  if (typeof b.key !== 'string' || !/^[\w-]{8,40}$/.test(b.key) || (b.with != null && typeof b.with !== 'string')) return json({ error: 'Richiesta non valida' }, 400);
-  if (!(await allowed('m:' + me.id, 60, 10))) return json({ error: 'Troppi messaggi: riprova tra qualche minuto' }, 429);
+  if (!text || text.length > 2000) return json({ error: 'messageLength' }, 400);
+  if (typeof b.key !== 'string' || !/^[\w-]{8,40}$/.test(b.key) || (b.with != null && typeof b.with !== 'string')) return json({ error: 'invalidRequest' }, 400);
+  if (!(await allowed('m:' + me.id, 60, 10))) return json({ error: 'tooManyMessages' }, 429);
   const t = await thread(me, b.with);
-  if (!t) return json({ error: b.with ? 'Persona non trovata' : 'Non hai un trainer associato' }, 404);
+  if (!t) return json({ error: b.with ? 'personNotFound' : 'noTrainer' }, 404);
   await query(`DELETE FROM pt_msgs WHERE NOT (${KEEP})`);
   // La chiave evita i doppioni quando il telefono riprova dopo aver perso la rete
   const { rowCount } = await query('INSERT INTO pt_msgs (client_id, trainer_id, from_trainer, body, key) VALUES ($1, $2, $3, $4, $5) ON CONFLICT DO NOTHING', [t.client, t.trainer, t.coach, text, b.key]);
   // Nella notifica c'è solo chi scrive, non il testo: si legge anche a telefono bloccato
-  if (rowCount) await notify(t.coach ? t.client : t.trainer, originOf(request), { title: me.username, body: 'Ti ha mandato un messaggio', url: t.coach ? '/#co' : '/trainer.html#m-' + t.client, tag: 'm-' + t.client });
+  if (rowCount) await notify(t.coach ? t.client : t.trainer, originOf(request), { title: me.username, body: ['newMessage'], url: t.coach ? '/#co' : '/trainer.html#m-' + t.client, tag: 'm-' + t.client });
   return json({ ok: true }, 201);
 }, 'user');

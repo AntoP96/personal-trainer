@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<html lang="it"><head><meta charset="utf-8">
-<title>Accedi, FORENTRA</title>
+<html lang="en"><head><meta charset="utf-8">
+<title data-i18n="pages.login.signInForentra">Sign in, FORENTRA</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="La tua piattaforma di allenamento personalizzato: segui le schede del tuo coach, registra le prestazioni e controlla i progressi.">
+<meta name="description" content="Your personalised training platform: follow your coach's programmes, log your performance and check your progress." data-i18n-content="shared.yourPersonalisedTrainingPlatformFollow">
 <meta name="theme-color" content="#11151A">
 <link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/icon-180.png"><link rel="manifest" href="/manifest.webmanifest">
 <link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/vercel.css">
+<script src="/i18n.js" data-load="login"></script>
 </head><body class="login">
 <main><h1><img src="/logo.svg" alt="FORENTRA" width="260" height="188"></h1><p class="tag">Force. Energy. Training.</p>
-<form id="f"><p><label for="user">Utente</label><input class="in" id="user" name="username" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" required></p>
-<p><label for="password">Password</label><input class="in" id="password" name="password" type="password" autocomplete="current-password" required></p>
-<p id="err" role="alert"></p><button class="btn go" id="go">Accedi</button></form><p class="tag"><a class="lnk" href="/storia.html">La storia di FORENTRA</a></p></main>
-<script src="/login.js"></script>
+<form id="f" method="post"><p><label for="user" data-i18n="shared.user2">User</label><input class="in" id="user" name="username" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" required></p>
+<p><label for="password" data-i18n="pages.login.password">Password</label><input class="in" id="password" name="password" type="password" autocomplete="current-password" required></p>
+<p id="err" role="alert"></p><button class="btn go" id="go" data-i18n="pages.login.signIn">Sign in</button></form><p><label for="lang" data-i18n="shared.language">Language</label><select class="in" id="lang"></select></p><p class="tag"><a class="lnk" href="/storia.html" data-i18n="shared.theStoryOfForentra">The story of FORENTRA</a></p></main>
 </body></html>

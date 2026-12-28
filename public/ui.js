@@ -3,14 +3,14 @@ const $ = (id) => document.getElementById(id);
 let toastTimer;
 const toast = (m) => { $('toast').textContent = m; $('toast').classList.add('on'); clearTimeout(toastTimer); toastTimer = setTimeout(() => $('toast').classList.remove('on'), 4000); };
 const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids.filter((k) => k != null && k !== false)); return n; };
-const day = (t, o = { day: 'numeric', month: 'short' }) => new Date(t).toLocaleDateString('it-IT', o);
+const day = (t, o = { day: 'numeric', month: 'short' }) => dateTxt(t, o);
 
 async function api(url, method = 'GET', body) {
   let r, d;
-  try { r = await fetch(url, { method, ...(body ? { headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) } : {}) }); d = await r.json(); } catch { toast('Nessuna connessione'); return null; }
+  try { r = await fetch(url, { method, ...(body ? { headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) } : {}) }); d = await r.json(); } catch { toast(tx('shared.noConnection')); return null; }
   if (r.status === 401) { localStorage.removeItem('pt-auth'); location.replace('/login.html'); return null; }
   if (r.status === 403 && d.must) { location.replace('/account.html'); return null; }
-  if (!r.ok) { toast(d.error || 'Operazione non riuscita'); return null; }
+  if (!r.ok) { toast(errTxt(d.error)); return null; }
   return d;
 }
 function dialog(title, content, actions) {
@@ -24,7 +24,7 @@ async function enter(role) {
   const me = await api('/api/login');
   if (!me) return null;
   if (!me.logged) { localStorage.removeItem('pt-auth'); location.replace('/login.html'); return null; }
-  localStorage.setItem('pt-me', JSON.stringify(me));
+  localStorage.setItem('pt-me', JSON.stringify(me)); useLang(me.lang);
   if (me.must && role) { location.replace('/account.html'); return null; }
   if (role && me.role !== role) { location.replace('/'); return null; }
   if (!me.must) localStorage.setItem('pt-auth', me.id);
@@ -33,7 +33,7 @@ async function enter(role) {
 async function logout() {
   let dirty = 0;
   try { dirty = Object.keys(JSON.parse(localStorage.getItem('pt-v1'))?.dirty || {}).length; } catch { /* nessun dato locale */ }
-  if (dirty) return toast('Hai allenamenti non ancora salvati online: apri l\'app con la rete attiva, poi esci.');
+  if (dirty) return toast(tx('shared.youHaveWorkoutsNotYet'));
   try { const s = await (await navigator.serviceWorker?.getRegistration())?.pushManager?.getSubscription(); if (s) { await fetch('/api/push', { method: 'DELETE', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ endpoint: s.endpoint }) }); await s.unsubscribe(); } } catch { /* nessuna notifica attiva */ }
   if (await api('/api/login', 'DELETE')) { for (const k of ['pt-auth', 'pt-v1', 'pt-me']) localStorage.removeItem(k); location.replace('/login.html'); }
 }

@@ -57,7 +57,7 @@ function figure(e,t,bad){const E=e.eq,hot=SEG[e.m],k=s=>s===hot?'hot':'body';let
    if(E.kp)fg+=ln([[kn[0]+m*12,kn[1]-10],[kn[0]+m*12,kn[1]+12]],'pad',8);if(E.ki)fg+=ln([[kn[0]-m*(kn[0]===cx?0:9.5),kn[1]-10],[kn[0]-m*9.5,kn[1]+12]],'pad',5);
    if(m===1)J={sh,el,hand:ha,hip:hp,knee:kn,foot:fo}}
   const tor=`<path d="M${sc-21} ${sy-4}Q${sc} ${sy-9} ${sc+21} ${sy-4}Q${sc+24} ${sy+6} ${sc+18} ${sy+14}L${cx+13} ${hy+4}Q${cx} ${hy+9} ${cx-13} ${hy+4}L${sc-18} ${sy+14}Q${sc-24} ${sy+6} ${sc-21} ${sy-4}Z" class="fl ${k('torso')}"/>`,hd=limb([sc,sy-3],[sc,sy-14+(q.sh?-q.sh*.6:0)],5.5,5,'body')+ci([sc,sy-24-(q.sh||0)*.6],10.5,'fl body');
-  bg+=E.rear?legs+arms+tor+hd:legs+tor+hd+arms;if(E.rear)bg+=`<text x="60" y="198" class="vw">vista da dietro</text>`;
+  bg+=E.rear?legs+arms+tor+hd:legs+tor+hd+arms;if(E.rear)bg+=`<text x="60" y="198" class="vw">${tx('pages.exercise.rearView')}</text>`;
  }else{J=solve(e,t,bad);const{q,hip:h,sh:s,el,hand:ha,knee:kn,foot:fo,fa}=J;
   if(E.swing){const p=pivot(e);bg+=ln([p,ha],'frame',5)+ci(p,5,'hub')}
   if(E.tw){const p=pivot(e),d=dist(p,ha),w=[ha[0]+(ha[0]-p[0])/d*22,ha[1]+(ha[1]-p[1])/d*22];bg+=ln([ha,w],'frame',5)+ci(w,15,'wt')+ci(w,4,'hole')}
@@ -103,7 +103,7 @@ function still(e,t=e.cyc?.06:1){return`<svg viewBox="${vb(e)}" class="fig" aria-
 function phase(ms){const c=ms%4100;const s=x=>x*x*(3-2*x);if(c<1100)return[s(c/1100),0];if(c<1500)return[1,0];if(c<3700)return[1-s((c-1500)/2200),1];return[0,1]}
 function bodyMap(col){const S='class="sil"',e=(m,x,y,rx,ry,ox=0)=>[x,100-x].map(X=>`<ellipse cx="${X+ox}" cy="${y}" rx="${rx}" ry="${ry}" style="fill:${col(m)}"/>`).join('');
  const sil=o=>`<g transform="translate(${o})"><circle cx="50" cy="16" r="10" ${S}/><path d="M34 34Q50 28 66 34L62 92H38Z" ${S} stroke-width="12"/><path d="M28 42L22 72L20 100M72 42L78 72L80 100M42 98L41 142L41 184M58 98L59 142L59 184" ${S} stroke-width="13" fill="none"/></g>`;
- return`<svg viewBox="0 0 220 196" class="map" role="img" aria-label="Mappa dei muscoli, fronte e retro">${sil(0)}${sil(110)}
+ return`<svg viewBox="0 0 220 196" class="map" role="img" aria-label="${tx('pages.exercise.muscleMapFrontAndBack')}">${sil(0)}${sil(110)}
  ${e('petto',41,48,8.5,7)}${e('spalle',29,41,6,6.5)}${e('bicipiti',25,60,4.5,9)}<rect x="42" y="60" width="16" height="30" rx="6" style="fill:${col('addome')}"/>${e('quadricipiti',40,120,5.5,19)}${e('adduttori',46.5,107,2.6,10)}
  ${e('dorso',42,56,7.5,14,110)}${e('spalle',29,41,6,6.5,110)}${e('tricipiti',25,60,4.5,9,110)}<rect x="154" y="74" width="12" height="13" rx="4" style="fill:${col('lombari')}"/>${e('glutei',42,97,7,7,110)}${e('femorali',41,124,5.5,16,110)}${e('polpacci',41,160,5,13,110)}</svg>`}
 

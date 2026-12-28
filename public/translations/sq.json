@@ -1,0 +1,2876 @@
+{
+  "translations": {
+    "pages": {
+      "account": {
+        "accountForentra": "Llogaria, FORENTRA",
+        "backToThePanel": "Kthehu te paneli",
+        "changePassword": "Ndrysho fjalëkalimin",
+        "coachedBy": "ndiqesh nga",
+        "currentPassword": "Fjalëkalimi aktual",
+        "newPasswordAtLeast10": "Fjalëkalimi i ri, të paktën 10 shkronja",
+        "passwordChangedYourOtherDevices": "Fjalëkalimi u ndryshua. Pajisjet e tjera duhet të hyjnë përsëri.",
+        "savePassword": "Ruaj fjalëkalimin",
+        "youreUsingATemporaryPassword": "Po përdor një fjalëkalim të përkohshëm: zgjidh tëndin për të vazhduar."
+      },
+      "admin": {
+        "accountDeactivated": "Llogaria u çaktivizua",
+        "accountDeactivated2": "llogari u çaktivizua",
+        "accountReactivated": "Llogaria u riaktivizua",
+        "accountReactivated2": "llogari u riaktivizua",
+        "accountsDeactivated": "llogari u çaktivizuan",
+        "accountsReactivated": "llogari u riaktivizuan",
+        "active": "Aktiv",
+        "active2": "Aktivë",
+        "activeAccountsOf": "llogari aktive nga {{total}}",
+        "adminUserOrAdminPassword": "ADMIN_USER ose ADMIN_PASSWORD janë ende në Vercel: tani mund t'i heqësh",
+        "administration": "Administrimi",
+        "administrationForentra": "Administrimi, FORENTRA",
+        "all": "Të gjitha",
+        "allResults": "Të gjitha rezultatet",
+        "allRoles": "Të gjitha rolet",
+        "allStatuses": "Të gjitha gjendjet",
+        "allTrainers": "Të gjithë trajnerët",
+        "allUsers": "Të gjithë përdoruesit",
+        "assign": "Cakto",
+        "assignTrainer": "Cakto trajner",
+        "change": "Veprimi",
+        "changeUsername": "Ndrysho emrin e përdoruesit",
+        "changes": "ndryshimet",
+        "changes2": "Ndryshimet",
+        "clearSelection": "Anulo zgjedhjen",
+        "closed": "I mbyllur",
+        "closed2": "Të mbyllura",
+        "coaches": "Ndjek",
+        "copied": "U kopjua",
+        "copyFailedSelectThePassword": "Kopjimi dështoi: zgjidh fjalëkalimin",
+        "copySignInDetails": "Kopjo hyrjen",
+        "createUser": "Krijo përdorues",
+        "createdOn": "Krijuar më",
+        "database": "Baza e të dhënave",
+        "deactivate": "Të çaktivizohet {{accounts}}?",
+        "deactivateAccount": "Çaktivizo llogarinë",
+        "deactivated": "Çaktivizuar",
+        "deactivated2": "Të çaktivizuar",
+        "deactivated3": "(çaktivizuar)",
+        "deleteUserAndWorkouts": "Fshi përdoruesin dhe stërvitjet",
+        "detail": "Detaji",
+        "device": "pajisje",
+        "device2": "Pajisja",
+        "devices": "pajisje",
+        "eGJohnSmith": "p.sh. arben.hoxha",
+        "editReply": "Ndrysho përgjigjen",
+        "exportCsv": "Eksporto CSV",
+        "firstSignInPending": "Hyrja e parë në pritje",
+        "from": "Nga",
+        "fromTheDatabaseAndCannot": "{{workouts}} nga baza e të dhënave dhe nuk mund të rikthehen. Zhduken edhe mesazhet. Nëse do vetëm të bllokosh hyrjen, çaktivizo llogarinë.",
+        "fromTheNextSignIn": "Nga hyrja tjetër emri është {{name}}",
+        "fromTo": "nga {{from}} në {{to}}",
+        "generatePassword": "Krijo fjalëkalim",
+        "getAnAlertWhenSomeone": "Merr një njoftim kur dikush dërgon një raportim, edhe me aplikacionin të mbyllur.",
+        "hasnt": "nuk i ka",
+        "haventSignedInForThe": "Nuk kanë hyrë ende për herë të parë",
+        "ifYouChangeTheRole": "Nëse ndryshon rolin, personat që ndjek mbeten pa trajner.",
+        "illLetYouKnowWhen": "Të njoftoj kur vjen një raportim i ri.",
+        "inactive": "joaktiv",
+        "inactive2": "joaktivë",
+        "inactiveForDays": "Joaktivë prej {{days}} ditësh",
+        "ipAddress": "Adresa IP",
+        "keptFor90DaysIncluding": "Ruhen 90 ditë, përfshirë përpjekjet e refuzuara.",
+        "lastSignIn": "Hyrja e fundit",
+        "lastWorkout": "Stërvitja e fundit",
+        "logOutOfAllDevices": "Shkëput nga të gjitha pajisjet",
+        "madeBy": "Bërë nga",
+        "manySignInsRefusedToday": "Shumë hyrje të refuzuara sot",
+        "mbOfThe1Gb": "{{used}} MB, {{percent}}% e 1 GB të planit falas Neon",
+        "messagesWithTrainersLast7": "Mesazhe me trajnerët, 7 ditët e fundit",
+        "n3To32CharactersLetters": "Nga 3 deri në 32 shkronja: shkronja, numra, pikë, vizë.",
+        "name": "Emri",
+        "never": "asnjëherë",
+        "newPasswordFor": "Fjalëkalim i ri për {{name}}?",
+        "newTemporaryPassword": "Fjalëkalim i ri i përkohshëm",
+        "newUser": "Përdorues i ri",
+        "newUsername": "Emri i ri i përdoruesit",
+        "noChangesRecordedSoFar": "Asnjë ndryshim i regjistruar deri tani.",
+        "noOpenReports": "Asnjë raportim i hapur.",
+        "noReports": "Asnjë raportim.",
+        "noSignInsInThe": "Asnjë hyrje në 90 ditët e fundit.",
+        "noSignInsWithThese": "Asnjë hyrje me këto filtra.",
+        "noTrainer": "Pa trajner",
+        "noTrainersCreateAUser": "Asnjë trajner. Krijo një përdorues me rolin Trajner për t'i caktuar persona.",
+        "noUsers": "Asnjë përdorues.",
+        "noUsersWithTheseFilters": "Asnjë përdorues me këto filtra.",
+        "noWorkoutsForDays": "Pa stërvitje prej {{days}} ditësh",
+        "none": "asnjë",
+        "notSentThePhoneCant": "Nuk u dërgua: telefoni nuk arrihet më. Duhet riaktivizuar prej andej.",
+        "nothingToReport": "Asgjë për të raportuar.",
+        "notificationsAreOff": "Njoftimet nuk janë aktive",
+        "notificationsOnThisDevice": "Njoftimet në këtë pajisje",
+        "off": "jo aktive",
+        "onFor": "aktive në {{devices}}",
+        "onlyOneAdminIfThey": "Vetëm një admin: nëse e humb fjalëkalimin askush nuk mund ta rivendosë",
+        "open": "Hap",
+        "open2": "I hapur",
+        "open3": "Të hapura",
+        "openReports": "Raportime të hapura",
+        "openTheApp": "Hap aplikacionin",
+        "otherDevice": "pajisje tjetër",
+        "overview": "Përmbledhje",
+        "passwordAndDataStayThe": "Fjalëkalimi dhe të dhënat mbeten të njëjta.",
+        "previously": "më parë {{name}}",
+        "reactivateAccount": "Riaktivizo llogarinë",
+        "recentSignIns": "Hyrjet e fundit",
+        "refused": "Refuzuar",
+        "refused2": "Të refuzuara",
+        "reopen": "Rihap",
+        "reply": "Përgjigju",
+        "reply2": "Përgjigja",
+        "replyTo": "Përgjigju {{name}}",
+        "reports": "Raportimet",
+        "result": "Rezultati",
+        "role": "roli {{role}}",
+        "role2": "Roli",
+        "roleTrainer": "roli {{role}}, trajneri {{trainer}}",
+        "saveName": "Ruaj emrin",
+        "saveRoleAndTrainer": "Ruaj rolin dhe trajnerin",
+        "saveTrainer": "Ruaj trajnerin",
+        "saved": "U ruajt",
+        "searchByName": "Kërko sipas emrit",
+        "searchUser": "Kërko përdorues",
+        "select": "Zgjidh",
+        "selectAll": "Zgjidh të gjithë",
+        "selected": "i zgjedhur",
+        "selected2": "të zgjedhur",
+        "sendAndCloseTheReport": "Dërgo dhe mbyll raportimin",
+        "sendAndLeaveOpen": "Dërgo dhe lëre të hapur",
+        "sendTestNotification": "Dërgo njoftim prove",
+        "sentToOf": "U dërgua te {{devices}} nga {{total}}",
+        "showMore": "Shfaq më shumë",
+        "showMore2": "Shfaq më shumë",
+        "signIns": "hyrjet",
+        "signIns2": "Hyrjet",
+        "signInsLast14Days": "Hyrjet, 14 ditët e fundit",
+        "signInsPerDay": "Hyrje në ditë:",
+        "signInsRefusedInThe": "hyrje të refuzuara në 24 orët e fundit",
+        "signedIn": "Hyri",
+        "signedIn2": "Të hyrë",
+        "signedInOverTheLast": "hynë në 7 ditët e fundit",
+        "status": "Gjendja",
+        "successful": "Të suksesshme",
+        "successfulAndRefused": "{{day}}, {{ok}} të suksesshme dhe {{failed}} të refuzuara",
+        "successfulRefused": "{{day}}: {{ok}} të suksesshme, {{failed}} të refuzuara",
+        "system": "Sistemi",
+        "temporaryPassword": "Fjalëkalimi i përkohshëm: {{password}}",
+        "temporaryPasswordCopyItNow": "Fjalëkalim i përkohshëm. Kopjoje tani: nuk do të shfaqet më. Vlen 7 ditë dhe duhet ndryshuar në hyrjen e parë.",
+        "theCurrentOneStopsWorking": "Ai aktual pushon menjëherë së funksionuari dhe përdoruesi shkëputet nga të gjitha pajisjet.",
+        "theReportBy": "raportimin e",
+        "theSenderSeesYourReply": "Kush shkruan e sheh përgjigjen te Komente dhe raportime.",
+        "theirWorkoutWillBeDeleted": "Stërvitja e tij do të fshihet",
+        "theirWorkoutsWillBeDeleted": "{{count}} stërvitjet e tij do të fshihen",
+        "theyAreLoggedOutRight": "Shkëputen menjëherë. Stërvitjet mbeten dhe mund t'i riaktivizosh kur të duash.",
+        "thisIsYourAccountOnly": "Kjo është llogaria jote: rolin dhe gjendjen mund t'i ndryshojë vetëm një admin tjetër.",
+        "thisUsernameAlreadyExists": "Ky emër përdoruesi ekziston tashmë.",
+        "toCheck": "Për t'u kontrolluar",
+        "trainerFor": "Trajneri për {{users}}",
+        "turnedThemOnForAny": "{{subject}} aktivizuar ende në asnjë telefon. Aktivizohen nga telefoni: kur hapet aplikacioni, ose te Profili, App, Njoftimet.",
+        "unknownUser": "Përdorues që nuk ekziston",
+        "user": "Përdoruesi: {{name}}",
+        "userDeleted": "Përdoruesi u fshi",
+        "userUpdated": "përdorues u përditësua",
+        "username": "Emri i përdoruesit",
+        "users": "përdorues",
+        "users2": "Përdoruesit",
+        "usersUpdated": "përdorues u përditësuan",
+        "usersWithoutATrainer": "Përdorues pa trajner",
+        "when": "Kur",
+        "whoChangedAccountsAndWhen": "Kush i ndryshoi llogaritë dhe kur. Ruhen një vit.",
+        "willHaveToSignIn": "{{name}} duhet të hyjë përsëri me fjalëkalimin e vet",
+        "workouts": "Stërvitjet",
+        "workoutsInTheLast7": "stërvitje në 7 ditët e fundit",
+        "writeTheReply": "Shkruaj përgjigjen",
+        "youHavent": "Nuk i ke"
+      },
+      "app": {
+        "adminPanel": "Paneli i administratorit",
+        "all": "Të gjithë",
+        "atLeastOneTypeOf": "Duhet të paktën një lloj pajisjeje",
+        "bodyweight": "Pesha e trupit",
+        "changesSaved": "Ndryshimet u ruajtën",
+        "checkWeightAndDay": "Kontrollo peshën dhe ditën",
+        "chooseAValidDayNot": "Zgjidh një ditë të vlefshme, jo në të ardhmen",
+        "chooseAtLeastOneType": "Zgjidh të paktën një lloj pajisjeje",
+        "completed": "u përfundua",
+        "continue": "Vazhdo",
+        "dataSavedOnlyOnThis": "Të dhënat janë ruajtur vetëm në këtë pajisje.",
+        "deleteTheSession": "Të fshihet seanca?",
+        "deleteWeighIn": "Fshi peshimin",
+        "doYouWantToFinish": "Do të përfundosh?",
+        "editWeighIn": "Ndrysho peshimin",
+        "enterAWeightBetween30": "Shkruaj një peshë mes 30 dhe 300 kg",
+        "enterAtLeastOneValue": "Shkruaj të paktën një vlerë",
+        "enterYourWeightInKg": "Shkruaj peshën tënde në kg",
+        "exerciseSkipped": "Ushtrimi u kalua",
+        "exercisesAreLeft": "Mbeten {{count}} ushtrime",
+        "finishAndSave": "Përfundo dhe ruaj",
+        "firstExercise": "Ushtrimi i parë",
+        "iCantLoadTheApp": "Nuk mund ta ngarkoj aplikacionin. Kontrollo lidhjen dhe hape përsëri.",
+        "illAlsoAddItTo": "E shtoj edhe në historikun e peshës.",
+        "illLogAsSuggested": "Regjistroj {{sets}} sipas propozimit:",
+        "incline": "pjerrësia {{value}}%",
+        "itsSetsWillDisappearFrom": "Seritë e saj do të zhduken nga historiku dhe llogaritjet.",
+        "level": "niveli {{value}}",
+        "loadingYourHistory": "Po ngarkohet historiku yt",
+        "markAsCompleted": "Shëno si të përfunduar",
+        "messagesFromYourTrainerProgramme": "Mesazhe nga trajneri, programi i përditësuar dhe përgjigjet për raportimet.",
+        "minutes": "{{minutes}} minuta",
+        "newMeasurements": "Matje të reja",
+        "oneExercise": "1 ushtrim",
+        "oneExerciseIsLeft": "Mbetet 1 ushtrim",
+        "oneSet": "1 seri",
+        "openTheExercise": "Hap ushtrimin",
+        "pairWith": "Bashko me",
+        "perHand": "për dorë",
+        "perHand2": ", për dorë",
+        "preparingYourWorkout": "Po përgatitet stërvitja jote",
+        "repsMustBeAtLeast": "Përsëritjet duhet të jenë të paktën 1",
+        "secondExercise": "Ushtrimi i dytë",
+        "someDataIsntSavedOnline": "Ka të dhëna që nuk janë ruajtur ende online. Provo përsëri pas pak, me rrjet aktiv.",
+        "supersetCreated": "Superseria u krijua",
+        "theBestPairingsAreAt": ". Sipër gjen bashkimet më të përshtatshme.",
+        "theRemainingSet": "serinë që mungon",
+        "theRemainingSets": "{{count}} seritë që mungojnë",
+        "toCompleteIllSaveThe": "{{left}} për të përfunduar. I ruaj seritë e bëra.",
+        "weighInDeleted": "Peshimi u fshi",
+        "weightLogged": "Pesha u regjistrua",
+        "with": "Me",
+        "youCanCorrectThisLater": "{{target}}. Mund t'i korrigjosh më vonë me Ndrysho seritë.",
+        "youNeedAConnectionTo": "Duhet lidhje interneti për të dalë."
+      },
+      "chat": {
+        "earlierMessages": "Mesazhet e mëparshme",
+        "loading": "Po ngarkohet…",
+        "messagesAreDeletedAfter30": "Mesazhet fshihen pas 30 ditësh.",
+        "read": ", u lexua",
+        "writeAMessage": "Shkruaj një mesazh",
+        "writeToThemWheneverYou": "Shkruaji kur të duash: teknika, peshat, shqetësimet, ditët kur nuk mund të stërvitesh.",
+        "youDontHaveATrainer": "Nuk ke ende trajner. Kur administratori të të caktojë një, mund t'i shkruash këtu.",
+        "yourMessageIsStillHere": ". Mesazhi është ende këtu: shtyp Dërgo për të provuar përsëri.",
+        "yourTrainerIsMessagesAre": "Trajneri yt është {{name}}. Mesazhet fshihen pas 30 ditësh."
+      },
+      "coach": {
+        "illLetYouKnowWhen": "Të njoftoj kur vjen një raportim ose një mesazh nga trajneri yt.",
+        "illLetYouKnowWhenYour": "Të njoftoj kur trajneri yt të shkruan ose përditëson programin.",
+        "newMessagesFromThePeople": "mesazhe të reja nga personat që ndjek"
+      },
+      "engine": {
+        "aCautiousEstimateForThe": "Vlerësim i kujdesshëm për herën e parë. Nëse është tepër e lehtë ose e rëndë, e korrigjoj nga seria tjetër.",
+        "aPaceAtWhichYou": "Ritëm ku mund të flasësh ende.",
+        "backAfterDaysIStart": "Rikthim pas {{days}} ditësh: nis më lehtë aty ku duhet.",
+        "belowThePlannedRestWell": "Nën {{min}} të parashikuarat: pusho mirë. Nëse ndodh sërish, ule peshën dhe shkruaji trajnerit.",
+        "consolidate": "Konsolido: {{last}}.",
+        "deloadTwoDropsInA": "Shkarkim: dy rënie radhazi. Më pak peshë dhe më pak seri për t'u rikuperuar.",
+        "durationChosenByYourTrainer": "Kohëzgjatja e zgjedhur nga trajneri yt.",
+        "easyExtendingTheNextSet": "E lehtë: e zgjas serinë tjetër.",
+        "easyTellYourTrainerThey": "E lehtë: shkruaji trajnerit, mund ta rrisë peshën.",
+        "firstSessionCautiousWeightsThen": "Seanca e parë: pesha të kujdesshme, pastaj i përshtat sipas përgjigjeve të tua.",
+        "firstTimeStopWhenYour": "Hera e parë: ndalo kur teknika përkeqësohet.",
+        "goodReserveKeepTheWeight": "Rezervë e mirë: mbaje peshën dhe kujdesu për teknikën.",
+        "goodSameTarget": "Mirë kështu, i njëjti objektiv.",
+        "goodSameWeight": "Mirë kështu, e njëjta peshë.",
+        "kgWithInReserve": "+{{kg}} kg: {{last}}, me {{reserve}} rezervë.",
+        "lastTime": "herën e fundit {{weight}}{{reps}}",
+        "lastTimeMinutesKeepA": "Herën e fundit {{minutes}} minuta. Mbaj një ritëm ku mund të flasësh ende.",
+        "lettingTheseRest": "I lë të pushojnë: {{muscles}}.",
+        "lowEnergyFewerSetsAnd": "Energji e ulët: më pak seri dhe pesha të ulura.",
+        "lowEnergyTodayOneSet": "Energji e ulët sot: një seri më pak dhe peshë më e lehtë.",
+        "oneMoreRep": "Një përsëritje më shumë: {{last}}.",
+        "oneMoreRepAddingKg": "Një përsëritje më shumë: {{kg}} kg më shumë do të ishte hap tepër i madh.",
+        "planned": ", e planifikuar",
+        "priorityToRecoveredAndBehind": "Përparësi për {{muscles}}: të rikuperuar dhe prapa me volumin javor.",
+        "reducedBy15DaysOff": "E ul me 15%: {{days}} ditë pushim nga ky ushtrim.",
+        "removedBecauseOfTodaysDiscomfort": "U hoqën për shkak të shqetësimit të sotëm: {{exercises}}.",
+        "rightWeightKeepGoing": "Pesha e duhur, vazhdo kështu.",
+        "sameTargetMaxedOut": "I njëjti objektiv: {{last}}, në limit.",
+        "seconds": "sekonda",
+        "shortWeekIFocusOn": "Javë e shkurtër: përqendroj punën te muskujt që kanë mbetur më prapa.",
+        "slightlyLessBelowThePlanned": "E ul pak: {{last}}, nën {{min}} të parashikuarat.",
+        "startLighterDaysHavePassed": "Rifillo më lehtë: kanë kaluar {{days}} ditë.",
+        "startLighterYouReportedDiscomfort": "Rifillo më lehtë: herën e fundit raportove shqetësim.",
+        "tooHeavyGoingDownTo": "Tepër e rëndë: e ul në {{kg}} kg.",
+        "tooLightGoingUpTo": "Tepër e lehtë: e ngre në {{kg}} kg.",
+        "weightChosenByYou": "Pesha e zgjedhur nga ti.",
+        "weightSetByYourTrainer": "Pesha e caktuar nga trajneri yt.",
+        "workoutDone": ", stërvitja u bë",
+        "youWereMaxedOutSame": "Ishe në limit: e njëjta peshë, synon {{reps}}.",
+        "youWereMaxedOutShortening": "Ishe në limit: e shkurtoj serinë tjetër.",
+        "youreAlreadyAtTheMinimum": "Je tashmë në minimum: ul përsëritjet.",
+        "youveAlreadyDoneThisWeeks": "I ke bërë tashmë {{count}} seancat e javës: pushimi është pjesë e programit. Kjo është opsionale.",
+        "youveAlreadyTrainedTodayBetter": "Je stërvitur tashmë sot: më mirë pusho. Nëse do të vazhdosh gjithsesi, këtu është ajo që është më pak e lodhur.",
+        "youveAlreadyTrainedTodayBetterTo": "Je stërvitur tashmë sot: më mirë pusho."
+      },
+      "exercise": {
+        "addAnExerciseToThe": "Shto një ushtrim në superseri",
+        "addToSession": "Shto në seancë",
+        "allSets": "Të gjitha seritë",
+        "backToTheSuggestion": "Kthehu te propozimi",
+        "beCarefulIfYouHave": "Kujdes nëse ke shqetësime te: {{areas}}.",
+        "best": "rekord, × {{reps}}",
+        "best2": "rekord,",
+        "breathing": "Frymëmarrja:",
+        "correct": "E saktë",
+        "correctForm": "ekzekutim i saktë",
+        "createYourOwn": "Krijo tënden",
+        "doTheExercisesOneAfter": "{{intro}} I bën ushtrimet njëri pas tjetrit dhe pushon vetëm në fund të raundit.",
+        "dontSuggestIt": "Mos e propozo",
+        "excludedByYourTrainer": "I përjashtuar nga trajneri yt.",
+        "extraKg": "kg shtesë",
+        "favourite": "E preferuar",
+        "howToDoIt": "Si bëhet",
+        "iHideThoseWithEquipment": "Fsheh ato me pajisje që nuk i ke, zona delikate ose ushtrime të përjashtuara.",
+        "iWontSuggestItIf": "Nuk ta propozoj: nëse do ta bësh, pyet më parë trajnerin.",
+        "illAddItToThe": "E shtoj në seancën në vazhdim.",
+        "illAddItToTodays": "E shtoj në seancën e sotme.",
+        "kgPerHand": "kg për dorë",
+        "last": "E fundit: {{set}}",
+        "less": "Më pak {{label}}",
+        "mistakeToAvoid": "gabim për t'u shmangur",
+        "mistakes": "Gabimet",
+        "more": "Më shumë {{label}}",
+        "muscleMapFrontAndBack": "Harta e muskujve, përpara dhe prapa",
+        "muscles": "Muskujt",
+        "mySuggestionWas": "Propozimi im ishte {{target}}.",
+        "noExerciseFound": "Nuk u gjet asnjë ushtrim.",
+        "pairInASuperset": "Bashko në superseri",
+        "rearView": "pamje nga pas",
+        "removeFromFavourites": "Hiqe nga të preferuarat",
+        "removeFromToday": "Hiqe nga sot",
+        "replace": "Zëvendëso",
+        "restInSeconds": "pushim në sekonda",
+        "restSeconds": "pushim, sekonda",
+        "searchExerciseOrEquipment": "Kërko ushtrim ose pajisje",
+        "seeSupersets": "Shiko superseritë",
+        "setUpTheStation": "Rregullo pozicionin",
+        "setup": "Rregullimi",
+        "splitTheSuperset": "Ndaj superserinë",
+        "suggestedWeight": "Pesha e propozuar",
+        "supersetAdded": "Superseria u shtua",
+        "theFigureShowsTheMistake": "Në figurë sheh gabimin, të rrethuar me të verdhë.",
+        "toAvoid": "Për t'u shmangur",
+        "totalSets": "seri gjithsej",
+        "weightStacksVaryBetweenMachines": "Pllakat ndryshojnë nga makina në makinë: krahaso peshat vetëm në të njëjtën.",
+        "with": ", me {{muscles}}",
+        "youCanChangeItIt": "Mund ta ndryshosh: do ta gjesh kur të fillosh stërvitjen.",
+        "youHaventDoneItYet": "Nuk e ke bërë ende.",
+        "yourHistory": "Historiku yt",
+        "yourWeight": "Pesha jote"
+      },
+      "feedback": {
+        "alongWithTheMessageWe": "Bashkë me mesazhin dërgojmë emrin tënd të përdoruesit dhe llojin e telefonit.",
+        "closed": "i mbyllur",
+        "feedbackAndReportsForentra": "Komente dhe raportime, FORENTRA",
+        "idea": "Ide",
+        "open": "i hapur",
+        "other": "Tjetër",
+        "problem": "Problem",
+        "sentToTheAdministratorsThank": "U dërgua te administratorët. Faleminderit!",
+        "whatIsItAbout": "Për çfarë bëhet fjalë?",
+        "whatWereYouDoingAnd": "Çfarë po bëje dhe çfarë ndodhi?",
+        "writeAtLeastAFew": "Shkruaj të paktën disa fjalë",
+        "youHaventSentAnyYet": "Nuk ke dërguar ende asnjë.",
+        "yourMessageGoesToThe": "Mesazhi u shkon administratorëve të aplikacionit, jo trajnerit tënd.",
+        "yourReports": "Raportimet e tua"
+      },
+      "history": {
+        "best": "Rekordi {{set}}",
+        "chooseWhenYouUsuallyTrain": "Zgjidh kur stërvitesh zakonisht: i gjen të shënuara këtu dhe te Sot.",
+        "date": "Data",
+        "days": "ditë",
+        "deleteSession": "Fshi seancën",
+        "deleteSet": "Fshi serinë {{index}}",
+        "done": "të bëra",
+        "eG785": "P.sh. 78,5",
+        "edit": "Ndrysho",
+        "editSets": "Ndrysho seritë",
+        "editWeighInOf": "Ndrysho peshimin e datës {{date}}",
+        "everySetWillAppearHere": "Këtu do të gjesh çdo seri, me peshë dhe përsëritje",
+        "exportAllCsv": "Eksporto të gjitha (CSV)",
+        "exportFailedTryAgain": "Eksportimi dështoi, provo përsëri",
+        "fileNotAvailableBackupCopied": "Skedari nuk është i disponueshëm: kopja rezervë u kopjua",
+        "fileNotAvailableHistoryCopied": "Skedari nuk është i disponueshëm: historiku u kopjua",
+        "firstWeighIn": ", peshimi i parë",
+        "fri": "Pre",
+        "itFillsUpOnIts": "Plotësohet vetë ndërsa stërvitesh.",
+        "kgLastWeighIn": "kg, pesha e fundit, {{date}}",
+        "kgLifted": "{{exercises}}, {{sets}}, {{kg}} kg të ngritura",
+        "kgSince": "kg krahasuar me",
+        "kgSince2": "kg nga",
+        "logWeight": "Regjistro peshën",
+        "minutes": ", {{minutes}} minuta",
+        "mon": "Hën",
+        "muscle": "Muskuli",
+        "n30Days": "30 ditë",
+        "n3Months": "3 muaj",
+        "noWeighInsLogged": "Asnjë peshim i regjistruar.",
+        "noWorkout": "Asnjë stërvitje.",
+        "oneDay": "1 ditë",
+        "oneDone": "1 e bërë",
+        "oneMonthMoreWeighIns": "një muaj: duhen më shumë peshime",
+        "oneWorkoutImported": "U importua 1 stërvitje",
+        "oneYear": "1 vit",
+        "planned": "Në program:",
+        "planned2": "I planifikuar",
+        "quantity": "Sasia",
+        "reps": "Përsëritjet",
+        "reserve": "rezerva",
+        "sat": "Sht",
+        "session": "Seanca",
+        "sessions": "{{sessions}} seanca, {{sets}}",
+        "set": "{{field}}, seria {{index}}",
+        "sinceTheFirstWeighIn": "nga peshimi i parë",
+        "suggestedKg": "Propozuar kg",
+        "sun": "Die",
+        "supersetWith": "Në superseri me {{exercises}}",
+        "thisFileIsNotAn": "Ky skedar nuk është kopje rezervë e aplikacionit",
+        "thu": "Enj",
+        "tue": "Mar",
+        "unchanged": "pa ndryshim",
+        "unit": "Njësia",
+        "wed": "Mër",
+        "weightKg": "Pesha kg",
+        "workoutsAWeekThisMonth": "{{goal}} stërvitje në javë. {{done}} këtë muaj.",
+        "workoutsImported": "U importuan {{count}} stërvitje",
+        "yes": "po",
+        "youChoseButTheGoal": "Ke zgjedhur {{days}}, por objektivi në profil është {{goal}} stërvitje në javë.",
+        "yourDays": "Ditët e tua"
+      },
+      "login": {
+        "noConnectionTryAgainWhen": "Nuk ka lidhje. Provo përsëri kur të jesh online.",
+        "password": "Fjalëkalimi",
+        "signIn": "Hyr",
+        "signInForentra": "Hyr, FORENTRA",
+        "signingIn": "Po hyn"
+      },
+      "profile": {
+        "aboutYou": "Rreth teje",
+        "accountAndPassword": "Llogaria dhe fjalëkalimi",
+        "addsWhatIsMissing": "Shton atë që mungon",
+        "admin": "Admin",
+        "alreadyHaveABackup": "Ke tashmë një kopje rezervë?",
+        "answerJustOnceThenYour": "Përgjigju vetëm një herë. Pastaj programi dhe peshat përshtaten me çdo seri që bën.",
+        "backup": "Kopja rezervë",
+        "blocked": "Të bllokuara",
+        "bodyWeightInKg": "Pesha e trupit në kg",
+        "changesSaveAutomaticallyAndApply": "Ndryshimet ruhen vetë dhe vlejnë nga seanca tjetër.",
+        "coachedBy": "Ndiqesh nga {{name}}",
+        "createMyWorkout": "Krijo stërvitjen time",
+        "daysPerWeek": "Ditë në javë",
+        "download": "Shkarko",
+        "duration": "Kohëzgjatja",
+        "eG78": "P.sh. 78",
+        "equipment": "Pajisjet",
+        "experience": "Përvoja",
+        "female": "Femër",
+        "gymExperience": "Përvoja në palestër",
+        "health": "Shëndeti",
+        "help": "Ndihmë",
+        "iLeaveOutTheExercises": "Përjashtoj ushtrimet që i ngarkojnë më shumë.",
+        "ifYouHaveHeartProblems": "Nëse ke probleme me zemrën, dhimbje gjoksi, një dëmtim të fundit ose je shtatzënë, fol me mjekun para se të fillosh. Ky aplikacion nuk zëvendëson mjekun ose instruktorin.",
+        "import": "Importo",
+        "importItAndPickUp": "Importoje dhe vazhdo aty ku e le.",
+        "male": "Mashkull",
+        "musclesToPrioritise": "Muskujt me përparësi",
+        "none": "Asnjë",
+        "notAvailable": "Jo të disponueshme",
+        "notSpecified": "E papërcaktuar",
+        "off": "Jo aktive",
+        "on": "Aktive",
+        "optional": "Opsionale.",
+        "optionalItRefinesTheEstimate": "Opsionale, saktëson vlerësimin e peshave të para.",
+        "preferNotToSay": "Mos e trego",
+        "priorityMuscles": "Muskujt me përparësi",
+        "schedule": "Organizimi",
+        "selected": "{{count}} të zgjedhura",
+        "sensitiveAreas": "Zona delikate",
+        "sessionLength": "Kohëzgjatja e një seance",
+        "sex": "Gjinia",
+        "usedToEstimateYourFirst": "Shërben për të vlerësuar peshat e para.",
+        "welcomeToForentra": "Mirë se vjen në FORENTRA",
+        "whatCanSee": "Çfarë sheh {{name}}",
+        "whatYourGymHas": "Çfarë ka palestra jote",
+        "workoutsAlsoWhileYouDo": "Stërvitjet (edhe ndërsa i bën), peshat, shënimet, shqetësimet, peshën e trupit dhe matjet.",
+        "workoutsAndMeasurements": "Stërvitjet dhe matjet",
+        "yourBody": "Trupi yt"
+      },
+      "program": {
+        "aDay": "Një ditë",
+        "aboutMinutes": "{{exercises}}, rreth {{minutes}} minuta",
+        "addAtLeastOneExercise": "Shto të paktën një ushtrim.",
+        "addAtLeastOneExerciseOr": "{{name}}: shto të paktën një ushtrim ose fshije",
+        "addDay": "Shto ditë",
+        "automatic": "automatike",
+        "careful": "Kujdes,",
+        "checkTheReps": "kontrollo përsëritjet",
+        "checkTheWeight": "kontrollo peshën",
+        "completedSessionsStayInThe": "Seancat e bëra mbeten në historik.",
+        "copy": "kopje",
+        "deleteDay": "Fshi ditën",
+        "deleteProgramme": "Fshi programin",
+        "deleteTheProgramme": "Të fshihet programi?",
+        "discomfortReportedOn": "shqetësim i raportuar më",
+        "duplicate": "Dyfisho",
+        "eGDeloadWeekStay": "p.sh. Javë shkarkimi: qëndro larg limitit",
+        "eGNarrowGrip": "p.sh. kapje e ngushtë",
+        "equipmentTheyDontHave": "pajisje që nuk e ka",
+        "excludeAnExercise": "Përjashto një ushtrim",
+        "exercisesToAvoid": "Ushtrime për t'u shmangur",
+        "extraWeightKg": "Peshë shtesë, kg",
+        "from": "nga",
+        "generalNote": "Shënim i përgjithshëm",
+        "goesBackToAutomaticWorkouts": "{{name}} kthehet te stërvitjet automatike. Edhe ushtrimet e përjashtuara bëhen sërish të disponueshme. Historiku mbetet.",
+        "lastEdited": "Ndryshuar më {{date}}",
+        "lastTime": "Herën e fundit, {{date}}: {{sets}}",
+        "minutes": "Minuta",
+        "moveDown": "Lëviz poshtë {{exercise}}",
+        "moveEarlier": "Lëviz më përpara {{name}}",
+        "moveLater": "Lëviz më pas {{name}}",
+        "moveUp": "Lëviz lart {{exercise}}",
+        "nameOfDay": "Emri i ditës {{index}}",
+        "neverDone": "Asnjëherë",
+        "noDaysInTheProgramme": "Asnjë ditë në program: sa kohë është bosh përdoren stërvitjet automatike.",
+        "notSavedYet": "Ende e paruajtur",
+        "programmeDeleted": "Programi u fshi",
+        "programmeSavedWillSeeIt": "Programi u ruajt: {{name}} do ta gjejë herën tjetër që hap aplikacionin",
+        "remove": "Hiq {{exercise}}",
+        "removeFromTheExcludedList": "Hiq {{exercise}} nga të përjashtuarat",
+        "reps": "Përs.",
+        "restFrom0To600": "pushim nga 0 deri në 600 sekonda",
+        "restS": "Pushim s",
+        "sProgramme": "Programi i {{name}}",
+        "saveProgramme": "Ruaj programin",
+        "saved": "U ruajt",
+        "searchExerciseMuscleOrEquipment": "Kërko ushtrim, muskul ose pajisje",
+        "seconds": "Sekonda",
+        "sensitiveArea": "zonë delikate:",
+        "setsFrom1To10": "seri nga 1 deri në 10",
+        "startFromAnAutomaticDraft": "Nis nga një draft automatik",
+        "supersetWithTheNextOne": "Në superseri me tjetrin",
+        "theAppNoLongerSuggests": "Aplikacioni nuk i propozon më, as si alternativë.",
+        "theAutomaticDraftWillBe": "Drafti automatik do të jetë i disponueshëm kur të plotësojë profilin.",
+        "theMinimumIsAboveThe": "minimumi e kalon maksimumin",
+        "theyExcludedIt": "e ka përjashtuar vetë",
+        "theySeeItEveryTime": "E lexon sa herë që hap seancën.",
+        "to": "deri",
+        "unsavedChanges": "Ndryshime të paruajtura",
+        "weightKg": "Pesha, kg",
+        "weightKgPerHand": "Pesha, kg për dorë",
+        "youChooseExercisesSetsAnd": "Ti zgjedh ushtrimet, seritë dhe përsëritjet. Ku e lë peshën bosh, aplikacioni e përshtat pas çdo seance."
+      },
+      "progress": {
+        "addMeasurements": "Shto matje",
+        "appearsAfterYourFirstWorkout": "Shfaqet pas stërvitjes së parë.",
+        "deleteMeasurements": "Fshi matjet",
+        "fullWeeksInARow": "javë të plota radhazi",
+        "greenRestedOrangeStillTired": "E gjelbër: i pushuar. Portokalli: ende i lodhur. Është një vlerësim nga seritë e tua.",
+        "measurements": "Matjet",
+        "muscleRecovery": "Rikuperimi i muskujve",
+        "oneRepMaxEstimatedFrom": "Maksimumi i vlerësuar nga pesha, përsëritjet dhe rezerva.",
+        "strengthByExercise": "Forca sipas ushtrimit",
+        "trendFromTo": "Ecuria nga {{from}} në {{to}} {{unit}}",
+        "weightHistoryAndTrend": "Historiku dhe ecuria e peshës",
+        "workouts": "stërvitje"
+      },
+      "push": {
+        "addForentraToYourHome": "Shto FORENTRA në ekranin bazë",
+        "doYouWantToGet": "Dëshiron të marrësh njoftime?",
+        "gotIt": "E kuptova",
+        "iCouldntTurnThemOn": "Nuk arrita t'i aktivizoj. Provo përsëri.",
+        "iveSentYouATest": "Të dërgova një njoftim prove.",
+        "notNow": "Jo tani",
+        "notificationsAreOnButThe": "Njoftimet u aktivizuan, por prova nuk u dërgua. Çaktivizoji dhe provo përsëri.",
+        "notificationsAreOnForThis": "Njoftimet janë aktive në këtë pajisje",
+        "notificationsBlockedToTurnThem": "Njoftimet janë të bllokuara. Për t'i riaktivizuar: Cilësimet, Njoftimet, Forentra.",
+        "notificationsBlockedToTurnThemBack": "Njoftimet janë të bllokuara. Për t'i riaktivizuar: mbaj shtypur ikonën e aplikacionit, Informacioni i aplikacionit, Njoftimet. Nëse përdor Chrome pa e instaluar aplikacionin: menyja, Cilësimet, Cilësimet e sajtit, Njoftimet.",
+        "notificationsBlockedTurnThemBack": "Njoftimet janë të bllokuara: riaktivizoji te cilësimet e shfletuesit për këtë faqe.",
+        "onIphoneNotificationsOnlyReach": "Në iPhone njoftimet vijnë vetëm te aplikacioni i shtuar në ekranin bazë. Në Safari prek Ndaj, pastaj Shto në ekranin bazë, dhe hyr prej andej.",
+        "thisBrowserDoesntSupportNotifications": "Ky shfletues nuk i mbështet njoftimet.",
+        "toGetNotificationsOpenThe": "Për të marrë njoftime hape faqen në Safari, prek Ndaj dhe Shto në ekranin bazë, pastaj hyr prej andej.",
+        "turnOff": "Çaktivizo",
+        "turnOnNotifications": "Aktivizo njoftimet"
+      },
+      "story": {
+        "clarityEasyToReadEven": "Qartësia. Lexohet edhe mes dy serive.",
+        "energyItMarksWhatMatters": "Energjia. Shënon atë që ka rëndësi tani.",
+        "focusItRemovesTheRest": "Përqendrimi. Heq pjesën tjetër.",
+        "forentraIsYourPersonalisedTraining": "FORENTRA është platforma jote e stërvitjes së personalizuar, gjithçka në një aplikacion.",
+        "forentraWasBornAmongFriends": "FORENTRA lindi mes miqsh, në palestër. Të njëjtat orare, të njëjtat pajisje dhe e njëjta pyetje para çdo serie: sa kisha ngarkuar herën e fundit?",
+        "howItBegan": "Si lindi",
+        "limeAndBlackGiveForentra": "Lime dhe e zeza i japin FORENTRA një karakter energjik dhe të vendosur. Të tjerat vijnë nga palestra.",
+        "personalCoach": "Trajner personal",
+        "personalisedTraining": "Stërvitje e personalizuar",
+        "planning": "Planifikimi",
+        "programmesExercisesSetsAndReps": "Programe, ushtrime, seri dhe përsëritje.",
+        "sessionCalendarAndWeeklyGoal": "Kalendari i seancave dhe objektivi i javës.",
+        "soWeImaginedTheTool": "Kështu imagjinuam mjetin që na mungonte. Një aplikacion që mban mend çdo seri, propozon peshën e duhur dhe e mban trajnerin afër edhe kur nuk është në sallë.",
+        "theAnswersWereScatteredEverywhere": "Përgjigjet ishin të shpërndara kudo: një fletë e palosur në xhep, një shënim në telefon, kujtesa e atij që ishte pranë. Ndërkohë ai që na ndiqte duhej të mbante mend gjithçka për të gjithë.",
+        "theColours": "Ngjyrat",
+        "theEnergyYouPutIn": "Energjia që vë. Një kilogram, një përsëritje, një javë pas tjetrës.",
+        "theIronOfPlatesAnd": "Hekuri i disqeve dhe i ganterave.",
+        "theNameAndTheSymbol": "Emri dhe simboli",
+        "theSteelOfTheBarbell": "Çeliku i shufrës.",
+        "theStrengthYouBuildIts": "Forca që ndërton. Është baza, gjithçka tjetër mbështetet këtu.",
+        "theSymbolIsAGeometric": "Simboli është një F gjeometrike e drejtuar lart: lëvizje, forcë dhe përmirësim i vazhdueshëm. Përbëhet nga tri tehe, një për çdo fjalë, që lexohen nga poshtë.",
+        "theTrainingThatBringsThem": "Stërvitja që i bashkon. Është tehu më i gjatë dhe drejtohet lart, sepse nuk ka vijë finishi.",
+        "threeWordsFoundInEvery": "Tri fjalë që gjenden në çdo stërvitje, të bashkuara në një.",
+        "whatItDoesForYou": "Çfarë bën për ty",
+        "whereTheNameForentraComes": "Nga vjen emri FORENTRA, çfarë përfaqëson simboli dhe si lindi aplikacioni.",
+        "workoutHistoryWeightsAndPersonal": "Historiku i stërvitjeve, peshat dhe rekordet personale.",
+        "writeToYourCoachWho": "Shkruaji trajnerit tënd, dhe ai të ndjek edhe ndërsa stërvitesh.",
+        "yourCoach": "Trajneri yt,",
+        "yourEvolution": "evolucioni yt.",
+        "yourGoals": "objektivat e tua,"
+      },
+      "today": {
+        "aboutMinutesWeekOf": "{{exercises}}, rreth {{minutes}} minuta. Java: {{done}} nga {{goal}}",
+        "addSuperset": "Shto superseri",
+        "adjustTheSession": "Përshtat seancën",
+        "anyDiscomfortToday": "Ke shqetësime sot?",
+        "automatic": "Automatik",
+        "automaticSupersets": "Superseri automatike",
+        "backToBackThenRest": "Njëra pas tjetrës, pastaj pushim {{time}}",
+        "backToSProgramme": "Kthehu te programi i {{name}}",
+        "chooseTheFirstExercise": "Zgjidh ushtrimin e parë",
+        "completed": "E përfunduar",
+        "continue": "Vazhdo: {{exercise}}",
+        "dataSavedOnlyOnThis": "Të dhënat janë ruajtur vetëm në këtë pajisje: hyr në Claude për t'i ruajtur online.",
+        "historySavedOnline": "Historiku u ruajt online.",
+        "howAreYouToday": "Si je sot?",
+        "howMuchTimeDoYou": "Sa kohë ke?",
+        "iPairExercisesForDifferent": "Bashkoj ushtrime për muskuj të ndryshëm: të njëjtat seri në më pak kohë, por kërkon më shumë frymë.",
+        "iRemoveTheExercisesThat": "I heq nga programi ushtrimet që ngarkojnë atë zonë. Me dhimbje të fortë ose ënjtje mos u stërvit: shko te mjeku.",
+        "iTrainThemLessOr": "I stërvis më pak ose i kaloj.",
+        "jointDiscomfortToday": "Shqetësim në kyçe sot",
+        "justTheBar": "Vetëm shufra",
+        "kgPerSide": "kg për anë",
+        "kgShort": ", mungojnë {{kg}} kg",
+        "markAsCompleted": "Shëno si të përfunduar",
+        "mtwtfss": "HMMEPSD",
+        "no": "Jo",
+        "normal": "Normal",
+        "note": "Shënim: {{note}}",
+        "ofSetsDoneMinutes": "{{done}} nga {{total}}, {{sets}} seri të bëra, {{minutes}} minuta",
+        "onlineStorageFullDeleteSome": "Hapësira online është plot: fshi disa seanca të vjetra.",
+        "programmeBy": "Programi i",
+        "rest": "Pushim {{time}}",
+        "reviewTheLastExercise": "Rishiko ushtrimin e fundit",
+        "savedOnYourPhoneWaiting": "U ruajt në telefon, në pritje të sinkronizimit.",
+        "sessionInProgress": "Seanca në vazhdim",
+        "soreMuscles": "Muskuj të lodhur",
+        "startWorkout": "Fillo stërvitjen",
+        "theChosenMusclesStillNeed": "Muskujt e zgjedhur duhet ende të rikuperohen, ose filtrat përjashtojnë gjithçka. Ndrysho muskujt ose dhimbjet më sipër.",
+        "timeMusclesSupersetsAches": "Koha, muskujt, superseritë, dhimbjet",
+        "tired": "I lodhur",
+        "todayIPreferTheAutomatic": "Sot preferoj seancën automatike",
+        "todaysExercises": "Ushtrimet e sotme",
+        "trainersWeight": "Pesha e trajnerit",
+        "under20KgUseA": "Nën 20 kg: përdor një shufër më të lehtë.",
+        "updatedOn": ", përditësuar më {{date}}.",
+        "weightChosenByYou": "Pesha e zgjedhur nga ti",
+        "whatAreWeTraining": "Çfarë stërvisim?",
+        "withA20KgBar": "Me shufër 20 kg{{missing}}",
+        "withSharpPainOrSwelling": "Me dhimbje të fortë ose ënjtje mos u stërvit: shko te mjeku.",
+        "yes": "Po",
+        "yourSession": "Seanca jote"
+      },
+      "trainer": {
+        "best": "{{prefix}}Rekordi {{best}}, {{sessions}}.",
+        "choosingTheFirstExercise": "Po zgjedh ushtrimin e parë.",
+        "daysAWeekKg": "{{goal}}, {{level}}, {{days}} ditë në javë, {{kg}} kg",
+        "daysAgo": "{{days}} ditë më parë",
+        "discomfortInTheLast30": "Shqetësime në 30 ditët e fundit",
+        "discomfortReportedInTheLast": "Shqetësim i raportuar në 14 ditët e fundit",
+        "doneInAdditionOrInstead": "Të bëra shtesë ose në vend të tyre: {{exercises}}.",
+        "estimatedOneRepMax": "Maksimumi i vlerësuar.",
+        "everyone": "Të gjithë personat",
+        "finished": "Përfundoi: {{sets}}",
+        "fromTheProgrammeOf": "Nga programi: {{done}} nga {{total}}.",
+        "fromTo": "Nga {{from}} në {{to}} {{unit}}",
+        "hasntFilledInTheProfile": "Nuk e ka plotësuar ende profilin",
+        "inactiveForDays": "Pa stërvitje prej {{days}} ditësh",
+        "lastSignalAgoTheyMay": "Sinjali i fundit {{time}} më parë: mund të jetë pa rrjet ose në pushim.",
+        "lastWorkout": "Stërvitja e fundit {{date}}",
+        "lastWorkout2": "stërvitja e fundit",
+        "live": "Drejtpërdrejt",
+        "messages": "Mesazhet",
+        "minute": "minutë",
+        "newMessage": "mesazh i ri",
+        "noExercisesLoggedYet": "Ende asnjë ushtrim i regjistruar.",
+        "noOneAssigned": "Askush i caktuar",
+        "noProgrammeAutomaticWorkoutsAre": "Asnjë program: përdoren stërvitjet automatike.{{hint}}",
+        "noSessions": "Asnjë seancë.",
+        "noWorkoutsInTheLast": "Asnjë stërvitje në 60 ditët e fundit",
+        "notDone": "Të pabëra: {{exercises}}.",
+        "notTrainingRightNow": "Nuk po stërvitet tani.",
+        "peopleYouCoachForentra": "Personat që ndjek, FORENTRA",
+        "programme": "Programi",
+        "programmeLastEdited": "Programi: {{days}}. Ndryshuar më {{date}}.{{hint}}",
+        "progressByExercise": "Përparimi sipas ushtrimit",
+        "reportedDiscomfortOnThisExercise": "Raportoi shqetësim në këtë ushtrim.",
+        "reserve": "rezerva {{value}}",
+        "resting": "Po pushon",
+        "sensitiveAreas": "Zona delikate:",
+        "session": "seancë",
+        "sessionOf": "Seanca: {{done}} nga {{total}}",
+        "setOf": "Seria {{index}} nga {{total}}{{hint}}",
+        "setsKgLifted": "{{exercises}}, {{sets}} seri, {{kg}} kg të ngritura",
+        "startedAgo": "{{title}}, filloi para {{time}}. {{status}}",
+        "target": ", objektivi {{target}}",
+        "this": "Kjo",
+        "thisWeek": "{{people}}, {{trained}} {{verb}} këtë javë",
+        "thisWeek2": "këtë javë",
+        "toDo": "Për t'u bërë",
+        "today": "sot",
+        "trained": "i stërvitur",
+        "trained2": "të stërvitur",
+        "trainingNow": "Po stërvitet tani{{exercise}}",
+        "trainingNowWatchLive": "Po stërvitet: shiko drejtpërdrejt",
+        "updatedJustNow": "U përditësua tani.",
+        "weighIn": "peshim",
+        "weighIns": "peshime",
+        "whenTheAdminAssignsYou": "Kur administratori të të caktojë një person, e gjen këtu me ecurinë e tij.",
+        "workoutFinishedYoullFindIt": "Stërvitja përfundoi. E gjen te Ecuria, poshtë Seancat.",
+        "workoutsIn4Weeks": "stërvitje në 4 javë",
+        "workoutsPerWeek": "Stërvitje në javë",
+        "yesterday": "dje",
+        "youHaveAnUnsavedDraft": "Ke një draft të paruajtur.",
+        "youHaveUnsavedChanges": "Ke ndryshime të paruajtura."
+      },
+      "workout": {
+        "afterTheSetTapHow": "Pasi mbaron seria, prek sa {{label}}",
+        "alternatives": "Alternativat",
+        "backToSession": "Kthehu te seanca",
+        "chooseExercise": "Zgjidh ushtrimin",
+        "chooseTheFirstExerciseIll": "Zgjidh ushtrimin e parë: të propozoj peshën dhe përsëritjet.",
+        "comfortable": "komode",
+        "doAnotherSet": "Bëj edhe një seri",
+        "done": "U bë: {{sets}}.",
+        "easy": "e lehtë",
+        "editSets": "Ndrysho seritë",
+        "emptySessionNotSaved": "Seancë bosh, nuk u ruajt",
+        "endTheWorkout": "Mbylle stërvitjen",
+        "enterTheRepsYouDid": "Shkruaj përsëritjet e bëra",
+        "exerciseNote": "Shënim për ushtrimin",
+        "exerciseOf": "Ushtrimi {{index}} nga {{total}}",
+        "exerciseSkipped": "Ushtrimi u kalua.",
+        "go": "Nisu",
+        "goRightAway": ": vazhdo menjëherë",
+        "hard": "e rëndë",
+        "iFeelDiscomfort": "Ndiej shqetësim",
+        "iWontSuggestItFor": "Nuk do ta propozoj për dy javë. Nëse shqetësimi është i lehtë, mund të provosh:",
+        "justRight": "e duhur",
+        "kgLifted": "kg të ngritura",
+        "lastOfTheRoundRest": "I fundit i raundit: pas kësaj serie pushon.",
+        "lastSetDone": "Seria e fundit u bë",
+        "lastTimeBest": "Herën e fundit ({{date}}): {{sets}}. Rekordi: {{best}}.",
+        "lessRest": "Më pak pushim",
+        "log": "Regjistro",
+        "machineTaken": "Makina është e zënë",
+        "maxedOut": "në limit",
+        "moreRest": "Më shumë pushim",
+        "newRecord": "Rekord i ri:",
+        "next": "Pastaj",
+        "next2": "Pastaj {{set}}",
+        "nextExercise": "Ushtrimi tjetër",
+        "nextTime": "Herën tjetër",
+        "noHistoryForThisExercise": "Nuk ka historik për këtë ushtrim.",
+        "noSuitableAlternativeWithYour": "Nuk ka alternativë të përshtatshme me pajisjet e tua: kalo te ushtrimi tjetër.",
+        "noteSeat4WideGrip": "Shënim: ndenjësja 4, kapje e gjerë",
+        "painIsNotEffortStop": "Dhimbja nuk është lodhje: ndërprite këtë ushtrim. Nëse është e fortë, me ënjtje, mpirje ose dhimbje gjoksi, mbylle stërvitjen dhe fol me një mjek; për dhimbje gjoksi ose vështirësi në frymëmarrje telefono 112.",
+        "ready": "Gati",
+        "recordsBroken": "Rekorde të thyera:",
+        "reps": "{{reps}} përs.",
+        "repsYouHadLeft": "përsëritje të kishin mbetur",
+        "rest": "Pushim",
+        "restAtEndOfRound": "pushim në fund të raundit",
+        "restBetweenSets": "pushim mes serive",
+        "same": "njësoj",
+        "sameMuscle": "I njëjti muskul: {{muscle}}.",
+        "secondsInReserveStepsYou": "rezerva të kishin mbetur",
+        "setOf": "Seria {{index}} nga {{total}}",
+        "skip": "Kalo",
+        "skipAndMoveOn": "Kaloje dhe vazhdo",
+        "start": "Nis",
+        "stopForAMoment": "Ndalo një moment",
+        "suggested": "Propozuar",
+        "suggested2": "Propozimi: {{set}}",
+        "supersetOf": "Superseri, {{index}} nga {{total}}{{hint}}",
+        "thenRightAwayNoRest": "Pastaj menjëherë, pa pushim:",
+        "toAvoid": "Për t'u shmangur:",
+        "trainersNote": "Shënim nga trajneri:",
+        "warmUp10RepsWith": "Ngrohje: 10 përsëritje me {{first}} kg, pastaj 5 me {{second}} kg. Nuk llogariten në historik.",
+        "workoutFinished": "Stërvitja përfundoi"
+      }
+    },
+    "shared": {
+      "account": "Llogaria",
+      "addExercise": "Shto ushtrim",
+      "and": "dhe",
+      "backToTheApp": "Kthehu te aplikacioni",
+      "bodyWeight": "Pesha e trupit",
+      "calendar": "Kalendari",
+      "cancel": "Anulo",
+      "cancelTheSession": "Anulo seancën",
+      "close": "Mbyll",
+      "day": "Dita",
+      "delete": "Fshi",
+      "delete2": "Të fshihet {{name}}?",
+      "discomfortReported": "Shqetësim i raportuar",
+      "done": "U bë",
+      "energised": "Plot energji",
+      "everything": "Gjithçka",
+      "exercise": "Ushtrimi",
+      "exercise2": "ushtrim",
+      "exercises": "ushtrime",
+      "exercises2": "Ushtrimet",
+      "feedbackAndReports": "Komente dhe raportime",
+      "finishWorkout": "Përfundo stërvitjen",
+      "freeWorkout": "Stërvitje e lirë",
+      "goal": "Objektivi",
+      "history": "Historiku",
+      "illLetYouKnowWhen": "Të njoftoj kur të shkruan një person që ndjek.",
+      "language": "Gjuha",
+      "logOut": "Dil",
+      "message": "Mesazhi",
+      "minutes": "minuta",
+      "newMessages": "mesazhe të reja",
+      "nextMonth": "Muaji tjetër",
+      "noConnection": "Nuk ka lidhje",
+      "none": "Asnjë",
+      "note": "Shënim",
+      "notifications": "Njoftimet",
+      "of": "{{done}} nga {{total}}",
+      "people": "persona",
+      "peopleYouCoach": "Personat që ndjek",
+      "person": "person",
+      "previousMonth": "Muaji i kaluar",
+      "progress": "Përparimi",
+      "reactivate": "Riaktivizo",
+      "reply": "Përgjigja:",
+      "reps": "përsëritje",
+      "reps2": "përs.",
+      "reserve": "Rezerva",
+      "save": "Ruaj",
+      "search": "Kërko",
+      "sections": "Seksionet",
+      "send": "Dërgo",
+      "sessions": "seanca",
+      "sessions2": "Seancat",
+      "sets": "seri",
+      "sets2": "Seri",
+      "setsThisWeek": "Seritë e kësaj jave",
+      "skipExercise": "Kalo ushtrimin",
+      "skipped": "E kaluar",
+      "strength3SessionsNeeded": "forca: duhen 3 seanca",
+      "strengthSinceTheFirstTime": "forca nga hera e parë",
+      "superset": "Superseri",
+      "theChartNeedsAtLeast": "Duhen të paktën dy regjistrime për grafikun.",
+      "theStoryOfForentra": "Historia e FORENTRA",
+      "today": "Sot",
+      "train": "Stërvitu",
+      "trainer": "Trajneri",
+      "trend": "Ecuria",
+      "user": "përdorues",
+      "user2": "Përdorues",
+      "weighInHistory": "Historiku i peshimeve",
+      "weight": "Pesha",
+      "weight2": "pesha",
+      "weightInKg": "Pesha në kg",
+      "workout": "Stërvitja",
+      "youHaveWorkoutsNotYet": "Ke stërvitje që nuk janë ruajtur ende online: hape aplikacionin me rrjet aktiv, pastaj dil.",
+      "youNeedAConnectionTry": "Duhet lidhje interneti. Provo përsëri.",
+      "yourPersonalisedTrainingPlatformFollow": "Platforma jote e stërvitjes së personalizuar: ndiq programet e trajnerit, regjistro rezultatet dhe kontrollo përparimin.",
+      "yourProfile": "Profili yt"
+    },
+    "enums": {
+      "Muscle": {
+        "petto": "Gjoksi",
+        "dorso": "Shpina",
+        "spalle": "Supet",
+        "bicipiti": "Bicepsi",
+        "tricipiti": "Tricepsi",
+        "quadricipiti": "Kuadricepsi",
+        "femorali": "Kofsha e pasme",
+        "glutei": "Vithet",
+        "adduttori": "Aduktorët",
+        "polpacci": "Pulpat",
+        "addome": "Barku",
+        "lombari": "Mesi"
+      },
+      "Equipment": {
+        "macchina": "Makina",
+        "cavi": "Kabllo",
+        "manubri": "Gantera",
+        "bilanciere": "Shufër",
+        "corpo": "Pesha e trupit",
+        "cardio": "Kardio"
+      },
+      "BodyArea": {
+        "spalle": "Supet",
+        "schiena": "Mesi",
+        "ginocchia": "Gjunjët",
+        "gomiti": "Bërrylat dhe kyçet",
+        "anche": "Legeni dhe ijet"
+      },
+      "Goal": {
+        "massa": "Masë muskulore",
+        "forza": "Forcë",
+        "dimagrimento": "Rënie në peshë",
+        "salute": "Mbajtja në formë"
+      },
+      "Level": {
+        "0": "Fillestar",
+        "1": "Mesatar",
+        "2": "I avancuar"
+      },
+      "Focus": {
+        "full": "I gjithë trupi",
+        "upper": "Pjesa e sipërme",
+        "lower": "Pjesa e poshtme",
+        "push": "Shtytje",
+        "pull": "Tërheqje",
+        "legs": "Këmbët"
+      },
+      "SessionTitle": {
+        "free": "Stërvitje e lirë",
+        "workout": "Stërvitja"
+      },
+      "Unit": {
+        "sec": "sekonda",
+        "rip": "përsëritje",
+        "min": "minuta",
+        "kg": "kg"
+      },
+      "Measure": {
+        "kg": "Pesha (kg)",
+        "vita": "Beli (cm)",
+        "petto": "Gjoksi (cm)",
+        "braccio": "Krahu (cm)",
+        "coscia": "Kofsha (cm)"
+      },
+      "CardioSetting": {
+        "livello": "niveli",
+        "v": "km/h",
+        "p": "pjerrësia %"
+      },
+      "Role": {
+        "user": "Përdorues",
+        "trainer": "Trajneri",
+        "admin": "Admin"
+      },
+      "AuditAction": {
+        "create": "Llogaria u krijua",
+        "disable": "Çaktivizuar",
+        "enable": "Riaktivizuar",
+        "rename": "Emri i përdoruesit u ndryshua",
+        "reset": "Fjalëkalim i ri i përkohshëm",
+        "revoke": "U shkëput kudo",
+        "role": "Roli u ndryshua",
+        "trainer": "Trajneri u caktua",
+        "delete": "Llogaria u fshi"
+      },
+      "TicketKind": {
+        "problema": "Problem",
+        "idea": "Ide",
+        "altro": "Tjetër"
+      },
+      "TicketHint": {
+        "problema": "Çfarë po bëje dhe çfarë ndodhi?",
+        "idea": "Çfarë do të doje të gjeje në aplikacion?",
+        "altro": "Shkruaj këtu"
+      }
+    },
+    "apiErrors": {
+      "generic": "Veprimi dështoi",
+      "loginRequired": "Duhet të hysh",
+      "passwordChangeRequired": "Ndrysho më parë fjalëkalimin e përkohshëm",
+      "forbidden": "Nuk ke leje për këtë faqe",
+      "unavailable": "Shërbimi nuk është i disponueshëm. Provo përsëri pas pak.",
+      "missingSecret": "SESSION_SECRET (të paktën 32 karaktere) mungon në Vercel.",
+      "badAdminEnv": "ADMIN_PASSWORD duhet të ketë të paktën 10 karaktere dhe ADMIN_USER vetëm shkronja, numra, pikë, vizë.",
+      "invalidRequest": "Kërkesë e pavlefshme",
+      "invalidData": "Të dhëna të pavlefshme",
+      "tooManyAttempts": "Shumë përpjekje. Provo përsëri pas 15 minutash.",
+      "tooManyRequests": "Shumë kërkesa: provo përsëri më vonë",
+      "tempPasswordExpired": "Fjalëkalimi i përkohshëm ka skaduar: kërkoji administratorit një të ri",
+      "badCredentials": "Përdorues ose fjalëkalim i gabuar",
+      "passwordTooShort": "Fjalëkalimi i ri duhet të ketë të paktën 10 karaktere",
+      "wrongPassword": "Fjalëkalimi aktual nuk është i saktë",
+      "samePassword": "Zgjidh një fjalëkalim të ndryshëm nga ai aktual",
+      "pushUnsupported": "Kjo pajisje nuk mund të marrë njoftime",
+      "personNotFound": "Personi nuk u gjet",
+      "noTrainer": "Nuk ke një trajner të caktuar",
+      "messageLength": "Mesazhi duhet të ketë nga 1 deri në 2000 karaktere",
+      "tooManyMessages": "Shumë mesazhe: provo përsëri pas disa minutash",
+      "ticketTooShort": "Zgjidh llojin dhe shkruaj të paktën disa fjalë",
+      "tooManyTickets": "Ke dërguar shumë raportime: provo përsëri pas një ore",
+      "ticketNotFound": "Raportimi nuk u gjet",
+      "invalidProgram": "Program i pavlefshëm: kontrollo seritë, përsëritjet dhe pushimet",
+      "otherUserSession": "Sesion i një përdoruesi tjetër",
+      "storageFull": "Hapësira është plot",
+      "invalidUsername": "Emri i përdoruesit: nga 3 deri në 32 karaktere, vetëm shkronja, numra, pikë, vizë",
+      "invalidRoleOrTrainer": "Rol ose trajner i pavlefshëm",
+      "usernameTaken": "Ky emër përdoruesi ekziston tashmë",
+      "ownAccountLimits": "Në llogarinë tënde mund të ndryshosh vetëm emrin dhe trajnerin",
+      "invalidTrainer": "Trajner i pavlefshëm",
+      "userNotFound": "Përdoruesi nuk u gjet",
+      "cannotDelete": "Nuk mund ta fshish këtë llogari",
+      "invalidLang": "Gjuhë e pavlefshme"
+    },
+    "exercises": {
+      "chestpress": {
+        "name": "Chest press",
+        "phases": [
+          "Shty, nxirr frymën",
+          "Kthehu ngadalë, merr frymë"
+        ],
+        "setup": "Ngrije ndenjësen derisa dorezat të jenë në mes të gjoksit. Këmbët të sheshta në tokë, shpina dhe koka te mbështetësja.",
+        "steps": [
+          "Çoji shpatullat prapa dhe poshtë, kundër mbështetëses.",
+          "Shty përpara pa i bllokuar bërrylat.",
+          "Kthehu në 2-3 sekonda, derisa duart të afrohen te gjoksi."
+        ],
+        "mistakes": [
+          {
+            "title": "Shpina që shkëputet",
+            "fix": "Mbaji shpatullat të ngjitura. Nëse nuk mundesh, hiq një pllakë."
+          },
+          {
+            "title": "Dorezat tepër lart",
+            "fix": "Rregullo ndenjësen: duart duhet të jenë nën vijën e supeve."
+          },
+          {
+            "title": "Bërrylat e hapura në 90°",
+            "fix": "Mbaji pak më poshtë se supet, rreth 45-60° nga trupi."
+          }
+        ],
+        "wrong": "Shpina e shkëputur nga mbështetësja"
+      },
+      "incline": {
+        "name": "Shtytje e pjerrët në makinë",
+        "phases": [
+          "Shty lart, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Ndenjësja e rregulluar që dorezat të nisin nga pjesa e sipërme e gjoksit.",
+        "steps": [
+          "Gjoksi lart, shpatullat e shtrënguara.",
+          "Shty lart dhe pak përpara.",
+          "Zbrit me kontroll derisa të prekësh lehtë gjoksin."
+        ],
+        "mistakes": [
+          {
+            "title": "Supet drejt veshëve",
+            "fix": "Uli supet para çdo serie."
+          },
+          {
+            "title": "Shpina shumë e harkuar",
+            "fix": "Mbaji vithet në ndenjëse dhe barkun aktiv."
+          },
+          {
+            "title": "Kërcim poshtë",
+            "fix": "Ndalo një çast para se të shtysh."
+          }
+        ],
+        "wrong": "Vithet e ngritura, shpina e harkuar"
+      },
+      "pecdeck": {
+        "name": "Pec deck",
+        "phases": [
+          "Mbyll, nxirr frymën",
+          "Hap ngadalë, merr frymë"
+        ],
+        "setup": "Ndenjësja në lartësinë ku dorezat janë në linjë me supet.",
+        "steps": [
+          "Shpina e palëvizur dhe gjoksi lart.",
+          "Çoji duart para gjoksit me bërryla pak të përkulur, shtrëngo një sekondë.",
+          "Hapi ngadalë pa kaluar vijën e supeve."
+        ],
+        "mistakes": [
+          {
+            "title": "Bërrylat që ulen",
+            "fix": "Mbaji në lartësinë e supeve ose pak më poshtë."
+          },
+          {
+            "title": "Hapje e tepruar",
+            "fix": "Ndalo kur ndien gjoksin të zgjatur, pa dhimbje përpara supit."
+          },
+          {
+            "title": "Shtytje me duar",
+            "fix": "Mendo të mbyllësh me bërryla."
+          }
+        ],
+        "wrong": "Bërrylat që bien poshtë"
+      },
+      "bench": {
+        "name": "Shtytje në stol me shufër",
+        "phases": [
+          "Shty, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Sytë nën shufër, këmbët të ngulura. Përdor bllokuesit dhe kërko ndihmë ose siguresat kur pesha është e madhe.",
+        "steps": [
+          "Shpatullat të shtrënguara dhe poshtë, hark i vogël natyral.",
+          "Zbrit derisa të prekësh lehtë pjesën e poshtme të gjoksit.",
+          "Shty lart dhe pak drejt fytyrës."
+        ],
+        "mistakes": [
+          {
+            "title": "Vithet që ngrihen",
+            "fix": "Ule peshën dhe shty me këmbë pa u ngritur."
+          },
+          {
+            "title": "Kyçet e përkulura",
+            "fix": "Shufra mbi kyç, jo mbi gishta."
+          },
+          {
+            "title": "Kërcim mbi gjoks",
+            "fix": "Preke me kontroll dhe rinis."
+          }
+        ],
+        "wrong": "Vithet e shkëputura nga stoli"
+      },
+      "dbbench": {
+        "name": "Shtytje në stol me gantera",
+        "phases": [
+          "Shty, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Vendosi ganterat mbi kofshë, pastaj shtrihu duke i shoqëruar me gjunjë.",
+        "steps": [
+          "Shpatullat të shtrënguara, këmbët në tokë.",
+          "Zbrit me bërrylat rreth 45° nga trupi.",
+          "Shty pa i përplasur ganterat."
+        ],
+        "mistakes": [
+          {
+            "title": "Zbritje tepër e thellë",
+            "fix": "Ndalo kur bërrylat janë pak nën stol."
+          },
+          {
+            "title": "Ganterat që lëkunden",
+            "fix": "Ule peshën dhe ngadalëso zbritjen."
+          },
+          {
+            "title": "Vithet e ngritura",
+            "fix": "Shty me këmbë, por qëndro në stol."
+          }
+        ],
+        "wrong": "Zbritje tepër e thellë"
+      },
+      "latpull": {
+        "name": "Tërheqje vertikale (lat machine)",
+        "phases": [
+          "Tërhiq poshtë, nxirr frymën",
+          "Ngjitu ngadalë, merr frymë"
+        ],
+        "setup": "Blloko kofshët nën rul. Kapje pak më e gjerë se supet.",
+        "steps": [
+          "Së pari uli supet, pastaj përkul bërrylat.",
+          "Çoje shufrën drejt pjesës së sipërme të gjoksit.",
+          "Ngjitu derisa të shtrihen krahët, pa e lëshuar."
+        ],
+        "mistakes": [
+          {
+            "title": "Trupi që lëkundet",
+            "fix": "Qëndro pothuajse drejt. Nëse duhet të lëkundesh, pesha është e tepërt."
+          },
+          {
+            "title": "Shufra pas qafës",
+            "fix": "Tërhiqe gjithmonë para fytyrës."
+          },
+          {
+            "title": "Vetëm krahët",
+            "fix": "Mendo t'i çosh bërrylat në xhepa."
+          }
+        ],
+        "wrong": "Trupi i hedhur prapa"
+      },
+      "seatedrow": {
+        "name": "Tërheqje horizontale në kabllo",
+        "phases": [
+          "Tërhiq te kërthiza, nxirr frymën",
+          "Zgjat ngadalë, merr frymë"
+        ],
+        "setup": "Këmbët në platforma, gjunjët të butë, shpina drejt para se ta shkëputësh peshën.",
+        "steps": [
+          "Gjoksi lart, supet poshtë.",
+          "Tërhiq drejt kërthizës duke shtrënguar shpatullat.",
+          "Zgjati krahët duke e mbajtur trupin të palëvizur."
+        ],
+        "mistakes": [
+          {
+            "title": "Shpina që shkon para e prapa",
+            "fix": "Lëviz vetëm krahët dhe shpatullat."
+          },
+          {
+            "title": "Supet e ngritura",
+            "fix": "Largoji supet nga veshët."
+          },
+          {
+            "title": "Shpina e kërrusur në zgjatje",
+            "fix": "Ndalo para se të humbasësh pozicionin drejt."
+          }
+        ],
+        "wrong": "Trupi që lëkundet"
+      },
+      "rowmachine": {
+        "name": "Vozitje me gjoks të mbështetur",
+        "phases": [
+          "Tërhiq, nxirr frymën",
+          "Zgjat ngadalë, merr frymë"
+        ],
+        "setup": "Gjoksi te mbështetësja, ndenjësja që i sjell dorezat në fund të kraharorit.",
+        "steps": [
+          "Qëndro në kontakt me jastëkun.",
+          "Tërhiqi bërrylat prapa dhe shtrëngo shpatullat.",
+          "Zgjat me kontroll, pa i lënë peshat të preken."
+        ],
+        "mistakes": [
+          {
+            "title": "Gjoksi që shkëputet",
+            "fix": "Lehtësoje: jastëku shërben për ta mbajtur trupin."
+          },
+          {
+            "title": "Supet e ngritura",
+            "fix": "Mbaje qafën të gjatë."
+          },
+          {
+            "title": "Lëvizje e shkurtër",
+            "fix": "Zgjati mirë krahët në çdo përsëritje."
+          }
+        ],
+        "wrong": "Gjoksi i shkëputur nga jastëku"
+      },
+      "dbrow": {
+        "name": "Vozitje me ganterë",
+        "phases": [
+          "Tërhiq drejt ijës, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Gjuri dhe dora e së njëjtës anë në stol, shpina gati paralele me tokën. Bëj të njëjtin numër për çdo anë.",
+        "steps": [
+          "Qafa në linjë me shpinën.",
+          "Çoje bërrylin drejt ijës.",
+          "Zbrit derisa krahu të shtrihet."
+        ],
+        "mistakes": [
+          {
+            "title": "Trupi që rrotullohet",
+            "fix": "Mbaji supet paralele me tokën."
+          },
+          {
+            "title": "Tërheqja drejt supit",
+            "fix": "Gantera shkon drejt ijës."
+          },
+          {
+            "title": "Shpina e kërrusur",
+            "fix": "Gjoksi jashtë dhe barku aktiv."
+          }
+        ],
+        "wrong": "Shpina e kërrusur"
+      },
+      "shoulderpress": {
+        "name": "Shoulder press",
+        "phases": [
+          "Shty lart, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Dorezat në lartësinë e veshëve ose pak më poshtë. Shpina e mbështetur.",
+        "steps": [
+          "Barku aktiv, brinjët poshtë.",
+          "Shty lart pa i bllokuar bërrylat.",
+          "Zbrit deri në lartësinë e mjekrës."
+        ],
+        "mistakes": [
+          {
+            "title": "Shpina e harkuar",
+            "fix": "Shtrëngo barkun dhe ule peshën."
+          },
+          {
+            "title": "Koka përpara",
+            "fix": "Mbaje te mbështetësja."
+          },
+          {
+            "title": "Zbritje tepër poshtë",
+            "fix": "Ndalo nëse ndien shqetësim përpara supit."
+          }
+        ],
+        "wrong": "Shpina e harkuar"
+      },
+      "dbpress": {
+        "name": "Shtytje supesh me gantera",
+        "phases": [
+          "Shty lart, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Stoli pothuajse vertikal. Ngriji ganterat duke u ndihmuar me gjunjë.",
+        "steps": [
+          "Bërrylat pak përpara.",
+          "Shty lart, kyçet mbi bërryla.",
+          "Zbrit deri te veshët."
+        ],
+        "mistakes": [
+          {
+            "title": "Shpina e harkuar",
+            "fix": "Brinjët poshtë, vithet të shtrënguara."
+          },
+          {
+            "title": "Bërrylat tepër prapa",
+            "fix": "Çoji pak para trupit."
+          },
+          {
+            "title": "Hov me këmbët",
+            "fix": "Nëse duhet hov, ule peshën."
+          }
+        ],
+        "wrong": "Shpina e harkuar"
+      },
+      "lateral": {
+        "name": "Ngritje anësore",
+        "phases": [
+          "Ngri, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Në këmbë, ganterat anash, bërrylat pak të përkulur.",
+        "steps": [
+          "Drejtoje lëvizjen me bërryla.",
+          "Ndalo kur krahët janë paralelë me tokën.",
+          "Zbrit në 2-3 sekonda."
+        ],
+        "mistakes": [
+          {
+            "title": "Duart mbi supe",
+            "fix": "Ndalo në lartësinë e supeve."
+          },
+          {
+            "title": "Hov me trupin",
+            "fix": "Qëndro pa lëvizur dhe ule peshën."
+          },
+          {
+            "title": "Supet e ngritura",
+            "fix": "Mendo t'i largosh duart, jo t'i ngresh."
+          }
+        ],
+        "wrong": "Krahët përtej vijës së supeve"
+      },
+      "reversefly": {
+        "name": "Pec deck i kundërt",
+        "phases": [
+          "Hap, nxirr frymën",
+          "Mbyll ngadalë, merr frymë"
+        ],
+        "setup": "Gjoksi te jastëku, dorezat në lartësinë e supeve.",
+        "steps": [
+          "Krahët pothuajse të shtrirë.",
+          "Hapi jashtë deri te vija e supeve.",
+          "Mbylli ngadalë pa i lënë peshat të preken."
+        ],
+        "mistakes": [
+          {
+            "title": "Supet e ngritura",
+            "fix": "Uli para se të hapësh."
+          },
+          {
+            "title": "Shkulje në fillim",
+            "fix": "Nis ngadalë, pesha duhet të jetë e lehtë."
+          },
+          {
+            "title": "Gjoksi i shkëputur",
+            "fix": "Qëndro te jastëku gjatë gjithë serisë."
+          }
+        ],
+        "wrong": "Supet drejt veshëve"
+      },
+      "dbcurl": {
+        "name": "Përkulje bicepsi me gantera",
+        "phases": [
+          "Ngjitu, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Në këmbë, bërrylat pranë trupit, pëllëmbët përpara.",
+        "steps": [
+          "Bërrylat të palëvizur, kyçet drejt.",
+          "Ngjitu derisa të tkurret bicepsi.",
+          "Zbrit derisa të shtrihet krahu."
+        ],
+        "mistakes": [
+          {
+            "title": "Hov me shpinën",
+            "fix": "Qëndro pa lëvizur: nëse lëkundesh, ule peshën."
+          },
+          {
+            "title": "Bërrylat përpara",
+            "fix": "Mbaji të fiksuar pranë trupit."
+          },
+          {
+            "title": "Zbritje e shpejtë",
+            "fix": "Numëro deri në tre."
+          }
+        ],
+        "wrong": "Hov me shpinën"
+      },
+      "cablecurl": {
+        "name": "Përkulje bicepsi në kabllo",
+        "phases": [
+          "Ngjitu, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Rrotulla poshtë, një hap prapa, bërrylat pranë trupit.",
+        "steps": [
+          "Trupi drejt dhe i palëvizur.",
+          "Përkul bërrylat deri në tkurrje.",
+          "Zbrit duke i rezistuar kabllos."
+        ],
+        "mistakes": [
+          {
+            "title": "Bërrylat që lëvizin",
+            "fix": "Bllokoji pranë trupit."
+          },
+          {
+            "title": "Trupi prapa",
+            "fix": "Ule peshën."
+          },
+          {
+            "title": "Kyçet e përkulura",
+            "fix": "Mbaji në linjë me parakrahun."
+          }
+        ],
+        "wrong": "Trupi i hedhur prapa"
+      },
+      "preacher": {
+        "name": "Përkulje bicepsi në makinë",
+        "phases": [
+          "Ngjitu, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Sqetullat te jastëku, bërrylat në linjë me boshtin e makinës.",
+        "steps": [
+          "Krahët të palëvizur mbi jastëk.",
+          "Përkul deri në tkurrje.",
+          "Zbrit derisa krahët të jenë pothuajse të shtrirë."
+        ],
+        "mistakes": [
+          {
+            "title": "Bërrylat që ngrihen",
+            "fix": "Mbaje të gjithë krahun të mbështetur."
+          },
+          {
+            "title": "Shtrirje e menjëhershme",
+            "fix": "Ngadalëso në centimetrat e fundit."
+          },
+          {
+            "title": "Ndenjësja e gabuar",
+            "fix": "Bërryli duhet të përputhet me boshtin."
+          }
+        ],
+        "wrong": "Bërrylat e shkëputura nga jastëku"
+      },
+      "pushdown": {
+        "name": "Shtytje poshtë në kabllo",
+        "phases": [
+          "Shty poshtë, nxirr frymën",
+          "Ngjitu ngadalë, merr frymë"
+        ],
+        "setup": "Rrotulla lart, bërrylat pranë trupit, trupi pak i pjerrët.",
+        "steps": [
+          "Bërrylat të fiksuar.",
+          "Shtriji krahët dhe tkurr një sekondë.",
+          "Ngjitu deri në rreth 90°."
+        ],
+        "mistakes": [
+          {
+            "title": "Bërrylat që hapen",
+            "fix": "Mbaji ngjitur me trupin."
+          },
+          {
+            "title": "Shtytja me supe",
+            "fix": "Lëviz vetëm parakrahun."
+          },
+          {
+            "title": "Ngjitje tepër lart",
+            "fix": "Ndalo kur parakrahu është paralel me tokën."
+          }
+        ],
+        "wrong": "Bërrylat që shkojnë përpara"
+      },
+      "overhead": {
+        "name": "Shtrirje mbi kokë",
+        "phases": [
+          "Shtri, nxirr frymën",
+          "Përkul ngadalë, merr frymë"
+        ],
+        "setup": "Rrotulla lart, me shpinë nga kablloja, litari pas qafës. Një këmbë përpara dhe trupi pak i pjerrët.",
+        "steps": [
+          "Bërrylat pranë kokës.",
+          "Shtriji krahët lart.",
+          "Kthehu derisa të ndiesh zgjatjen e tricepsit."
+        ],
+        "mistakes": [
+          {
+            "title": "Shpina e harkuar",
+            "fix": "Shtrëngo barkun dhe vithet."
+          },
+          {
+            "title": "Bërrylat e hapura",
+            "fix": "Mbaji të drejtuar përpara."
+          },
+          {
+            "title": "Peshë e tepërt",
+            "fix": "Supi duhet të qëndrojë i palëvizur."
+          }
+        ],
+        "wrong": "Shpina e harkuar"
+      },
+      "legpress": {
+        "name": "Leg press 45°",
+        "phases": [
+          "Shty, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Mbështetësja që e lë legenin të puthitur. Këmbët sa gjerësia e supeve, në mes të platformës. Mëso ku janë siguresat.",
+        "steps": [
+          "Zhblloko siguresat me këmbët pothuajse të shtrira.",
+          "Zbrit derisa legeni të qëndrojë i palëvizur në ndenjëse.",
+          "Shty me gjithë shputën, pa i bllokuar gjunjët."
+        ],
+        "mistakes": [
+          {
+            "title": "Legeni që shkëputet",
+            "fix": "Zbrit më pak: mesi duhet të mbetet i mbështetur."
+          },
+          {
+            "title": "Gjunjët të bllokuar lart",
+            "fix": "Lër një përkulje të lehtë."
+          },
+          {
+            "title": "Gjunjët nga brenda",
+            "fix": "Shtyji në linjë me majat e këmbëve."
+          }
+        ],
+        "wrong": "Legeni që shkëputet nga ndenjësja"
+      },
+      "hack": {
+        "name": "Hack squat",
+        "phases": [
+          "Ngjitu, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Supet nën jastëkë, shpina e puthitur, këmbët pak përpara.",
+        "steps": [
+          "Zhblloko siguresat dhe mbaje barkun aktiv.",
+          "Zbrit me kontroll deri në rreth 90° ose aty ku qëndron i qëndrueshëm.",
+          "Shty me gjithë këmbën."
+        ],
+        "mistakes": [
+          {
+            "title": "Thembrat që ngrihen",
+            "fix": "Çoji këmbët më përpara në platformë."
+          },
+          {
+            "title": "Gjunjët nga brenda",
+            "fix": "Vendosi në linjë me majat e këmbëve."
+          },
+          {
+            "title": "Shpina e shkëputur",
+            "fix": "Ule thellësinë ose peshën."
+          }
+        ],
+        "wrong": "Thembrat e ngritura"
+      },
+      "squat": {
+        "name": "Squat me shufër",
+        "phases": [
+          "Ngjitu, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Shufra mbi trapez, siguresat pak nën pikën më të ulët. Këmbët sa gjerësia e supeve.",
+        "steps": [
+          "Merr frymë dhe forco barkun.",
+          "Ulu prapa dhe poshtë, gjoksi lart.",
+          "Ngjitu duke shtyrë gjithë këmbën në tokë."
+        ],
+        "mistakes": [
+          {
+            "title": "Trupi që lëshohet",
+            "fix": "Gjoksi lart dhe peshë më e lehtë."
+          },
+          {
+            "title": "Thembrat e ngritura",
+            "fix": "Pesha në mes të këmbës."
+          },
+          {
+            "title": "Gjunjët nga brenda",
+            "fix": "Shtyji jashtë, në linjë me majat e këmbëve."
+          }
+        ],
+        "wrong": "Trupi që bie përpara"
+      },
+      "goblet": {
+        "name": "Goblet squat",
+        "phases": [
+          "Ngjitu, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Vetëm një ganterë vertikalisht te gjoksi, bërrylat poshtë.",
+        "steps": [
+          "Këmbët sa gjerësia e supeve, majat pak të hapura.",
+          "Zbrit mes këmbëve me gjoksin lart.",
+          "Ngjitu duke shtyrë dyshemenë."
+        ],
+        "mistakes": [
+          {
+            "title": "Gantera larg gjoksit",
+            "fix": "Mbaje në kontakt."
+          },
+          {
+            "title": "Shpina e kërrusur",
+            "fix": "Ule thellësinë."
+          },
+          {
+            "title": "Thembrat e ngritura",
+            "fix": "Çoje peshën në mes të këmbës."
+          }
+        ],
+        "wrong": "Shpina e kërrusur dhe gjoksi i ulët"
+      },
+      "legext": {
+        "name": "Leg extension",
+        "phases": [
+          "Shtri, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Gjuri në linjë me boshtin e makinës, ruli pak mbi qafën e këmbës.",
+        "steps": [
+          "Legeni i palëvizur, duart te dorezat.",
+          "Shtri dhe tkurr një sekondë.",
+          "Zbrit në 3 sekonda."
+        ],
+        "mistakes": [
+          {
+            "title": "Legeni që ngrihet",
+            "fix": "Mbahu te dorezat dhe ule peshën."
+          },
+          {
+            "title": "Goditje me hov",
+            "fix": "Nis nga pozicioni i palëvizur."
+          },
+          {
+            "title": "Boshti jo në linjë",
+            "fix": "Rregullo mbështetësen derisa gjuri të përputhet."
+          }
+        ],
+        "wrong": "Legeni që ngrihet nga ndenjësja"
+      },
+      "legcurl": {
+        "name": "Leg curl ulur",
+        "phases": [
+          "Përkul, nxirr frymën",
+          "Kthehu ngadalë, merr frymë"
+        ],
+        "setup": "Gjuri te boshti, ruli mbi thembër, jastëku i fiksuar mbi kofshë.",
+        "steps": [
+          "Shpina e mbështetur.",
+          "Çoji thembrat nën ndenjëse.",
+          "Kthehu ngadalë derisa të shtrihen pothuajse."
+        ],
+        "mistakes": [
+          {
+            "title": "Legeni përpara",
+            "fix": "Qëndro te mbështetësja."
+          },
+          {
+            "title": "Kthim i shpejtë",
+            "fix": "Kontrolloje për 3 sekonda."
+          },
+          {
+            "title": "Lëvizje e pjesshme",
+            "fix": "Më pak peshë, hark i plotë."
+          }
+        ],
+        "wrong": "Legeni që rrëshqet përpara"
+      },
+      "lyingcurl": {
+        "name": "Leg curl shtrirë",
+        "phases": [
+          "Përkul, nxirr frymën",
+          "Kthehu ngadalë, merr frymë"
+        ],
+        "setup": "Gjunjët pak jashtë jastëkut, ruli mbi thembër.",
+        "steps": [
+          "Legeni i shtypur mbi jastëk.",
+          "Çoji thembrat drejt vitheve.",
+          "Zbrit ngadalë."
+        ],
+        "mistakes": [
+          {
+            "title": "Legeni që ngrihet",
+            "fix": "Shtyji ijet në jastëk dhe ule peshën."
+          },
+          {
+            "title": "Hov",
+            "fix": "Nis nga pozicioni i palëvizur."
+          },
+          {
+            "title": "Qafa e tensionuar",
+            "fix": "Mbështete kokën anash ose mbaje shikimin poshtë."
+          }
+        ],
+        "wrong": "Legeni që ngrihet"
+      },
+      "rdl": {
+        "name": "Ngritje rumune me gantera",
+        "phases": [
+          "Ngjitu, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Në këmbë, ganterat para kofshëve, gjunjët të butë.",
+        "steps": [
+          "Çoji vithet prapa, shpina drejt.",
+          "Zbrit derisa të ndiesh tërheqje prapa kofshëve.",
+          "Ngjitu duke shtyrë ijet përpara."
+        ],
+        "mistakes": [
+          {
+            "title": "Shpina e kërrusur",
+            "fix": "Ndalo më herët dhe mbaje gjoksin lart."
+          },
+          {
+            "title": "Bëhet squat",
+            "fix": "Gjunjët përkulen pak: lëviz ija."
+          },
+          {
+            "title": "Ganterat larg",
+            "fix": "Rrëshqiti pranë këmbëve."
+          }
+        ],
+        "wrong": "Shpina e kërrusur"
+      },
+      "hipthrust": {
+        "name": "Hip thrust",
+        "phases": [
+          "Shty ijet lart, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Buza e stolit nën shpatulla, shufra e veshur mbi ije.",
+        "steps": [
+          "Mjekra drejt gjoksit, këmbët të sheshta.",
+          "Ngjitu derisa trupi dhe kofshët të jenë në linjë, me kërcinjtë vertikalë.",
+          "Shtrëngo vithet një sekondë dhe zbrit."
+        ],
+        "mistakes": [
+          {
+            "title": "Shpina e tejshtrirë lart",
+            "fix": "Ndalo në linjë, brinjët poshtë."
+          },
+          {
+            "title": "Këmbët tepër larg",
+            "fix": "Lart kërciri duhet të jetë vertikal."
+          },
+          {
+            "title": "Shtytje me majat",
+            "fix": "Shty me thembra."
+          }
+        ],
+        "wrong": "Shpina e tejshtrirë, tepër lart"
+      },
+      "abductor": {
+        "name": "Makina e abduktorëve",
+        "phases": [
+          "Hap, nxirr frymën",
+          "Mbyll ngadalë, merr frymë"
+        ],
+        "setup": "Shpina e mbështetur, jastëkët në anën e jashtme të gjunjëve.",
+        "steps": [
+          "Legeni i palëvizur.",
+          "Hapi këmbët dhe mbaj një sekondë.",
+          "Mbylli pa i lënë peshat të preken."
+        ],
+        "mistakes": [
+          {
+            "title": "Trupi që zhvendoset",
+            "fix": "Mbahu te dorezat dhe qëndro në qendër."
+          },
+          {
+            "title": "Kërcim",
+            "fix": "Ngadalëso mbylljen."
+          },
+          {
+            "title": "Tepër peshë",
+            "fix": "Më mirë një hapje e gjerë dhe e kontrolluar."
+          }
+        ],
+        "wrong": "Trupi që zhvendoset anash"
+      },
+      "adductor": {
+        "name": "Makina e aduktorëve",
+        "phases": [
+          "Mbyll, nxirr frymën",
+          "Hap ngadalë, merr frymë"
+        ],
+        "setup": "Rregullo hapjen fillestare: zgjatje e lehtë, kurrë dhimbje.",
+        "steps": [
+          "Shpina te mbështetësja.",
+          "Mbylli këmbët dhe tkurr.",
+          "Hapi ngadalë."
+        ],
+        "mistakes": [
+          {
+            "title": "Hapje e tepruar",
+            "fix": "Nis nga një kënd i rehatshëm."
+          },
+          {
+            "title": "Kthim i menjëhershëm",
+            "fix": "Rezisto për 3 sekonda."
+          },
+          {
+            "title": "Trupi i pjerrët",
+            "fix": "Qëndro në qendër të ndenjëses."
+          }
+        ],
+        "wrong": "Hapje e tepruar dhe trup i pjerrët"
+      },
+      "calf": {
+        "name": "Ngritje pulpash në këmbë",
+        "phases": [
+          "Ngjitu në majë të gishtave, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Pjesa e përparme e këmbës në shkallë, thembrat e lira, supet nën jastëkë.",
+        "steps": [
+          "Gjunjët pothuajse të shtrirë.",
+          "Ngjitu sa më lart dhe mbaj një sekondë.",
+          "Zbrit derisa thembra të jetë nën shkallë."
+        ],
+        "mistakes": [
+          {
+            "title": "Kërcim poshtë",
+            "fix": "Bëj një pauzë në pikën e zgjatur."
+          },
+          {
+            "title": "Gjunjët që përkulen",
+            "fix": "Mbaji të palëvizur."
+          },
+          {
+            "title": "Ngjitje përgjysmë",
+            "fix": "Më pak peshë, lëvizje e plotë."
+          }
+        ],
+        "wrong": "Gjunjët që përkulen"
+      },
+      "seatedcalf": {
+        "name": "Ngritje pulpash ulur",
+        "phases": [
+          "Ngjitu në majë të gishtave, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Jastëku pak mbi gjunjë, pjesa e përparme e këmbës në platformë.",
+        "steps": [
+          "Zhblloko levën.",
+          "Ngjitu në majë të gishtave dhe tkurr.",
+          "Zbrit ngadalë nën nivelin e platformës."
+        ],
+        "mistakes": [
+          {
+            "title": "Kërcim",
+            "fix": "Pauzë një sekondë poshtë."
+          },
+          {
+            "title": "Tërheqja me krahë",
+            "fix": "Duart shërbejnë vetëm për stabilitet."
+          },
+          {
+            "title": "Jastëku mbi kapakun e gjurit",
+            "fix": "Zhvendose mbi kofshë."
+          }
+        ],
+        "wrong": "Tërheqja e levës me krahë"
+      },
+      "crunch": {
+        "name": "Crunch në makinë",
+        "phases": [
+          "Mbyll, nxirr frymën",
+          "Kthehu ngadalë, merr frymë"
+        ],
+        "setup": "Boshti në lartësinë e kërthizës, këmbët të palëvizura.",
+        "steps": [
+          "Nxirr frymën dhe afroji brinjët te legeni.",
+          "Tkurr një sekondë.",
+          "Kthehu ngadalë pa i mbështetur peshat."
+        ],
+        "mistakes": [
+          {
+            "title": "Tërheqja me krahë",
+            "fix": "Duart vetëm shoqërojnë."
+          },
+          {
+            "title": "Përkulja nga ijet",
+            "fix": "Mblidhe shpinën, mos u anoj."
+          },
+          {
+            "title": "Mbajtja e frymës",
+            "fix": "Nxirr frymën ndërsa mbyll."
+          }
+        ],
+        "wrong": "Tërheqje me krahë, shpina e ngurtë"
+      },
+      "legraise": {
+        "name": "Ngritje gjunjësh",
+        "phases": [
+          "Ngri gjunjët, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Parakrahët mbi jastëkë, shpina e mbështetur.",
+        "steps": [
+          "Supet poshtë dhe të palëvizura.",
+          "Çoji gjunjët drejt gjoksit duke rrotulluar legenin.",
+          "Zbrit pa u lëkundur."
+        ],
+        "mistakes": [
+          {
+            "title": "Lëkundja",
+            "fix": "Ndalo poshtë para se të rinisësh."
+          },
+          {
+            "title": "Shpina që harkohet",
+            "fix": "Ngri vetëm sa mund ta kontrollosh."
+          },
+          {
+            "title": "Supet që lëshohen",
+            "fix": "Shtyji parakrahët në jastëkë."
+          }
+        ],
+        "wrong": "Trupi që lëkundet"
+      },
+      "plank": {
+        "name": "Plank",
+        "phases": [
+          "Merr frymë dhe mbaj",
+          "Merr frymë dhe mbaj"
+        ],
+        "setup": "Bërrylat nën supe, parakrahët në tokë.",
+        "steps": [
+          "Trupi në linjë nga koka te thembrat.",
+          "Shtrëngo barkun dhe vithet.",
+          "Merr frymë rregullisht."
+        ],
+        "mistakes": [
+          {
+            "title": "Legeni që bie",
+            "fix": "Ndërprite serinë kur nuk e mban dot më."
+          },
+          {
+            "title": "Vithet tepër lart",
+            "fix": "Uli deri te vija e trupit."
+          },
+          {
+            "title": "Mbajtja e frymës",
+            "fix": "Frymëmarrje të shkurtra dhe të rregullta."
+          }
+        ],
+        "wrong": "Legeni që bie"
+      },
+      "backext": {
+        "name": "Hiperekstensione",
+        "phases": [
+          "Ngjitu, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Buza e jastëkut nën ije, kyçet e këmbëve të bllokuara.",
+        "steps": [
+          "Krahët të kryqëzuar mbi gjoks, qafa neutrale.",
+          "Zbrit duke përkulur ijet.",
+          "Ngjitu derisa trupi dhe këmbët të jenë në linjë."
+        ],
+        "mistakes": [
+          {
+            "title": "Kalimi i vijës së trupit",
+            "fix": "Ndalo drejt, mos u harko."
+          },
+          {
+            "title": "Ngjitje e menjëhershme",
+            "fix": "Përdor vithet dhe kofshën e pasme, ngadalë."
+          },
+          {
+            "title": "Qafa prapa",
+            "fix": "Shiko dyshemenë para teje."
+          }
+        ],
+        "wrong": "Shpina përtej vijës së trupit"
+      },
+      "tbar": {
+        "name": "T-bar me gjoks të mbështetur",
+        "phases": [
+          "Tërhiq, nxirr frymën",
+          "Zgjat ngadalë, merr frymë"
+        ],
+        "setup": "Rregullo jastëkun që kraharori të jetë te buza e sipërme. Këmbët mirë në platformë, pothuajse të shtrira.",
+        "steps": [
+          "Gjoksi gjithmonë i ngjitur te jastëku.",
+          "Tërhiqi bërrylat prapa dhe shtrëngo shpatullat një sekondë.",
+          "Zbrit ngadalë derisa të shtrihen krahët."
+        ],
+        "mistakes": [
+          {
+            "title": "Gjoksi që shkëputet",
+            "fix": "Lehtësoje: nëse ngrihesh, po tërheq me mesin."
+          },
+          {
+            "title": "Qafa prapa",
+            "fix": "Shiko dyshemenë para teje."
+          },
+          {
+            "title": "Shkulje fillestare",
+            "fix": "Nis ngadalë, sidomos me disqe të rëndë."
+          }
+        ],
+        "wrong": "Gjoksi që shkëputet nga jastëku"
+      },
+      "inclbar": {
+        "name": "Shtytje e pjerrët me shufër",
+        "phases": [
+          "Shty, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Stoli në 30-40°. Sytë nën shufër, siguresat të rregulluara. Me pesha të mëdha kërko ndihmë.",
+        "steps": [
+          "Shpatullat të shtrënguara dhe poshtë, këmbët në tokë.",
+          "Zbrit deri te pjesa e sipërme e gjoksit, parakrahët vertikalë.",
+          "Shty lart, mbi supe."
+        ],
+        "mistakes": [
+          {
+            "title": "Vithet që ngrihen",
+            "fix": "Bëhet stol i sheshtë: ule peshën."
+          },
+          {
+            "title": "Stoli tepër vertikal",
+            "fix": "Mbi 45° punojnë kryesisht supet."
+          },
+          {
+            "title": "Shufra tepër poshtë në gjoks",
+            "fix": "Prek pak nën klavikula."
+          }
+        ],
+        "wrong": "Vithet e ngritura nga stoli"
+      },
+      "incldb": {
+        "name": "Shtytje e pjerrët me gantera",
+        "phases": [
+          "Shty, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Stoli në 30-40°. Ngriji ganterat duke u ndihmuar me gjunjë.",
+        "steps": [
+          "Shpatullat të shtrënguara, gjoksi lart.",
+          "Zbrit me bërrylat pak të mbyllur drejt trupit.",
+          "Shty mbi supe pa i përplasur ganterat."
+        ],
+        "mistakes": [
+          {
+            "title": "Zbritje tepër e thellë",
+            "fix": "Ndalo kur bërrylat janë pak nën trup."
+          },
+          {
+            "title": "Shpina shumë e harkuar",
+            "fix": "Mbaji vithet në stol."
+          },
+          {
+            "title": "Kyçet e përkulura",
+            "fix": "Gantera në linjë me parakrahun."
+          }
+        ],
+        "wrong": "Zbritje tepër e thellë"
+      },
+      "cablefly": {
+        "name": "Hapje në kabllo",
+        "phases": [
+          "Mbyll, nxirr frymën",
+          "Hap ngadalë, merr frymë"
+        ],
+        "setup": "Rrotullat lart, një hap përpara, trupi pak i pjerrët.",
+        "steps": [
+          "Bërrylat pak të përkulur dhe të palëvizur.",
+          "Çoji duart para legenit dhe shtrëngo gjoksin.",
+          "Hapi ngadalë deri te vija e supeve."
+        ],
+        "mistakes": [
+          {
+            "title": "Bërrylat që përkulen",
+            "fix": "Bëhet shtytje: ule peshën dhe blloko këndin."
+          },
+          {
+            "title": "Hapje përtej supeve",
+            "fix": "Ndalo më herët, pa e tendosur pjesën e përparme të supit."
+          },
+          {
+            "title": "Trupi që lëkundet",
+            "fix": "Një këmbë përpara dhe barku aktiv."
+          }
+        ],
+        "wrong": "Bërrylat që përkulen tepër"
+      },
+      "latclose": {
+        "name": "Tërheqje vertikale me kapje të ngushtë",
+        "phases": [
+          "Tërhiq poshtë, nxirr frymën",
+          "Ngjitu ngadalë, merr frymë"
+        ],
+        "setup": "Vendos trekëndëshin. Kofshët të bllokuara nën rul.",
+        "steps": [
+          "Supet poshtë para se të tërheqësh.",
+          "Çoje trekëndëshin drejt pjesës së sipërme të gjoksit, bërrylat pranë trupit.",
+          "Ngjitu derisa të shtrihen krahët."
+        ],
+        "mistakes": [
+          {
+            "title": "Trupi që lëkundet",
+            "fix": "Qëndro pothuajse drejt."
+          },
+          {
+            "title": "Supet drejt veshëve",
+            "fix": "Uli në fillim të çdo përsëritjeje."
+          },
+          {
+            "title": "Ngjitje e shpejtë",
+            "fix": "Numëro deri në tre."
+          }
+        ],
+        "wrong": "Trupi i hedhur prapa"
+      },
+      "latrev": {
+        "name": "Tërheqje vertikale me kapje të kundërt",
+        "phases": [
+          "Tërhiq poshtë, nxirr frymën",
+          "Ngjitu ngadalë, merr frymë"
+        ],
+        "setup": "Pëllëmbët nga ti, duart sa gjerësia e supeve. Kofshët të bllokuara.",
+        "steps": [
+          "Gjoksi lart.",
+          "Tërhiq duke i çuar bërrylat drejt trupit.",
+          "Ngjitu ngadalë pa i ngritur supet."
+        ],
+        "mistakes": [
+          {
+            "title": "Tërheqja vetëm me bicepsin",
+            "fix": "Mendo t'i shtysh bërrylat poshtë."
+          },
+          {
+            "title": "Trupi prapa",
+            "fix": "Ule peshën."
+          },
+          {
+            "title": "Kyçet e përkulura",
+            "fix": "Mbaji në linjë me parakrahun."
+          }
+        ],
+        "wrong": "Shpina e kërrusur, supet përpara"
+      },
+      "platefront": {
+        "name": "Ngritje përpara me disk",
+        "phases": [
+          "Ngri, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Kape diskun nga anët, si timon, krahët para kofshëve. Pesha është ajo e diskut.",
+        "steps": [
+          "Bërrylat pak të përkulur, barku aktiv.",
+          "Ngri deri në lartësinë e supeve.",
+          "Zbrit në 2-3 sekonda pa u mbështetur te kofshët."
+        ],
+        "mistakes": [
+          {
+            "title": "Hov me shpinën",
+            "fix": "Nëse duhet të harkohesh, merr një disk më të lehtë."
+          },
+          {
+            "title": "Disku mbi kokë",
+            "fix": "Ndalo në lartësinë e supeve."
+          },
+          {
+            "title": "Lëshimi në rënie",
+            "fix": "Shoqëroje diskun deri poshtë."
+          }
+        ],
+        "wrong": "Hov me shpinën"
+      },
+      "facepull": {
+        "name": "Face pull në kabllo",
+        "phases": [
+          "Tërhiq te fytyra, nxirr frymën",
+          "Kthehu ngadalë, merr frymë"
+        ],
+        "setup": "Rrotulla në lartësinë e fytyrës, litar, një hap prapa.",
+        "steps": [
+          "Bërrylat lart, në linjë me supet.",
+          "Tërhiqe litarin drejt ballit duke hapur duart.",
+          "Kthehu ngadalë pa e humbur qëndrimin."
+        ],
+        "mistakes": [
+          {
+            "title": "Bërrylat poshtë",
+            "fix": "Ngriji: duhet të jenë në lartësinë e supeve."
+          },
+          {
+            "title": "Tepër peshë",
+            "fix": "Nëse humb ekuilibrin, ule peshën."
+          },
+          {
+            "title": "Koka përpara",
+            "fix": "Çoje litarin te fytyra, jo anasjelltas."
+          }
+        ],
+        "wrong": "Bërrylat tepër poshtë"
+      },
+      "hammer": {
+        "name": "Përkulje çekiç",
+        "phases": [
+          "Ngjitu, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Në këmbë, pëllëmbët përballë njëra-tjetrës, bërrylat pranë trupit.",
+        "steps": [
+          "Gishtat e mëdhenj lart gjatë gjithë lëvizjes.",
+          "Ngjitu pa i lëvizur bërrylat.",
+          "Zbrit derisa të shtrihet krahu."
+        ],
+        "mistakes": [
+          {
+            "title": "Hov me shpinën",
+            "fix": "Qëndro pa lëvizur dhe ule peshën."
+          },
+          {
+            "title": "Bërrylat përpara",
+            "fix": "Mbaji pranë trupit."
+          },
+          {
+            "title": "Kyçet që rrotullohen",
+            "fix": "Mbaje kapjen neutrale."
+          }
+        ],
+        "wrong": "Hov me shpinën"
+      },
+      "elliptical": {
+        "name": "Eliptike",
+        "phases": [
+          "Shty dhe tërhiq",
+          "Shty dhe tërhiq"
+        ],
+        "setup": "Këmbët të plota në pedale, duart te levat lëvizëse. Nis me rezistencë të ulët.",
+        "steps": [
+          "Trupi drejt, supet të lëshuara.",
+          "Shty me këmbë dhe tërhiq me krahë njëkohësisht.",
+          "Ritëm i njëtrajtshëm, thembrat të mbështetura."
+        ],
+        "mistakes": [
+          {
+            "title": "Mbështetja te dorezat",
+            "fix": "Pesha mbetet te këmbët: mbaje trupin drejt."
+          },
+          {
+            "title": "Ecja vetëm me majat",
+            "fix": "Shty me gjithë këmbën."
+          },
+          {
+            "title": "Rezistencë tepër e ulët",
+            "fix": "Nëse pedalet të tërheqin, rrite një nivel."
+          }
+        ],
+        "wrong": "I mbështetur te dorezat"
+      },
+      "inclinewalk": {
+        "name": "Ecje në të përpjetë",
+        "phases": [
+          "Hap",
+          "Hap"
+        ],
+        "setup": "Vendos kapësen e sigurisë. Nis në të sheshtë, pastaj rrite pjerrësinë pak nga pak.",
+        "steps": [
+          "Trupi drejt, pak i pjerrët nga kyçet e këmbëve.",
+          "Hapa të plotë, shty me thembër.",
+          "Ritëm ku mund të flasësh ende."
+        ],
+        "mistakes": [
+          {
+            "title": "Mbajtja te dorezat",
+            "fix": "E anulon ngjitjen: ule pjerrësinë dhe lëshoji."
+          },
+          {
+            "title": "Përkulja përpara",
+            "fix": "Mbaje gjoksin lart."
+          },
+          {
+            "title": "Ndalimi i menjëhershëm",
+            "fix": "Kthehu së pari në të sheshtë dhe ngadalëso."
+          }
+        ],
+        "wrong": "I kapur dhe i përkulur përpara"
+      },
+      "run": {
+        "name": "Vrapim në pistë",
+        "phases": [
+          "Vrapo lehtë",
+          "Vrapo lehtë"
+        ],
+        "setup": "Vendos kapësen e sigurisë. Ec 3 minuta, pastaj rrite shpejtësinë.",
+        "steps": [
+          "Hapa të shkurtër dhe të shpeshtë.",
+          "Këmba bie nën trup, jo përpara.",
+          "Krahët të përkulur në 90°, supet të lira."
+        ],
+        "mistakes": [
+          {
+            "title": "Hap tepër i gjatë",
+            "fix": "Shkurtoje: ul goditjen te gjunjët."
+          },
+          {
+            "title": "Shikimi i këmbëve",
+            "fix": "Shikimi përpara."
+          },
+          {
+            "title": "Nisja tepër e fortë",
+            "fix": "Duhet të mund të thuash një fjali të plotë."
+          }
+        ],
+        "wrong": "Hap tepër i gjatë, trupi i përkulur"
+      },
+      "declcrunch": {
+        "name": "Barku në stol të pjerrët",
+        "phases": [
+          "Ngjitu, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Fut këmbët nën rula. Fillo me pjerrësi të lehtë: sa më e pjerrët, aq më e vështirë.",
+        "steps": [
+          "Duart te tëmthat ose mbi gjoks, bërrylat të hapur.",
+          "Mblidhe trupin duke nisur nga supet, brinjët drejt legenit.",
+          "Zbrit ngadalë dhe ndalo para se të mbështetesh plotësisht."
+        ],
+        "mistakes": [
+          {
+            "title": "Tërheqja e qafës",
+            "fix": "Duart vetëm mbështesin: shiko përpara, mjekra larg gjoksit."
+          },
+          {
+            "title": "Ngjitja me hov",
+            "fix": "Ngadalëso, sidomos në zbritje."
+          },
+          {
+            "title": "Shpina e ngurtë",
+            "fix": "Mblidhu: nëse ngjitesh drejt, punojnë më shumë ijet."
+          }
+        ],
+        "wrong": "Tërheqja e qafës me duar"
+      },
+      "benchleg": {
+        "name": "Ngritje këmbësh në stol",
+        "phases": [
+          "Ngri, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Shtrihu me legenin pranë buzës dhe kape stolin anash.",
+        "steps": [
+          "Shtype mesin kundër stolit.",
+          "Ngriji këmbët pothuajse të shtrira deri në vertikale.",
+          "Zbrit ngadalë dhe ndalo para se të shkëputet shpina."
+        ],
+        "mistakes": [
+          {
+            "title": "Shpina që harkohet",
+            "fix": "Zbrit më pak ose përkul gjunjët."
+          },
+          {
+            "title": "Lëshimi i këmbëve",
+            "fix": "Numëro deri në tre në zbritje."
+          },
+          {
+            "title": "Hov",
+            "fix": "Ndalo një çast poshtë."
+          }
+        ],
+        "wrong": "Shpina që harkohet"
+      },
+      "revbench": {
+        "name": "Crunch i kundërt në stol",
+        "phases": [
+          "Mblidh legenin, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Shtrihu në stol, kape pas kokës. Ijet dhe gjunjët në 90°.",
+        "steps": [
+          "Mbaje të fiksuar këndin e gjunjëve.",
+          "Çoje legenin drejt brinjëve, duke e shkëputur pak.",
+          "Kthehu poshtë ngadalë."
+        ],
+        "mistakes": [
+          {
+            "title": "Hov me këmbët",
+            "fix": "Lëvize legenin, mos i hidh gjunjët."
+          },
+          {
+            "title": "E gjithë shpina që shkëputet",
+            "fix": "Mjaftojnë pak centimetra."
+          },
+          {
+            "title": "Mbajtja e frymës",
+            "fix": "Nxirr frymën ndërsa mblidhesh."
+          }
+        ],
+        "wrong": "Hov, e gjithë shpina e shkëputur"
+      },
+      "kneein": {
+        "name": "Gjunjët te gjoksi në stol",
+        "phases": [
+          "Mblidhu, nxirr frymën",
+          "Shtri ngadalë, merr frymë"
+        ],
+        "setup": "Ulur në buzë të stolit, duart prapa si mbështetje, trupi prapa.",
+        "steps": [
+          "Gjoksi i hapur, barku aktiv.",
+          "Afroji gjunjët dhe trupin me njëri-tjetrin.",
+          "Shtriji këmbët pa prekur tokën."
+        ],
+        "mistakes": [
+          {
+            "title": "Shpina që lëshohet",
+            "fix": "Mbaje gjoksin lart."
+          },
+          {
+            "title": "Tërheqja me krahë",
+            "fix": "Duart shërbejnë vetëm për ekuilibër."
+          },
+          {
+            "title": "Lëvizje e shpejtë",
+            "fix": "Kontrollo shtrirjen."
+          }
+        ],
+        "wrong": "Shpina që lëshohet"
+      },
+      "cablecrunch": {
+        "name": "Crunch në kabllo në gjunjë",
+        "phases": [
+          "Mbyll, nxirr frymën",
+          "Kthehu ngadalë, merr frymë"
+        ],
+        "setup": "Litari te rrotulla e lartë, në gjunjë mbi një tapet, duart anash kokës.",
+        "steps": [
+          "Ijet të palëvizura gjatë gjithë serisë.",
+          "Mblidhe trupin duke i çuar bërrylat drejt kofshëve.",
+          "Ngjitu ngadalë pa u harkuar."
+        ],
+        "mistakes": [
+          {
+            "title": "Ulja mbi thembra",
+            "fix": "Blloko ijet: lëviz vetëm shpina."
+          },
+          {
+            "title": "Tërheqja me krahë",
+            "fix": "Duart mbeten të palëvizura pranë kokës."
+          },
+          {
+            "title": "Tepër peshë",
+            "fix": "Nëse nuk mund të mblidhesh, ule peshën."
+          }
+        ],
+        "wrong": "Ulja mbi thembra"
+      },
+      "bicycle": {
+        "name": "Crunch biçikletë",
+        "phases": [
+          "Ndërro anën, nxirr frymën",
+          "Ndërro anën, nxirr frymën"
+        ],
+        "setup": "Shtrirë në shpinë mbi tapet, duart te tëmthat, supet të shkëputura nga toka. Numëro përsëritjet për anë.",
+        "steps": [
+          "Mesi i puthitur me tapetin.",
+          "Rrotulloje trupin drejt gjurit që afrohet.",
+          "Shtrije këmbën tjetër, pa nxitim."
+        ],
+        "mistakes": [
+          {
+            "title": "Tërheqja e qafës",
+            "fix": "Bërrylat të hapur, mjekra larg gjoksit."
+          },
+          {
+            "title": "Pedalimi i shpejtë",
+            "fix": "Një sekondë e plotë për anë."
+          },
+          {
+            "title": "Shpina që harkohet",
+            "fix": "Mbaje më lart këmbën e shtrirë."
+          }
+        ],
+        "wrong": "Tërheqja e qafës me duar"
+      },
+      "dips": {
+        "name": "Dips në paralele",
+        "phases": [
+          "Shty, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Duart në paralele, krahët të shtrirë, supet poshtë. Nëse ka, përdor makinën me ndihmë për të filluar.",
+        "steps": [
+          "Trupi pak i pjerrët, bërrylat prapa.",
+          "Zbrit derisa krahu të jetë rreth paralel me tokën.",
+          "Shty deri në shtrirje."
+        ],
+        "mistakes": [
+          {
+            "title": "Zbritja e tepërt",
+            "fix": "Ndalo në rreth 90° të bërrylit: mbron supet."
+          },
+          {
+            "title": "Supet drejt veshëve",
+            "fix": "Shtyji duart poshtë."
+          },
+          {
+            "title": "Lëkundja",
+            "fix": "Ndalo lart mes përsëritjeve."
+          }
+        ],
+        "wrong": "Zbritja tepër poshtë"
+      },
+      "pullup": {
+        "name": "Tërheqje në hekur",
+        "phases": [
+          "Ngjitu, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Kapje pak më e gjerë se supet. Nëse nuk arrin 4 të pastra, përdor llastik ose makinë me ndihmë.",
+        "steps": [
+          "Uli supet para se të tërheqësh.",
+          "Çoje gjoksin drejt hekurit, mjekra sipër.",
+          "Zbrit derisa krahët të jenë pothuajse të shtrirë."
+        ],
+        "mistakes": [
+          {
+            "title": "Hov me këmbët",
+            "fix": "Mbaji të palëvizura dhe të kryqëzuara."
+          },
+          {
+            "title": "Gjysmë përsëritje",
+            "fix": "Më mirë më pak, por të plota."
+          },
+          {
+            "title": "Supet e ngritura",
+            "fix": "Mbaji larg veshëve."
+          }
+        ],
+        "wrong": "Hov me këmbët"
+      },
+      "lunge": {
+        "name": "Hapa me gantera",
+        "phases": [
+          "Ngjitu, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Një këmbë përpara dhe një prapa, ganterat anash. Numëro përsëritjet për këmbë.",
+        "steps": [
+          "Trupi drejt.",
+          "Zbrit vertikalisht derisa gjuri i pasmë të prekë lehtë tokën.",
+          "Shty me thembrën e përparme."
+        ],
+        "mistakes": [
+          {
+            "title": "Trupi që bie përpara",
+            "fix": "Gjoksi lart dhe peshë më e lehtë."
+          },
+          {
+            "title": "Hap tepër i shkurtër",
+            "fix": "Zgjate: kërciri i përparmë mbetet pothuajse vertikal."
+          },
+          {
+            "title": "Gjuri nga brenda",
+            "fix": "Mbaje në linjë me majën e këmbës."
+          }
+        ],
+        "wrong": "Trupi që bie përpara"
+      },
+      "bulgarian": {
+        "name": "Squat bullgar",
+        "phases": [
+          "Ngjitu, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Shpina e këmbës së pasme në stol, këmba e përparme rreth dy hapa larg. Numëro për këmbë.",
+        "steps": [
+          "Gjej ekuilibrin para se të nisësh.",
+          "Zbrit duke e anuar pak trupin.",
+          "Shty me gjithë këmbën e përparme."
+        ],
+        "mistakes": [
+          {
+            "title": "Shtytja me këmbën e pasme",
+            "fix": "Shërben vetëm për ekuilibër."
+          },
+          {
+            "title": "Këmba tepër afër stolit",
+            "fix": "Çoje përpara nëse thembra ngrihet."
+          },
+          {
+            "title": "Trupi që lëshohet",
+            "fix": "Ule peshën."
+          }
+        ],
+        "wrong": "Trupi që bie përpara"
+      },
+      "deadlift": {
+        "name": "Ngritje nga toka",
+        "phases": [
+          "Shty dyshemenë, nxirr frymën",
+          "Zbrit me kontroll, merr frymë"
+        ],
+        "setup": "Shufra mbi mesin e këmbës, në kontakt me kërcinjtë. Mësoje së pari me pak peshë dhe me një instruktor.",
+        "steps": [
+          "Shpina drejt, supet mbi shufër.",
+          "Merr frymë, forco barkun dhe shty me këmbë.",
+          "Shufra gjithmonë pranë këmbëve, pastaj shtriji ijet."
+        ],
+        "mistakes": [
+          {
+            "title": "Shpina e kërrusur",
+            "fix": "Ndalo menjëherë: pesha është e tepërt."
+          },
+          {
+            "title": "Shufra larg",
+            "fix": "Rrëshqite gjatë këmbëve."
+          },
+          {
+            "title": "Harkimi lart",
+            "fix": "Përfundo drejt, vithet të shtrënguara."
+          }
+        ],
+        "wrong": "Shpina e kërrusur"
+      },
+      "skull": {
+        "name": "French press në stol",
+        "phases": [
+          "Shtri, nxirr frymën",
+          "Përkul ngadalë, merr frymë"
+        ],
+        "setup": "Shtrirë, shufër EZ, krahët vertikalë pak të pjerrët drejt kokës.",
+        "steps": [
+          "Bërrylat të palëvizur dhe të ngushtë.",
+          "Zbrit drejt ballit ose pak prapa.",
+          "Shtri pa i lëvizur krahët."
+        ],
+        "mistakes": [
+          {
+            "title": "Bërrylat që lëvizin",
+            "fix": "Mbaji të drejtuar lart."
+          },
+          {
+            "title": "Bërrylat e hapura",
+            "fix": "Sa gjerësia e supeve."
+          },
+          {
+            "title": "Zbritje e shpejtë",
+            "fix": "Shufra është mbi fytyrë: kontrolloje."
+          }
+        ],
+        "wrong": "Bërrylat që lëvizin"
+      },
+      "straightarm": {
+        "name": "Tërheqje me krahë të shtrirë",
+        "phases": [
+          "Tërhiq poshtë, nxirr frymën",
+          "Ngjitu ngadalë, merr frymë"
+        ],
+        "setup": "Rrotulla lart, një hap prapa, trupi pak i pjerrët.",
+        "steps": [
+          "Krahët pothuajse të shtrirë dhe të fiksuar.",
+          "Çoje shufrën te kofshët duke përdorur shpinën.",
+          "Ngjitu deri në lartësinë e fytyrës."
+        ],
+        "mistakes": [
+          {
+            "title": "Bërrylat që përkulen",
+            "fix": "Bëhet ushtrim për tricepsin: ule peshën."
+          },
+          {
+            "title": "Trupi që lëkundet",
+            "fix": "Barku aktiv, këmbët të palëvizura."
+          },
+          {
+            "title": "Supet e ngritura",
+            "fix": "Mbaji poshtë."
+          }
+        ],
+        "wrong": "Bërrylat që përkulen"
+      },
+      "kickback": {
+        "name": "Shtytje prapa në kabllo",
+        "phases": [
+          "Shty prapa, nxirr frymën",
+          "Kthehu ngadalë, merr frymë"
+        ],
+        "setup": "Rripi i kyçit te rrotulla e ulët, duart të mbështetura. Numëro përsëritjet për këmbë.",
+        "steps": [
+          "Trupi i palëvizur, pak i pjerrët.",
+          "Çoje këmbën prapa nga vithja.",
+          "Tkurr një sekondë dhe kthehu ngadalë."
+        ],
+        "mistakes": [
+          {
+            "title": "Shpina që harkohet",
+            "fix": "Ngrije më pak këmbën dhe shtrëngo barkun."
+          },
+          {
+            "title": "Hov",
+            "fix": "Nis nga pozicioni i palëvizur."
+          },
+          {
+            "title": "Legeni që rrotullohet",
+            "fix": "Mbaji ijet të drejtuara përpara."
+          }
+        ],
+        "wrong": "Shpina që harkohet"
+      },
+      "treadmill": {
+        "name": "Ecje në pistë",
+        "phases": [
+          "Hap",
+          "Hap"
+        ],
+        "setup": "Vendos kapësen e sigurisë. Nis ngadalë dhe rrite në 2-3 minuta.",
+        "steps": [
+          "Trupi drejt, shikimi përpara.",
+          "Hapa të shkurtër dhe të rregullt.",
+          "Ritëm ku mund të flasësh ende."
+        ],
+        "mistakes": [
+          {
+            "title": "Kapja te dorezat",
+            "fix": "Ngadalëso derisa të mund t'i lëshosh."
+          },
+          {
+            "title": "Shikimi i këmbëve",
+            "fix": "Mbaje shikimin përpara."
+          },
+          {
+            "title": "Ndalimi i menjëhershëm",
+            "fix": "Ule shpejtësinë gradualisht."
+          }
+        ],
+        "wrong": "I kapur dhe i përkulur përpara"
+      },
+      "bike": {
+        "name": "Biçikletë statike",
+        "phases": [
+          "Pedalo",
+          "Pedalo"
+        ],
+        "setup": "Shala në lartësinë e ijës: poshtë gjuri mbetet pak i përkulur.",
+        "steps": [
+          "Supet të lëshuara.",
+          "Pedalim i rrjedhshëm.",
+          "Rrite rezistencën pak nga pak."
+        ],
+        "mistakes": [
+          {
+            "title": "Shala tepër e ulët",
+            "fix": "Ngrije për të mbrojtur gjunjët."
+          },
+          {
+            "title": "Shpina e kërrusur",
+            "fix": "Afroje timonin."
+          },
+          {
+            "title": "Kërcimi mbi shalë",
+            "fix": "Rrite pak rezistencën."
+          }
+        ],
+        "wrong": "Shala tepër e ulët"
+      }
+    },
+    "supersets": {
+      "ss1": {
+        "name": "Supet me disk",
+        "note": "Ngritje anësore me gantera dhe menjëherë pas disku përpara."
+      },
+      "ss2": {
+        "name": "Supe të plota",
+        "note": "Tri anët e supit në një raund. Përdor pesha të lehta."
+      },
+      "ss3": {
+        "name": "Supet dhe qëndrimi",
+        "note": "Shtytje përpara, tërheqje prapa."
+      },
+      "ss4": {
+        "name": "Gjoksi dhe shpina në stol",
+        "note": "Muskuj të kundërt: njëri punon, tjetri pushon."
+      },
+      "ss5": {
+        "name": "Gjoksi dhe shpina në makina",
+        "note": "Më e lehta për t'u organizuar në sallë."
+      },
+      "ss6": {
+        "name": "Gjoksi: shtytje dhe hapje",
+        "note": "Së pari e rënda, pastaj izolimi."
+      },
+      "ss7": {
+        "name": "Gjoksi në makinë",
+        "note": "Pec deck për të lodhur gjoksin, pastaj shtytje."
+      },
+      "ss8": {
+        "name": "Shpina: dy kapje",
+        "note": "Kapje e gjerë dhe kapje e ngushtë. Te e dyta ule peshën."
+      },
+      "ss9": {
+        "name": "Krahët me gantera dhe kabllo",
+        "note": "Bicepsi dhe tricepsi me radhë."
+      },
+      "ss10": {
+        "name": "Krahët në kabllo",
+        "note": "I njëjti vend, ndërron vetëm dorezën."
+      },
+      "ss11": {
+        "name": "Bicepsi: dy kapje",
+        "note": "Të njëjtat gantera, ndërro kapjen."
+      },
+      "ss12": {
+        "name": "Këmbët: përpara dhe prapa",
+        "note": "Kuadricepsi dhe kofsha e pasme pa ngarkesë në shpinë."
+      },
+      "ss13": {
+        "name": "Pjesa e brendshme dhe e jashtme e kofshës",
+        "note": "Shpesh është e njëjta makinë."
+      },
+      "ss14": {
+        "name": "Pulpat dhe barku",
+        "note": "Dy zona të largëta, rikuperohesh ndërsa punon."
+      },
+      "ss16": {
+        "name": "Barku në stol",
+        "note": "Së pari trupi, pastaj këmbët, pa ndërruar stolin."
+      },
+      "ss17": {
+        "name": "Barku i plotë",
+        "note": "Tri stimuj të ndryshëm në një raund."
+      },
+      "ss18": {
+        "name": "Këmbët me gantera",
+        "note": "Të njëjtat gantera për përpara dhe prapa."
+      },
+      "ss19": {
+        "name": "Hekuri dhe paralelet",
+        "note": "Pesha e trupit: tërheqje dhe shtytje."
+      },
+      "ss20": {
+        "name": "Krahët në stol",
+        "note": "Tricepsi shtrirë, bicepsi në këmbë."
+      },
+      "ss15": {
+        "name": "Barku",
+        "note": "Së pari lëvizja, pastaj mbajtja."
+      }
+    }
+  }
+}

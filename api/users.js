@@ -23,32 +23,32 @@ export const GET = route(async () => {
 
 export const POST = route(async (request, admin) => {
   const b = await readJson(request, 4096), name = cleanName(b?.username), role = b?.role ?? 'user', trainer = b?.trainer_id ?? null;
-  if (!USERNAME.test(name)) return bad('Nome utente: da 3 a 32 caratteri, solo lettere, numeri, punto, trattino');
-  if (!ROLES.includes(role) || !(await okTrainer(query, trainer))) return bad('Ruolo o trainer non valido');
+  if (!USERNAME.test(name)) return bad('invalidUsername');
+  if (!ROLES.includes(role) || !(await okTrainer(query, trainer))) return bad('invalidRoleOrTrainer');
   const password = tempPassword(), hash = await hashPassword(password);
   const made = await tx(async (q) => {
-    const { rowCount } = await q('INSERT INTO pt_users (id, username, hash, role, trainer_id, must_change) VALUES ($1, $2, $3, $4, $5, true) ON CONFLICT (username) DO NOTHING', [newId(), name, hash, role, trainer]);
+    const { rowCount } = await q("INSERT INTO pt_users (id, username, hash, role, trainer_id, must_change, temp_until) VALUES ($1, $2, $3, $4, $5, true, now() + interval '7 days') ON CONFLICT (username) DO NOTHING", [newId(), name, hash, role, trainer]);
     if (rowCount) await audit(q, admin, 'create', name, `ruolo ${LABEL[role]}${trainer ? ', trainer ' + (await nameOf(q, trainer)) : ''}`);
     return rowCount;
   });
-  return made ? json({ username: name, password }, 201) : bad('Questo nome utente esiste già', 409);
+  return made ? json({ username: name, password }, 201) : bad('usernameTaken', 409);
 }, 'admin');
 
 export const PATCH = route(async (request, admin) => {
   const b = await readJson(request, 16384);
   const ids = Array.isArray(b?.ids) ? [...new Set(b.ids)] : [b?.id];
-  if (!b || !ids.length || ids.length > 200 || !ids.every((x) => typeof x === 'string')) return bad('Richiesta non valida');
+  if (!b || !ids.length || ids.length > 200 || !ids.every((x) => typeof x === 'string')) return bad('invalidRequest');
   const many = Array.isArray(b.ids);
   // Notifica di prova: dice quanti dispositivi l'hanno accettata
   if (!many && b.test === true) {
     const { rows: [d] } = await query('SELECT count(*)::int AS n FROM pt_push p JOIN pt_users u ON u.id = p.user_id AND u.active WHERE p.user_id = $1', [b.id]);
-    const sent = d.n ? await notify(b.id, originOf(request), { title: 'Notifica di prova', body: `Inviata da ${admin.username}. Se la leggi, funziona tutto.`, url: '/', tag: 'prova' }) : 0;
+    const sent = d.n ? await notify(b.id, originOf(request), { title: ['testTitle'], body: ['testBody', { name: admin.username }], url: '/', tag: 'prova' }) : 0;
     return json({ ok: true, devices: d.n, sent });
   }
   // Cambia il nome con cui si accede. Password, dati e sessioni aperte restano gli stessi.
   if (!many && 'username' in b) {
     const name = cleanName(b.username);
-    if (!USERNAME.test(name)) return bad('Nome utente: da 3 a 32 caratteri, solo lettere, numeri, punto, trattino');
+    if (!USERNAME.test(name)) return bad('invalidUsername');
     try {
       const r = await tx(async (q) => {
         const { rows: [old] } = await q('SELECT username FROM pt_users WHERE id = $1 FOR UPDATE', [b.id]);
@@ -57,12 +57,12 @@ export const PATCH = route(async (request, admin) => {
         await audit(q, { username: b.id === admin.id ? name : admin.username }, 'rename', name, `prima ${old.username}`);
         return old;
       });
-      return r ? json({ ok: true, username: name }) : bad('Utente non trovato', 404);
-    } catch (e) { if (e.code === '23505') return bad('Questo nome utente esiste già', 409); throw e; }
+      return r ? json({ ok: true, username: name }) : bad('userNotFound', 404);
+    } catch (e) { if (e.code === '23505') return bad('usernameTaken', 409); throw e; }
   }
   // Sul proprio account l'admin può cambiare solo nome e trainer
   const own = !many && b.role === 'admin' && !('active' in b || 'reset' in b || 'revoke' in b);
-  if (ids.includes(admin.id) && !own) return bad('Del tuo account puoi cambiare solo nome e trainer');
+  if (ids.includes(admin.id) && !own) return bad('ownAccountLimits');
 
   if (typeof b.active === 'boolean') {
     const n = await tx(async (q) => {
@@ -75,7 +75,7 @@ export const PATCH = route(async (request, admin) => {
   }
   // Assegna lo stesso trainer a più persone. Nessuno può seguire sé stesso.
   if (many && 'trainer_id' in b) {
-    if (!(await okTrainer(query, b.trainer_id))) return bad('Trainer non valido');
+    if (!(await okTrainer(query, b.trainer_id))) return bad('invalidTrainer');
     const n = await tx(async (q) => {
       const to = await nameOf(q, b.trainer_id);
       const { rows } = await q("UPDATE pt_users SET trainer_id = $2 WHERE id = ANY($1) AND id IS DISTINCT FROM $2 AND trainer_id IS DISTINCT FROM $2 RETURNING username", [ids, b.trainer_id]);
@@ -84,17 +84,17 @@ export const PATCH = route(async (request, admin) => {
     });
     return json({ ok: true, n });
   }
-  if (many) return bad('Richiesta non valida');
+  if (many) return bad('invalidRequest');
 
   if (b.reset === true) {
     const password = tempPassword(), hash = await hashPassword(password);
     const u = await tx(async (q) => {
-      const { rows: [r] } = await q('UPDATE pt_users SET hash = $2, ver = ver + 1, must_change = true WHERE id = $1 RETURNING username', [b.id, hash]);
+      const { rows: [r] } = await q("UPDATE pt_users SET hash = $2, ver = ver + 1, must_change = true, temp_until = now() + interval '7 days' WHERE id = $1 RETURNING username", [b.id, hash]);
       await q('DELETE FROM pt_push WHERE user_id = $1', [b.id]);
       if (r) await audit(q, admin, 'reset', r.username);
       return r;
     });
-    return u ? json({ username: u.username, password }) : bad('Utente non trovato', 404);
+    return u ? json({ username: u.username, password }) : bad('userNotFound', 404);
   }
   // Chiude le sessioni aperte su tutti i dispositivi, la password resta la stessa
   if (b.revoke === true) {
@@ -104,11 +104,11 @@ export const PATCH = route(async (request, admin) => {
       if (r) await audit(q, admin, 'revoke', r.username);
       return r;
     });
-    return u ? json({ ok: true }) : bad('Utente non trovato', 404);
+    return u ? json({ ok: true }) : bad('userNotFound', 404);
   }
   if (ROLES.includes(b.role)) {
     const trainer = b.trainer_id ?? null;
-    if (trainer === b.id || !(await okTrainer(query, trainer))) return bad('Trainer non valido');
+    if (trainer === b.id || !(await okTrainer(query, trainer))) return bad('invalidTrainer');
     const u = await tx(async (q) => {
       const { rows: [old] } = await q('SELECT username, role, trainer_id FROM pt_users WHERE id = $1 FOR UPDATE', [b.id]);
       if (!old) return null;
@@ -119,14 +119,14 @@ export const PATCH = route(async (request, admin) => {
       if (old.trainer_id !== trainer) await audit(q, admin, 'trainer', old.username, await nameOf(q, trainer));
       return old;
     });
-    return u ? json({ ok: true }) : bad('Utente non trovato', 404);
+    return u ? json({ ok: true }) : bad('userNotFound', 404);
   }
-  return bad('Richiesta non valida');
+  return bad('invalidRequest');
 }, 'admin');
 
 export const DELETE = route(async (request, admin) => {
   const b = await readJson(request, 4096);
-  if (!b || typeof b.id !== 'string' || b.id === admin.id) return bad('Non puoi eliminare questo account');
+  if (!b || typeof b.id !== 'string' || b.id === admin.id) return bad('cannotDelete');
   await tx(async (q) => {
     const { rows: [u] } = await q('DELETE FROM pt_users WHERE id = $1 RETURNING username, role', [b.id]); // elimina anche i suoi allenamenti e accessi
     if (u) await audit(q, admin, 'delete', u.username, `ruolo ${LABEL[u.role]}`);

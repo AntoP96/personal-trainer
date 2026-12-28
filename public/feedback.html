@@ -1,16 +1,15 @@
 <!DOCTYPE html>
-<html lang="it"><head><meta charset="utf-8">
-<title>Feedback e segnalazioni, FORENTRA</title>
+<html lang="en"><head><meta charset="utf-8">
+<title data-i18n="pages.feedback.feedbackAndReportsForentra">Feedback and reports, FORENTRA</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#11151A"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/icon-180.png"><link rel="manifest" href="/manifest.webmanifest">
 <link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/vercel.css">
+<script src="/i18n.js" data-load="ui feedback"></script>
 </head><body class="panel">
-<main><div class="blue"><a class="lnk wh" href="/" id="back">Torna all'app</a><h1>Feedback e segnalazioni</h1><p class="mut">Il messaggio arriva agli amministratori dell'app, non al tuo trainer.</p></div>
-<form id="ff"><div class="fld"><b>Di cosa si tratta?</b><div class="chips" id="kinds"><button type="button" class="chip" data-k="problema" aria-pressed="true">Problema</button><button type="button" class="chip" data-k="idea" aria-pressed="false">Idea</button><button type="button" class="chip" data-k="altro" aria-pressed="false">Altro</button></div></div>
-<p><label for="ft">Messaggio</label><textarea class="in" id="ft" rows="5" maxlength="2000" required placeholder="Cosa stavi facendo e cosa è successo?"></textarea></p>
-<p class="mut">Insieme al messaggio inviamo il tuo nome utente e il tipo di telefono.</p><p><button class="btn go" id="send">Invia</button></p></form>
-<h2>Le tue segnalazioni</h2><div id="mine"><p class="mut">Carico</p></div></main>
+<main><div class="blue"><a class="lnk wh" href="/" id="back" data-i18n="shared.backToTheApp">Back to the app</a><h1 data-i18n="shared.feedbackAndReports">Feedback and reports</h1><p class="mut" data-i18n="pages.feedback.yourMessageGoesToThe">Your message goes to the app administrators, not to your trainer.</p></div>
+<form id="ff"><div class="fld"><b data-i18n="pages.feedback.whatIsItAbout">What is it about?</b><div class="chips" id="kinds"><button type="button" class="chip" data-k="problema" aria-pressed="true" data-i18n="pages.feedback.problem">Problem</button><button type="button" class="chip" data-k="idea" aria-pressed="false" data-i18n="pages.feedback.idea">Idea</button><button type="button" class="chip" data-k="altro" aria-pressed="false" data-i18n="pages.feedback.other">Other</button></div></div>
+<p><label for="ft" data-i18n="shared.message">Message</label><textarea class="in" id="ft" rows="5" maxlength="2000" required placeholder="What were you doing and what happened?" data-i18n-placeholder="pages.feedback.whatWereYouDoingAnd"></textarea></p>
+<p class="mut" data-i18n="pages.feedback.alongWithTheMessageWe">Along with the message we send your username and phone type.</p><p><button class="btn go" id="send" data-i18n="shared.send">Send</button></p></form>
+<h2 data-i18n="pages.feedback.yourReports">Your reports</h2><div id="mine"><p class="mut" data-i18n="shared.energised">Energised</p></div></main>
 <dialog id="dlg"></dialog><div id="toast" role="status"></div>
-<script src="/ui.js"></script>
-<script src="/feedback.js"></script>
 </body></html>

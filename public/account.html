@@ -1,17 +1,17 @@
 <!DOCTYPE html>
-<html lang="it"><head><meta charset="utf-8">
-<title>Account, FORENTRA</title>
+<html lang="en"><head><meta charset="utf-8">
+<title data-i18n="pages.account.accountForentra">Account, FORENTRA</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#11151A"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/icon-180.png"><link rel="manifest" href="/manifest.webmanifest">
 <link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/vercel.css">
+<script src="/i18n.js" data-load="ui account"></script>
 </head><body class="panel">
-<main><div class="blue"><h1>Account</h1><p class="mut" id="who">Carico</p></div>
-<section id="pw" hidden><h2>Cambia password</h2><p class="mut" id="must" hidden>Stai usando una password provvisoria: scegline una tua per continuare.</p>
-<form id="pf"><input id="un" autocomplete="username" hidden><p><label for="old">Password attuale</label><input class="in" id="old" type="password" autocomplete="current-password" required></p>
-<p><label for="new1">Nuova password, almeno 10 caratteri</label><input class="in" id="new1" type="password" autocomplete="new-password" minlength="10" required></p>
-<p><button class="btn go">Salva password</button></p></form></section>
-<div class="row foot" id="nav" hidden><a class="btn" id="back" href="/">Indietro</a><button class="btn red" id="out">Esci</button></div></main>
+<main><div class="blue"><a class="lnk wh" id="back" href="/" hidden data-i18n="shared.backToTheApp">Back to the app</a><h1 data-i18n="shared.account">Account</h1><p class="mut" id="who" data-i18n="shared.energised">Energised</p></div>
+<section id="pw" hidden><h2 data-i18n="pages.account.changePassword">Change password</h2><p class="mut" id="must" hidden data-i18n="pages.account.youreUsingATemporaryPassword">You're using a temporary password: choose your own to continue.</p>
+<form id="pf"><input id="un" autocomplete="username" hidden><p><label for="old" data-i18n="pages.account.currentPassword">Current password</label><input class="in" id="old" type="password" autocomplete="current-password" required></p>
+<p><label for="new1" data-i18n="pages.account.newPasswordAtLeast10">New password, at least 10 characters</label><input class="in" id="new1" type="password" autocomplete="new-password" minlength="10" required></p>
+<p><button class="btn go" data-i18n="pages.account.savePassword">Save password</button></p></form></section>
+<section><h2><label for="lang" data-i18n="shared.language">Language</label></h2><select class="in" id="lang"></select></section>
+<div class="row foot" id="nav" hidden><button class="btn red" id="out" data-i18n="shared.logOut">Log out</button></div></main>
 <dialog id="dlg"></dialog><div id="toast" role="status"></div>
-<script src="/ui.js"></script>
-<script src="/account.js"></script>
 </body></html>

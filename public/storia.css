@@ -1,7 +1,7 @@
 /* Pagina "La storia di FORENTRA": sempre scura, come il marchio */
 .story{color-scheme:dark;background:#11151a;color:#f5f7fa}.story::before{background:#11151a}
 .story main{max-width:620px;margin:0 auto;padding:12px 20px calc(48px + env(safe-area-inset-bottom))}
-.story header .lnk{min-height:44px;display:inline-flex;align-items:center}.story header img{display:block;width:min(280px,72vw);height:auto;margin:36px auto 0}.motto{text-align:center;font:500 17px "Space Grotesk",sans-serif;letter-spacing:.12em;color:#a9b1bb;margin:14px 0 0}
+.story header img{display:block;width:min(280px,72vw);height:auto;margin:36px auto 0}.motto{text-align:center;font:500 17px "Space Grotesk",sans-serif;letter-spacing:.12em;color:#a9b1bb;margin:14px 0 0}
 .story section{margin-top:64px}.story h1,.story h2{font-size:32px;margin:0 0 14px}.story section>p{font-size:18px;line-height:1.6;color:#d5dae0;margin:0 0 16px;max-width:60ch}
 .blades{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:26px}.blades li{display:grid;grid-template-columns:104px 1fr;gap:22px;align-items:center}.blades svg{width:104px;height:auto}.blades h3{margin:0 0 6px;font-size:32px;line-height:1;color:#8c949f}.blades b{color:#c8f542}.blades p{margin:0;color:#d5dae0}
 .pal{list-style:none;margin:22px 0 0;padding:0;border-radius:16px;overflow:hidden;border:1px solid #353b43}.pal li{padding:16px 18px;margin:0}.pal li:first-child{padding:34px 18px}.pal b{display:block;font:700 19px "Space Grotesk",sans-serif}

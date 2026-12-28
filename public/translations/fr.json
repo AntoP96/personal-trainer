@@ -1,0 +1,2876 @@
+{
+  "translations": {
+    "pages": {
+      "account": {
+        "accountForentra": "Compte, FORENTRA",
+        "backToThePanel": "Retour au panneau",
+        "changePassword": "Changer le mot de passe",
+        "coachedBy": "suivi par",
+        "currentPassword": "Mot de passe actuel",
+        "newPasswordAtLeast10": "Nouveau mot de passe, au moins 10 caractères",
+        "passwordChangedYourOtherDevices": "Mot de passe modifié. Les autres appareils devront se reconnecter.",
+        "savePassword": "Enregistrer le mot de passe",
+        "youreUsingATemporaryPassword": "Tu utilises un mot de passe provisoire : choisis le tien pour continuer."
+      },
+      "admin": {
+        "accountDeactivated": "Compte désactivé",
+        "accountDeactivated2": "compte désactivé",
+        "accountReactivated": "Compte réactivé",
+        "accountReactivated2": "compte réactivé",
+        "accountsDeactivated": "comptes désactivés",
+        "accountsReactivated": "comptes réactivés",
+        "active": "Actif",
+        "active2": "Actifs",
+        "activeAccountsOf": "comptes actifs sur {{total}}",
+        "adminUserOrAdminPassword": "ADMIN_USER ou ADMIN_PASSWORD sont encore sur Vercel : tu peux les retirer",
+        "administration": "Administration",
+        "administrationForentra": "Administration, FORENTRA",
+        "all": "Tous",
+        "allResults": "Tous les résultats",
+        "allRoles": "Tous les rôles",
+        "allStatuses": "Tous les états",
+        "allTrainers": "Tous les coachs",
+        "allUsers": "Tous les utilisateurs",
+        "assign": "Assigner",
+        "assignTrainer": "Assigner un coach",
+        "change": "Opération",
+        "changeUsername": "Changer le nom d'utilisateur",
+        "changes": "modifications",
+        "changes2": "Journal",
+        "clearSelection": "Annuler la sélection",
+        "closed": "Fermé",
+        "closed2": "Fermés",
+        "coaches": "Suit",
+        "copied": "Copié",
+        "copyFailedSelectThePassword": "Échec de la copie : sélectionne le mot de passe",
+        "copySignInDetails": "Copier l'accès",
+        "createUser": "Créer l'utilisateur",
+        "createdOn": "Créé le",
+        "database": "Base de données",
+        "deactivate": "Désactiver {{accounts}} ?",
+        "deactivateAccount": "Désactiver le compte",
+        "deactivated": "Désactivé",
+        "deactivated2": "Désactivés",
+        "deactivated3": "(désactivé)",
+        "deleteUserAndWorkouts": "Supprimer l'utilisateur et ses entraînements",
+        "detail": "Détail",
+        "device": "appareil",
+        "device2": "Appareil",
+        "devices": "appareils",
+        "eGJohnSmith": "ex. marc.dupont",
+        "editReply": "Modifier la réponse",
+        "exportCsv": "Exporter en CSV",
+        "firstSignInPending": "Première connexion à faire",
+        "from": "Depuis",
+        "fromTheDatabaseAndCannot": "{{workouts}} de la base de données, sans récupération possible. Ses messages disparaissent aussi. Si tu veux seulement bloquer l'accès, désactive le compte.",
+        "fromTheNextSignIn": "À la prochaine connexion, le nom sera {{name}}",
+        "fromTo": "de {{from}} à {{to}}",
+        "generatePassword": "Générer le mot de passe",
+        "getAnAlertWhenSomeone": "Reçois une alerte quand quelqu'un envoie un signalement, même app fermée.",
+        "hasnt": "ne les a",
+        "haventSignedInForThe": "N'ont pas encore fait la première connexion",
+        "ifYouChangeTheRole": "Si tu changes le rôle, les personnes suivies restent sans coach.",
+        "illLetYouKnowWhen": "Je te préviens quand arrive un nouveau signalement.",
+        "inactive": "inactive",
+        "inactive2": "inactives",
+        "inactiveForDays": "Inactifs depuis {{days}} jours",
+        "ipAddress": "Adresse IP",
+        "keptFor90DaysIncluding": "Conservées 90 jours, tentatives refusées comprises.",
+        "lastSignIn": "Dernière connexion",
+        "lastWorkout": "Dernier entraînement",
+        "logOutOfAllDevices": "Déconnecter de tous les appareils",
+        "madeBy": "Faite par",
+        "manySignInsRefusedToday": "Beaucoup de connexions refusées aujourd'hui",
+        "mbOfThe1Gb": "{{used}} Mo, {{percent}}% du 1 Go de l'offre gratuite Neon",
+        "messagesWithTrainersLast7": "Messages avec les coachs, 7 derniers jours",
+        "n3To32CharactersLetters": "De 3 à 32 caractères : lettres, chiffres, point, tiret.",
+        "name": "Nom",
+        "never": "jamais",
+        "newPasswordFor": "Nouveau mot de passe pour {{name}} ?",
+        "newTemporaryPassword": "Nouveau mot de passe provisoire",
+        "newUser": "Nouvel utilisateur",
+        "newUsername": "Nouveau nom d'utilisateur",
+        "noChangesRecordedSoFar": "Aucune modification enregistrée pour l'instant.",
+        "noOpenReports": "Aucun signalement ouvert.",
+        "noReports": "Aucun signalement.",
+        "noSignInsInThe": "Aucune connexion ces 90 derniers jours.",
+        "noSignInsWithThese": "Aucune connexion avec ces filtres.",
+        "noTrainer": "Sans coach",
+        "noTrainersCreateAUser": "Aucun coach. Crée un utilisateur avec le rôle Coach pour lui assigner des personnes.",
+        "noUsers": "Aucun utilisateur.",
+        "noUsersWithTheseFilters": "Aucun utilisateur avec ces filtres.",
+        "noWorkoutsForDays": "Sans entraînement depuis {{days}} jours",
+        "none": "aucun",
+        "notSentThePhoneCant": "Non envoyée : le téléphone n'est plus joignable. À réactiver depuis celui-ci.",
+        "nothingToReport": "Rien à signaler.",
+        "notificationsAreOff": "Notifications désactivées",
+        "notificationsOnThisDevice": "Notifications sur cet appareil",
+        "off": "désactivées",
+        "onFor": "activées sur {{devices}}",
+        "onlyOneAdminIfThey": "Un seul admin : s'il perd le mot de passe, personne ne peut le réinitialiser",
+        "open": "Ouvrir",
+        "open2": "Ouvert",
+        "open3": "Ouverts",
+        "openReports": "Signalements ouverts",
+        "openTheApp": "Ouvrir l'app",
+        "otherDevice": "autre appareil",
+        "overview": "Aperçu",
+        "passwordAndDataStayThe": "Le mot de passe et les données restent les mêmes.",
+        "previously": "avant {{name}}",
+        "reactivateAccount": "Réactiver le compte",
+        "recentSignIns": "Dernières connexions",
+        "refused": "Refusé",
+        "refused2": "Refusés",
+        "reopen": "Rouvrir",
+        "reply": "Répondre",
+        "reply2": "Réponse",
+        "replyTo": "Répondre à {{name}}",
+        "reports": "Signalements",
+        "result": "Résultat",
+        "role": "rôle {{role}}",
+        "role2": "Rôle",
+        "roleTrainer": "rôle {{role}}, coach {{trainer}}",
+        "saveName": "Enregistrer le nom",
+        "saveRoleAndTrainer": "Enregistrer rôle et coach",
+        "saveTrainer": "Enregistrer le coach",
+        "saved": "Enregistré",
+        "searchByName": "Chercher par nom",
+        "searchUser": "Chercher un utilisateur",
+        "select": "Sélectionner",
+        "selectAll": "Tout sélectionner",
+        "selected": "sélectionné",
+        "selected2": "sélectionnés",
+        "sendAndCloseTheReport": "Envoyer et fermer le signalement",
+        "sendAndLeaveOpen": "Envoyer et laisser ouvert",
+        "sendTestNotification": "Envoyer une notification de test",
+        "sentToOf": "Envoyée à {{devices}} sur {{total}}",
+        "showMore": "Afficher plus",
+        "showMore2": "Afficher plus",
+        "signIns": "connexions",
+        "signIns2": "Connexions",
+        "signInsLast14Days": "Connexions, 14 derniers jours",
+        "signInsPerDay": "Connexions par jour :",
+        "signInsRefusedInThe": "connexions refusées ces dernières 24 heures",
+        "signedIn": "Connecté",
+        "signedIn2": "Connectés",
+        "signedInOverTheLast": "connectés ces 7 derniers jours",
+        "status": "État",
+        "successful": "Réussis",
+        "successfulAndRefused": "{{day}}, {{ok}} réussis et {{failed}} refusés",
+        "successfulRefused": "{{day}} : {{ok}} réussis, {{failed}} refusés",
+        "system": "Système",
+        "temporaryPassword": "Mot de passe provisoire : {{password}}",
+        "temporaryPasswordCopyItNow": "Mot de passe provisoire. Copie-le maintenant : il ne sera plus visible. Il est valable 7 jours et devra être changé à la première connexion.",
+        "theCurrentOneStopsWorking": "L'actuel cesse aussitôt de fonctionner et l'utilisateur est déconnecté de tous les appareils.",
+        "theReportBy": "le signalement de",
+        "theSenderSeesYourReply": "L'auteur voit ta réponse dans Avis et signalements.",
+        "theirWorkoutWillBeDeleted": "Son entraînement sera supprimé",
+        "theirWorkoutsWillBeDeleted": "Ses {{count}} entraînements seront supprimés",
+        "theyAreLoggedOutRight": "Ils sont déconnectés aussitôt. Les entraînements restent et tu peux les réactiver quand tu veux.",
+        "thisIsYourAccountOnly": "C'est ton compte : seul un autre admin peut changer son rôle et son état.",
+        "thisUsernameAlreadyExists": "Ce nom d'utilisateur existe déjà.",
+        "toCheck": "À vérifier",
+        "trainerFor": "Coach pour {{users}}",
+        "turnedThemOnForAny": "{{subject}} encore activées sur aucun téléphone. Elles s'activent depuis le téléphone : à l'ouverture de l'app, ou dans Profil, App, Notifications.",
+        "unknownUser": "Utilisateur inexistant",
+        "user": "Utilisateur : {{name}}",
+        "userDeleted": "Utilisateur supprimé",
+        "userUpdated": "utilisateur mis à jour",
+        "username": "Nom d'utilisateur",
+        "users": "utilisateurs",
+        "users2": "Utilisateurs",
+        "usersUpdated": "utilisateurs mis à jour",
+        "usersWithoutATrainer": "Utilisateurs sans coach",
+        "when": "Quand",
+        "whoChangedAccountsAndWhen": "Qui a modifié les comptes et quand. Conservées un an.",
+        "willHaveToSignIn": "{{name}} devra se reconnecter avec son mot de passe",
+        "workouts": "Entraînements",
+        "workoutsInTheLast7": "entraînements ces 7 derniers jours",
+        "writeTheReply": "Écris la réponse",
+        "youHavent": "Tu ne les as"
+      },
+      "app": {
+        "adminPanel": "Panneau admin",
+        "all": "Tous",
+        "atLeastOneTypeOf": "Il faut au moins un type d'équipement",
+        "bodyweight": "Poids du corps",
+        "changesSaved": "Modifications enregistrées",
+        "checkWeightAndDay": "Vérifie le poids et le jour",
+        "chooseAValidDayNot": "Choisis un jour valide, pas dans le futur",
+        "chooseAtLeastOneType": "Choisis au moins un type d'équipement",
+        "completed": "terminé",
+        "continue": "Continuer",
+        "dataSavedOnlyOnThis": "Données enregistrées seulement sur cet appareil.",
+        "deleteTheSession": "Supprimer la séance ?",
+        "deleteWeighIn": "Supprimer la pesée",
+        "doYouWantToFinish": "Tu veux terminer ?",
+        "editWeighIn": "Modifier la pesée",
+        "enterAWeightBetween30": "Écris un poids entre 30 et 300 kg",
+        "enterAtLeastOneValue": "Écris au moins une valeur",
+        "enterYourWeightInKg": "Écris ton poids en kg",
+        "exerciseSkipped": "Exercice passé",
+        "exercisesAreLeft": "Il reste {{count}} exercices",
+        "finishAndSave": "Terminer et enregistrer",
+        "firstExercise": "Premier exercice",
+        "iCantLoadTheApp": "Impossible de charger l'app. Vérifie la connexion et rouvre-la.",
+        "illAlsoAddItTo": "Je l'ajoute aussi à l'historique du poids.",
+        "illLogAsSuggested": "J'enregistre {{sets}} comme proposé :",
+        "incline": "pente {{value}}%",
+        "itsSetsWillDisappearFrom": "Ses séries disparaîtront de l'historique et des calculs.",
+        "level": "niveau {{value}}",
+        "loadingYourHistory": "Chargement de ton historique",
+        "markAsCompleted": "Marquer comme terminé",
+        "messagesFromYourTrainerProgramme": "Messages du coach, programme mis à jour et réponses à tes signalements.",
+        "minutes": "{{minutes}} minutes",
+        "newMeasurements": "Nouvelles mensurations",
+        "oneExercise": "1 exercice",
+        "oneExerciseIsLeft": "Il reste 1 exercice",
+        "oneSet": "1 série",
+        "openTheExercise": "Ouvrir l'exercice",
+        "pairWith": "Associer à",
+        "perHand": "par main",
+        "perHand2": ", par main",
+        "preparingYourWorkout": "Préparation de ton entraînement",
+        "repsMustBeAtLeast": "Il faut au moins 1 répétition",
+        "secondExercise": "Deuxième exercice",
+        "someDataIsntSavedOnline": "Des données ne sont pas encore enregistrées en ligne. Réessaie bientôt, avec le réseau actif.",
+        "supersetCreated": "Superset créé",
+        "theBestPairingsAreAt": ". Les meilleures associations sont en haut.",
+        "theRemainingSet": "la série restante",
+        "theRemainingSets": "les {{count}} séries restantes",
+        "toCompleteIllSaveThe": "{{left}} à terminer. J'enregistre les séries déjà faites.",
+        "weighInDeleted": "Pesée supprimée",
+        "weightLogged": "Poids enregistré",
+        "with": "Avec",
+        "youCanCorrectThisLater": "{{target}}. Tu pourras corriger ensuite avec Modifier les séries.",
+        "youNeedAConnectionTo": "Il faut une connexion pour se déconnecter."
+      },
+      "chat": {
+        "earlierMessages": "Messages précédents",
+        "loading": "Chargement…",
+        "messagesAreDeletedAfter30": "Les messages sont supprimés après 30 jours.",
+        "read": ", lu",
+        "writeAMessage": "Écris un message",
+        "writeToThemWheneverYou": "Écris-lui quand tu veux : technique, charges, gênes, jours où tu ne peux pas t'entraîner.",
+        "youDontHaveATrainer": "Tu n'as pas encore de coach. Quand l'administrateur t'en associera un, tu pourras lui écrire ici.",
+        "yourMessageIsStillHere": ". Ton message est toujours là : appuie sur Envoyer pour réessayer.",
+        "yourTrainerIsMessagesAre": "Ton coach est {{name}}. Les messages sont supprimés après 30 jours."
+      },
+      "coach": {
+        "illLetYouKnowWhen": "Je te préviens quand arrive un signalement ou un message de ton coach.",
+        "illLetYouKnowWhenYour": "Je te préviens quand ton coach t'écrit ou met à jour le programme.",
+        "newMessagesFromThePeople": "nouveaux messages des personnes que tu suis"
+      },
+      "engine": {
+        "aCautiousEstimateForThe": "Estimation prudente pour la première fois. Si c'est trop léger ou trop lourd, je corrige dès la série suivante.",
+        "aPaceAtWhichYou": "Un rythme où tu peux encore parler.",
+        "backAfterDaysIStart": "Reprise après {{days}} jours : je repars plus léger où il faut.",
+        "belowThePlannedRestWell": "Sous les {{min}} prévues : récupère bien. Si ça se reproduit, baisse le poids et écris-le au coach.",
+        "consolidate": "Consolide : {{last}}.",
+        "deloadTwoDropsInA": "Décharge : deux baisses d'affilée. Moins de poids et moins de séries pour récupérer.",
+        "durationChosenByYourTrainer": "Durée choisie par ton coach.",
+        "easyExtendingTheNextSet": "Facile : j'allonge la prochaine série.",
+        "easyTellYourTrainerThey": "Facile : écris-le au coach, il peut augmenter la charge.",
+        "firstSessionCautiousWeightsThen": "Première séance : charges prudentes, puis je les ajuste selon tes réponses.",
+        "firstTimeStopWhenYour": "Première fois : arrête-toi quand la technique se dégrade.",
+        "goodReserveKeepTheWeight": "Bonne réserve : garde le poids et soigne la technique.",
+        "goodSameTarget": "C'est bien, même objectif.",
+        "goodSameWeight": "C'est bien, même charge.",
+        "kgWithInReserve": "+{{kg}} kg : {{last}}, avec {{reserve}} en réserve.",
+        "lastTime": "dernière fois {{weight}}{{reps}}",
+        "lastTimeMinutesKeepA": "Dernière fois {{minutes}} minutes. Garde un rythme où tu peux encore parler.",
+        "lettingTheseRest": "Je laisse reposer : {{muscles}}.",
+        "lowEnergyFewerSetsAnd": "Peu d'énergie : moins de séries et charges réduites.",
+        "lowEnergyTodayOneSet": "Peu d'énergie aujourd'hui : une série de moins et une charge plus légère.",
+        "oneMoreRep": "Une répétition de plus : {{last}}.",
+        "oneMoreRepAddingKg": "Une répétition de plus : {{kg}} kg en plus serait un saut trop grand.",
+        "planned": ", prévu",
+        "priorityToRecoveredAndBehind": "Priorité à {{muscles}} : récupérés et en retard sur le volume hebdomadaire.",
+        "reducedBy15DaysOff": "Je réduis de 15% : {{days}} jours de pause sur cet exercice.",
+        "removedBecauseOfTodaysDiscomfort": "Retirés à cause de la gêne d'aujourd'hui : {{exercises}}.",
+        "rightWeightKeepGoing": "Bonne charge, continue comme ça.",
+        "sameTargetMaxedOut": "Même objectif : {{last}}, à la limite.",
+        "seconds": "secondes",
+        "shortWeekIFocusOn": "Semaine courte : je concentre le travail sur les muscles les plus en retard.",
+        "slightlyLessBelowThePlanned": "Je baisse un peu : {{last}}, sous les {{min}} prévues.",
+        "startLighterDaysHavePassed": "Reprends plus léger : {{days}} jours ont passé.",
+        "startLighterYouReportedDiscomfort": "Reprends plus léger : la dernière fois, tu avais signalé une gêne.",
+        "tooHeavyGoingDownTo": "Trop lourd : je descends à {{kg}} kg.",
+        "tooLightGoingUpTo": "Trop léger : je monte à {{kg}} kg.",
+        "weightChosenByYou": "Charge choisie par toi.",
+        "weightSetByYourTrainer": "Charge fixée par ton coach.",
+        "workoutDone": ", entraînement fait",
+        "youWereMaxedOutSame": "Tu étais à la limite : même poids, vise {{reps}}.",
+        "youWereMaxedOutShortening": "Tu étais à la limite : je raccourcis la prochaine série.",
+        "youreAlreadyAtTheMinimum": "Tu es déjà au minimum : réduis les répétitions.",
+        "youveAlreadyDoneThisWeeks": "Tu as déjà fait les {{count}} séances de la semaine : le repos fait partie du programme. Celle-ci est facultative.",
+        "youveAlreadyTrainedTodayBetter": "Tu t'es déjà entraîné aujourd'hui : mieux vaut te reposer. Si tu veux quand même continuer, voici ce qui est le moins fatigué.",
+        "youveAlreadyTrainedTodayBetterTo": "Tu t'es déjà entraîné aujourd'hui : mieux vaut te reposer."
+      },
+      "exercise": {
+        "addAnExerciseToThe": "Ajouter un exercice au superset",
+        "addToSession": "Ajouter à la séance",
+        "allSets": "Toutes les séries",
+        "backToTheSuggestion": "Revenir à la proposition",
+        "beCarefulIfYouHave": "Attention si tu as des gênes à : {{areas}}.",
+        "best": "record, × {{reps}}",
+        "best2": "record,",
+        "breathing": "Respiration :",
+        "correct": "Correct",
+        "correctForm": "exécution correcte",
+        "createYourOwn": "Crée le tien",
+        "doTheExercisesOneAfter": "{{intro}} Tu fais les exercices l'un après l'autre et tu te reposes seulement en fin de tour.",
+        "dontSuggestIt": "Ne plus proposer",
+        "excludedByYourTrainer": "Exclu par ton coach.",
+        "extraKg": "kg en plus",
+        "favourite": "Favori",
+        "howToDoIt": "Comment faire",
+        "iHideThoseWithEquipment": "Je masque ceux avec du matériel que tu n'as pas, des zones sensibles ou des exercices exclus.",
+        "iWontSuggestItIf": "Je ne te le propose pas : si tu veux le faire, demande-lui d'abord.",
+        "illAddItToThe": "Je l'ajoute à la séance en cours.",
+        "illAddItToTodays": "Je l'ajoute à la séance d'aujourd'hui.",
+        "kgPerHand": "kg par main",
+        "last": "Dernière : {{set}}",
+        "less": "Moins de {{label}}",
+        "mistakeToAvoid": "erreur à éviter",
+        "mistakes": "Erreurs",
+        "more": "Plus de {{label}}",
+        "muscleMapFrontAndBack": "Carte des muscles, face et dos",
+        "muscles": "Muscles",
+        "mySuggestionWas": "Ma proposition était {{target}}.",
+        "noExerciseFound": "Aucun exercice trouvé.",
+        "pairInASuperset": "Associer en superset",
+        "rearView": "vue de dos",
+        "removeFromFavourites": "Retirer des favoris",
+        "removeFromToday": "Retirer d'aujourd'hui",
+        "replace": "Remplacer",
+        "restInSeconds": "repos en secondes",
+        "restSeconds": "repos, secondes",
+        "searchExerciseOrEquipment": "Chercher un exercice ou un appareil",
+        "seeSupersets": "Voir les supersets",
+        "setUpTheStation": "Règle le poste",
+        "setup": "Réglage",
+        "splitTheSuperset": "Défaire le superset",
+        "suggestedWeight": "Charge proposée",
+        "supersetAdded": "Superset ajouté",
+        "theFigureShowsTheMistake": "La figure montre l'erreur, entourée en jaune.",
+        "toAvoid": "À éviter",
+        "totalSets": "séries au total",
+        "weightStacksVaryBetweenMachines": "Les plaques varient d'une machine à l'autre : compare les charges seulement sur la même.",
+        "with": ", avec {{muscles}}",
+        "youCanChangeItIt": "Tu peux la modifier : tu la retrouveras en commençant l'entraînement.",
+        "youHaventDoneItYet": "Tu ne l'as pas encore fait.",
+        "yourHistory": "Ton historique",
+        "yourWeight": "Ta charge"
+      },
+      "feedback": {
+        "alongWithTheMessageWe": "Avec le message, nous envoyons ton nom d'utilisateur et le type de téléphone.",
+        "closed": "fermé",
+        "feedbackAndReportsForentra": "Avis et signalements, FORENTRA",
+        "idea": "Idée",
+        "open": "ouvert",
+        "other": "Autre",
+        "problem": "Problème",
+        "sentToTheAdministratorsThank": "Envoyé aux administrateurs. Merci !",
+        "whatIsItAbout": "De quoi s'agit-il ?",
+        "whatWereYouDoingAnd": "Que faisais-tu et que s'est-il passé ?",
+        "writeAtLeastAFew": "Écris au moins quelques mots",
+        "youHaventSentAnyYet": "Tu n'en as pas encore envoyé.",
+        "yourMessageGoesToThe": "Le message arrive aux administrateurs de l'app, pas à ton coach.",
+        "yourReports": "Tes signalements"
+      },
+      "history": {
+        "best": "Record {{set}}",
+        "chooseWhenYouUsuallyTrain": "Choisis quand tu t'entraînes d'habitude : les jours sont marqués ici et dans Aujourd'hui.",
+        "date": "Date",
+        "days": "jours",
+        "deleteSession": "Supprimer la séance",
+        "deleteSet": "Supprimer la série {{index}}",
+        "done": "faits",
+        "eG785": "Ex. 78,5",
+        "edit": "Modifier",
+        "editSets": "Modifier les séries",
+        "editWeighInOf": "Modifier la pesée du {{date}}",
+        "everySetWillAppearHere": "Tu trouveras ici chaque série, avec charge et répétitions",
+        "exportAllCsv": "Tout exporter (CSV)",
+        "exportFailedTryAgain": "Échec de l'exportation, réessaie",
+        "fileNotAvailableBackupCopied": "Fichier non disponible : sauvegarde copiée dans le presse-papiers",
+        "fileNotAvailableHistoryCopied": "Fichier non disponible : historique copié dans le presse-papiers",
+        "firstWeighIn": ", première pesée",
+        "fri": "Ven",
+        "itFillsUpOnIts": "Elle se remplit toute seule pendant que tu t'entraînes.",
+        "kgLastWeighIn": "kg, dernière pesée, {{date}}",
+        "kgLifted": "{{exercises}}, {{sets}}, {{kg}} kg soulevés",
+        "kgSince": "kg depuis le",
+        "kgSince2": "kg depuis le",
+        "logWeight": "Enregistrer le poids",
+        "minutes": ", {{minutes}} minutes",
+        "mon": "Lun",
+        "muscle": "Muscle",
+        "n30Days": "30 jours",
+        "n3Months": "3 mois",
+        "noWeighInsLogged": "Aucune pesée enregistrée.",
+        "noWorkout": "Aucun entraînement.",
+        "oneDay": "1 jour",
+        "oneDone": "1 fait",
+        "oneMonthMoreWeighIns": "un mois : il faut plus de pesées",
+        "oneWorkoutImported": "1 entraînement importé",
+        "oneYear": "1 an",
+        "planned": "Au programme :",
+        "planned2": "Prévu",
+        "quantity": "Quantité",
+        "reps": "Répétitions",
+        "reserve": "réserve",
+        "sat": "Sam",
+        "session": "Séance",
+        "sessions": "{{sessions}} séances, {{sets}}",
+        "set": "{{field}}, série {{index}}",
+        "sinceTheFirstWeighIn": "depuis la première pesée",
+        "suggestedKg": "Proposé kg",
+        "sun": "Dim",
+        "supersetWith": "En superset avec {{exercises}}",
+        "thisFileIsNotAn": "Ce fichier n'est pas une sauvegarde de l'app",
+        "thu": "Jeu",
+        "tue": "Mar",
+        "unchanged": "inchangé",
+        "unit": "Unité",
+        "wed": "Mer",
+        "weightKg": "Charge kg",
+        "workoutsAWeekThisMonth": "{{goal}} entraînements par semaine. {{done}} ce mois-ci.",
+        "workoutsImported": "{{count}} entraînements importés",
+        "yes": "oui",
+        "youChoseButTheGoal": "Tu as choisi {{days}}, mais l'objectif de ton profil est de {{goal}} entraînements par semaine.",
+        "yourDays": "Tes jours"
+      },
+      "login": {
+        "noConnectionTryAgainWhen": "Pas de connexion. Réessaie quand tu seras en ligne.",
+        "password": "Mot de passe",
+        "signIn": "Se connecter",
+        "signInForentra": "Connexion, FORENTRA",
+        "signingIn": "Connexion en cours"
+      },
+      "profile": {
+        "aboutYou": "Sur toi",
+        "accountAndPassword": "Compte et mot de passe",
+        "addsWhatIsMissing": "Ajoute ce qui manque",
+        "admin": "Admin",
+        "alreadyHaveABackup": "Tu as déjà une sauvegarde ?",
+        "answerJustOnceThenYour": "Réponds une seule fois. Ensuite, le programme et les charges s'adaptent à chaque série.",
+        "backup": "Sauvegarde",
+        "blocked": "Bloquées",
+        "bodyWeightInKg": "Poids du corps en kg",
+        "changesSaveAutomaticallyAndApply": "Les modifications s'enregistrent toutes seules et s'appliquent dès la prochaine séance.",
+        "coachedBy": "Suivi par {{name}}",
+        "createMyWorkout": "Créer mon entraînement",
+        "daysPerWeek": "Jours par semaine",
+        "download": "Télécharger",
+        "duration": "Durée",
+        "eG78": "Ex. 78",
+        "equipment": "Équipement",
+        "experience": "Expérience",
+        "female": "Femme",
+        "gymExperience": "Expérience en salle",
+        "health": "Santé",
+        "help": "Aide",
+        "iLeaveOutTheExercises": "J'exclus les exercices qui les sollicitent le plus.",
+        "ifYouHaveHeartProblems": "En cas de problèmes cardiaques, de douleur à la poitrine, de blessure récente ou de grossesse, consulte un médecin avant de commencer. Cette app ne remplace ni médecin ni coach.",
+        "import": "Importer",
+        "importItAndPickUp": "Importe-la et reprends où tu en étais.",
+        "male": "Homme",
+        "musclesToPrioritise": "Muscles à privilégier",
+        "none": "Aucune",
+        "notAvailable": "Non disponibles",
+        "notSpecified": "Non indiqué",
+        "off": "Désactivées",
+        "on": "Activées",
+        "optional": "Facultatif.",
+        "optionalItRefinesTheEstimate": "Facultatif, affine l'estimation des premières charges.",
+        "preferNotToSay": "Ne pas indiquer",
+        "priorityMuscles": "Muscles prioritaires",
+        "schedule": "Organisation",
+        "selected": "{{count}} choisis",
+        "sensitiveAreas": "Zones sensibles",
+        "sessionLength": "Durée d'une séance",
+        "sex": "Sexe",
+        "usedToEstimateYourFirst": "Sert à estimer les premières charges.",
+        "welcomeToForentra": "Bienvenue sur FORENTRA",
+        "whatCanSee": "Ce que voit {{name}}",
+        "whatYourGymHas": "Ce qu'il y a dans ta salle",
+        "workoutsAlsoWhileYouDo": "Entraînements (même pendant que tu les fais), charges, notes, gênes, poids et mensurations.",
+        "workoutsAndMeasurements": "Séances et mesures",
+        "yourBody": "Ton corps"
+      },
+      "program": {
+        "aDay": "Un jour",
+        "aboutMinutes": "{{exercises}}, environ {{minutes}} minutes",
+        "addAtLeastOneExercise": "Ajoute au moins un exercice.",
+        "addAtLeastOneExerciseOr": "{{name}} : ajoute au moins un exercice ou supprime-le",
+        "addDay": "Ajouter un jour",
+        "automatic": "automatique",
+        "careful": "Attention,",
+        "checkTheReps": "vérifie les répétitions",
+        "checkTheWeight": "vérifie la charge",
+        "completedSessionsStayInThe": "Les séances déjà faites restent dans l'historique.",
+        "copy": "copie",
+        "deleteDay": "Supprimer le jour",
+        "deleteProgramme": "Supprimer le programme",
+        "deleteTheProgramme": "Supprimer le programme ?",
+        "discomfortReportedOn": "gêne signalée le",
+        "duplicate": "Dupliquer",
+        "eGDeloadWeekStay": "ex. Semaine de décharge : reste loin de la limite",
+        "eGNarrowGrip": "ex. prise serrée",
+        "equipmentTheyDontHave": "matériel qu'il n'a pas",
+        "excludeAnExercise": "Exclure un exercice",
+        "exercisesToAvoid": "Exercices à éviter",
+        "extraWeightKg": "Poids en plus, kg",
+        "from": "de",
+        "generalNote": "Note générale",
+        "goesBackToAutomaticWorkouts": "{{name}} revient aux entraînements automatiques. Les exercices exclus redeviennent aussi disponibles. L'historique reste.",
+        "lastEdited": "Dernière modification {{date}}",
+        "lastTime": "Dernière fois, {{date}} : {{sets}}",
+        "minutes": "Minutes",
+        "moveDown": "Descendre {{exercise}}",
+        "moveEarlier": "Avancer {{name}}",
+        "moveLater": "Reculer {{name}}",
+        "moveUp": "Monter {{exercise}}",
+        "nameOfDay": "Nom du jour {{index}}",
+        "neverDone": "Jamais fait",
+        "noDaysInTheProgramme": "Aucun jour dans le programme : tant qu'il est vide, les entraînements automatiques sont utilisés.",
+        "notSavedYet": "Pas encore enregistré",
+        "programmeDeleted": "Programme supprimé",
+        "programmeSavedWillSeeIt": "Programme enregistré : {{name}} le verra à la prochaine ouverture",
+        "remove": "Retirer {{exercise}}",
+        "removeFromTheExcludedList": "Retirer {{exercise}} des exclus",
+        "reps": "Rép.",
+        "restFrom0To600": "repos de 0 à 600 secondes",
+        "restS": "Repos s",
+        "sProgramme": "Programme de {{name}}",
+        "saveProgramme": "Enregistrer le programme",
+        "saved": "Enregistré",
+        "searchExerciseMuscleOrEquipment": "Chercher un exercice, un muscle ou un appareil",
+        "seconds": "Secondes",
+        "sensitiveArea": "zone sensible :",
+        "setsFrom1To10": "séries de 1 à 10",
+        "startFromAnAutomaticDraft": "Partir d'un brouillon automatique",
+        "supersetWithTheNextOne": "En superset avec le suivant",
+        "theAppNoLongerSuggests": "L'app ne les propose plus, même comme alternative.",
+        "theAutomaticDraftWillBe": "Le brouillon automatique sera disponible quand la personne aura rempli son profil.",
+        "theMinimumIsAboveThe": "le minimum dépasse le maximum",
+        "theyExcludedIt": "exclu par la personne",
+        "theySeeItEveryTime": "Elle s'affiche à chaque ouverture de la séance.",
+        "to": "à",
+        "unsavedChanges": "Modifications non enregistrées",
+        "weightKg": "Charge, kg",
+        "weightKgPerHand": "Charge, kg par main",
+        "youChooseExercisesSetsAnd": "Tu choisis exercices, séries et répétitions. Si tu laisses la charge vide, l'app l'adapte après chaque séance."
+      },
+      "progress": {
+        "addMeasurements": "Ajouter des mensurations",
+        "appearsAfterYourFirstWorkout": "Apparaît après le premier entraînement.",
+        "deleteMeasurements": "Supprimer les mensurations",
+        "fullWeeksInARow": "semaines complètes d'affilée",
+        "greenRestedOrangeStillTired": "Vert : reposé. Orange : encore fatigué. C'est une estimation d'après tes séries.",
+        "measurements": "Mensurations",
+        "muscleRecovery": "Récupération musculaire",
+        "oneRepMaxEstimatedFrom": "Maximum estimé d'après charge, répétitions et réserve.",
+        "strengthByExercise": "Force par exercice",
+        "trendFromTo": "Évolution de {{from}} à {{to}} {{unit}}",
+        "weightHistoryAndTrend": "Historique et évolution du poids",
+        "workouts": "entraînements"
+      },
+      "push": {
+        "addForentraToYourHome": "Ajoute FORENTRA à l'écran d'accueil",
+        "doYouWantToGet": "Tu veux recevoir les notifications ?",
+        "gotIt": "J'ai compris",
+        "iCouldntTurnThemOn": "Je n'ai pas réussi à les activer. Réessaie.",
+        "iveSentYouATest": "Je t'ai envoyé une notification de test.",
+        "notNow": "Pas maintenant",
+        "notificationsAreOnButThe": "Notifications activées, mais le test n'est pas parti. Désactive et réessaie.",
+        "notificationsAreOnForThis": "Notifications activées sur cet appareil",
+        "notificationsBlockedToTurnThem": "Notifications bloquées. Pour les réactiver : Réglages, Notifications, Forentra.",
+        "notificationsBlockedToTurnThemBack": "Notifications bloquées. Pour les réactiver : appui long sur l'icône de l'app, Infos sur l'appli, Notifications. Si tu utilises Chrome sans installer l'app : menu, Paramètres, Paramètres des sites, Notifications.",
+        "notificationsBlockedTurnThemBack": "Notifications bloquées : réactive-les dans les paramètres du navigateur pour ce site.",
+        "onIphoneNotificationsOnlyReach": "Sur iPhone, les notifications n'arrivent que dans l'app ajoutée à l'écran d'accueil. Dans Safari, touche Partager, puis Sur l'écran d'accueil, et ouvre-la de là.",
+        "thisBrowserDoesntSupportNotifications": "Ce navigateur ne prend pas en charge les notifications.",
+        "toGetNotificationsOpenThe": "Pour recevoir les notifications, ouvre le site dans Safari, touche Partager et Sur l'écran d'accueil, puis ouvre-le de là.",
+        "turnOff": "Désactiver",
+        "turnOnNotifications": "Activer les notifications"
+      },
+      "story": {
+        "clarityEasyToReadEven": "La clarté. Elle se lit même entre deux séries.",
+        "energyItMarksWhatMatters": "L'énergie. Il marque ce qui compte maintenant.",
+        "focusItRemovesTheRest": "La concentration. Il enlève le reste.",
+        "forentraIsYourPersonalisedTraining": "FORENTRA est ta plateforme d'entraînement personnalisé, le tout dans une seule app.",
+        "forentraWasBornAmongFriends": "FORENTRA est née entre amis, à la salle. Mêmes horaires, mêmes appareils et la même question avant chaque série : combien j'avais mis la dernière fois ?",
+        "howItBegan": "Comment elle est née",
+        "limeAndBlackGiveForentra": "Le lime et le noir donnent à FORENTRA un caractère énergique et décidé. Les autres viennent de la salle.",
+        "personalCoach": "Coach personnel",
+        "personalisedTraining": "Entraînement personnalisé",
+        "planning": "Planification",
+        "programmesExercisesSetsAndReps": "Programmes, exercices, séries et répétitions.",
+        "sessionCalendarAndWeeklyGoal": "Calendrier des séances et objectif de la semaine.",
+        "soWeImaginedTheTool": "Alors nous avons imaginé l'outil qui nous manquait. Une app qui retient chaque série, propose la bonne charge et garde le coach proche même quand il n'est pas en salle.",
+        "theAnswersWereScatteredEverywhere": "Les réponses étaient éparpillées partout : une feuille pliée dans la poche, une note sur le téléphone, la mémoire du voisin. Et celui qui nous suivait devait tout retenir de tous.",
+        "theColours": "Les couleurs",
+        "theEnergyYouPutIn": "L'énergie que tu y mets. Un kilo, une répétition, une semaine après l'autre.",
+        "theIronOfPlatesAnd": "Le fer des disques et des haltères.",
+        "theNameAndTheSymbol": "Le nom et le symbole",
+        "theSteelOfTheBarbell": "L'acier de la barre.",
+        "theStrengthYouBuildIts": "La force que tu construis. C'est la base, tout le reste s'appuie dessus.",
+        "theSymbolIsAGeometric": "Le symbole est un F géométrique orienté vers le haut : mouvement, force et progrès continu. Il est fait de trois lames, une par mot, à lire du bas.",
+        "theTrainingThatBringsThem": "L'entraînement qui les unit. C'est la lame la plus longue et elle pointe vers le haut, car il n'y a pas de ligne d'arrivée.",
+        "threeWordsFoundInEvery": "Trois mots présents dans chaque entraînement, réunis en un seul.",
+        "whatItDoesForYou": "Ce qu'elle fait pour toi",
+        "whereTheNameForentraComes": "D'où vient le nom FORENTRA, ce que représente le symbole et comment l'app est née.",
+        "workoutHistoryWeightsAndPersonal": "Historique des entraînements, charges et records personnels.",
+        "writeToYourCoachWho": "Écris à ton coach, qui te suit même pendant l'entraînement.",
+        "yourCoach": "Ton coach,",
+        "yourEvolution": "ton évolution.",
+        "yourGoals": "tes objectifs,"
+      },
+      "today": {
+        "aboutMinutesWeekOf": "{{exercises}}, environ {{minutes}} minutes. Semaine : {{done}} sur {{goal}}",
+        "addSuperset": "Ajouter un superset",
+        "adjustTheSession": "Adapter la séance",
+        "anyDiscomfortToday": "Des gênes aujourd'hui ?",
+        "automatic": "Automatique",
+        "automaticSupersets": "Supersets automatiques",
+        "backToBackThenRest": "À la suite, puis repos {{time}}",
+        "backToSProgramme": "Revenir au programme de {{name}}",
+        "chooseTheFirstExercise": "Choisis le premier exercice",
+        "completed": "Terminé",
+        "continue": "Continuer : {{exercise}}",
+        "dataSavedOnlyOnThis": "Données enregistrées seulement sur cet appareil : connecte-toi à Claude pour les garder en ligne.",
+        "historySavedOnline": "Historique enregistré en ligne.",
+        "howAreYouToday": "Comment vas-tu aujourd'hui ?",
+        "howMuchTimeDoYou": "Combien de temps as-tu ?",
+        "iPairExercisesForDifferent": "J'associe des exercices pour des muscles différents : mêmes séries en moins de temps, mais plus de souffle.",
+        "iRemoveTheExercisesThat": "Je retire du programme les exercices qui sollicitent cette zone. En cas de douleur aiguë ou de gonflement, ne t'entraîne pas : consulte.",
+        "iTrainThemLessOr": "Je les travaille moins ou je les saute.",
+        "jointDiscomfortToday": "Gêne articulaire aujourd'hui",
+        "justTheBar": "La barre seule",
+        "kgPerSide": "kg par côté",
+        "kgShort": ", il manque {{kg}} kg",
+        "markAsCompleted": "Marquer comme terminé",
+        "mtwtfss": "LMMJVSD",
+        "no": "Non",
+        "normal": "Normal",
+        "note": "Note : {{note}}",
+        "ofSetsDoneMinutes": "{{done}} sur {{total}}, {{sets}} séries faites, {{minutes}} minutes",
+        "onlineStorageFullDeleteSome": "Espace en ligne plein : supprime quelques anciennes séances.",
+        "programmeBy": "Programme de",
+        "rest": "Repos {{time}}",
+        "reviewTheLastExercise": "Revoir le dernier exercice",
+        "savedOnYourPhoneWaiting": "Enregistré sur le téléphone, en attente de synchronisation.",
+        "sessionInProgress": "Séance en cours",
+        "soreMuscles": "Muscles courbaturés",
+        "startWorkout": "Commencer l'entraînement",
+        "theChosenMusclesStillNeed": "Les muscles choisis doivent encore récupérer, ou les filtres excluent tout. Change les muscles ou les douleurs ci-dessus.",
+        "timeMusclesSupersetsAches": "Temps, muscles, supersets, douleurs",
+        "tired": "Fatigué",
+        "todayIPreferTheAutomatic": "Aujourd'hui, je préfère la séance automatique",
+        "todaysExercises": "Exercices du jour",
+        "trainersWeight": "Charge du coach",
+        "under20KgUseA": "Moins de 20 kg : prends une barre plus légère.",
+        "updatedOn": ", mis à jour le {{date}}.",
+        "weightChosenByYou": "Charge choisie par toi",
+        "whatAreWeTraining": "On travaille quoi ?",
+        "withA20KgBar": "Avec une barre de 20 kg{{missing}}",
+        "withSharpPainOrSwelling": "En cas de douleur aiguë ou de gonflement, ne t'entraîne pas : consulte.",
+        "yes": "Oui",
+        "yourSession": "Ta séance"
+      },
+      "trainer": {
+        "best": "{{prefix}}Record {{best}}, {{sessions}}.",
+        "choosingTheFirstExercise": "En train de choisir le premier exercice.",
+        "daysAWeekKg": "{{goal}}, {{level}}, {{days}} jours par semaine, {{kg}} kg",
+        "daysAgo": "il y a {{days}} jours",
+        "discomfortInTheLast30": "Gênes ces 30 derniers jours",
+        "discomfortReportedInTheLast": "Gêne signalée ces 14 derniers jours",
+        "doneInAdditionOrInstead": "Faits en plus ou à la place : {{exercises}}.",
+        "estimatedOneRepMax": "Maximum estimé.",
+        "everyone": "Toutes les personnes",
+        "finished": "Terminé : {{sets}}",
+        "fromTheProgrammeOf": "Du programme : {{done}} sur {{total}}.",
+        "fromTo": "De {{from}} à {{to}} {{unit}}",
+        "hasntFilledInTheProfile": "N'a pas encore rempli son profil",
+        "inactiveForDays": "Inactif depuis {{days}} jours",
+        "lastSignalAgoTheyMay": "Dernier signal il y a {{time}} : peut-être sans réseau ou en pause.",
+        "lastWorkout": "Dernier entraînement {{date}}",
+        "lastWorkout2": "dernier entraînement",
+        "live": "En direct",
+        "messages": "Messages",
+        "minute": "minute",
+        "newMessage": "nouveau message",
+        "noExercisesLoggedYet": "Aucun exercice enregistré pour l'instant.",
+        "noOneAssigned": "Personne d'associé",
+        "noProgrammeAutomaticWorkoutsAre": "Aucun programme : les entraînements automatiques sont utilisés.{{hint}}",
+        "noSessions": "Aucune séance.",
+        "noWorkoutsInTheLast": "Aucun entraînement ces 60 derniers jours",
+        "notDone": "Pas faits : {{exercises}}.",
+        "notTrainingRightNow": "Ne s'entraîne pas en ce moment.",
+        "peopleYouCoachForentra": "Les personnes que tu suis, FORENTRA",
+        "programme": "Programme",
+        "programmeLastEdited": "Programme : {{days}}. Dernière modification {{date}}.{{hint}}",
+        "progressByExercise": "Progrès par exercice",
+        "reportedDiscomfortOnThisExercise": "A signalé une gêne sur cet exercice.",
+        "reserve": "réserve {{value}}",
+        "resting": "En repos",
+        "sensitiveAreas": "Zones sensibles :",
+        "session": "séance",
+        "sessionOf": "Séance : {{done}} sur {{total}}",
+        "setOf": "Série {{index}} sur {{total}}{{hint}}",
+        "setsKgLifted": "{{exercises}}, {{sets}} séries, {{kg}} kg soulevés",
+        "startedAgo": "{{title}}, commencé il y a {{time}}. {{status}}",
+        "target": ", objectif {{target}}",
+        "this": "Celle-ci",
+        "thisWeek": "{{people}}, {{trained}} {{verb}} cette semaine",
+        "thisWeek2": "cette semaine",
+        "toDo": "À faire",
+        "today": "aujourd'hui",
+        "trained": "entraînée",
+        "trained2": "entraînées",
+        "trainingNow": "S'entraîne maintenant{{exercise}}",
+        "trainingNowWatchLive": "S'entraîne maintenant : regarder en direct",
+        "updatedJustNow": "Mis à jour à l'instant.",
+        "weighIn": "pesée",
+        "weighIns": "pesées",
+        "whenTheAdminAssignsYou": "Quand l'admin t'associe une personne, tu la trouves ici avec son suivi.",
+        "workoutFinishedYoullFindIt": "Entraînement terminé. Tu le trouves dans Suivi, sous Séances.",
+        "workoutsIn4Weeks": "entraînements en 4 semaines",
+        "workoutsPerWeek": "Entraînements par semaine",
+        "yesterday": "hier",
+        "youHaveAnUnsavedDraft": "Tu as un brouillon non enregistré.",
+        "youHaveUnsavedChanges": "Tu as des modifications non enregistrées."
+      },
+      "workout": {
+        "afterTheSetTapHow": "La série finie, touche combien de {{label}}",
+        "alternatives": "Alternatives",
+        "backToSession": "Retour à la séance",
+        "chooseExercise": "Choisir un exercice",
+        "chooseTheFirstExerciseIll": "Choisis le premier exercice : je te propose charge et répétitions.",
+        "comfortable": "à l'aise",
+        "doAnotherSet": "Faire une autre série",
+        "done": "Fait : {{sets}}.",
+        "easy": "facile",
+        "editSets": "Modifier les séries",
+        "emptySessionNotSaved": "Séance vide, non enregistrée",
+        "endTheWorkout": "Terminer l'entraînement",
+        "enterTheRepsYouDid": "Indique les répétitions faites",
+        "exerciseNote": "Note sur l'exercice",
+        "exerciseOf": "Exercice {{index}} sur {{total}}",
+        "exerciseSkipped": "Exercice passé.",
+        "go": "Go",
+        "goRightAway": ": enchaîne",
+        "hard": "dure",
+        "iFeelDiscomfort": "Je sens une gêne",
+        "iWontSuggestItFor": "Je ne te le proposerai pas pendant deux semaines. Si la gêne est légère, tu peux essayer :",
+        "justRight": "juste",
+        "kgLifted": "kg soulevés",
+        "lastOfTheRoundRest": "Dernier du tour : tu te reposes après cette série.",
+        "lastSetDone": "Dernière série faite",
+        "lastTimeBest": "Dernière fois ({{date}}) : {{sets}}. Record : {{best}}.",
+        "lessRest": "Moins de repos",
+        "log": "Enregistrer",
+        "machineTaken": "Machine occupée",
+        "maxedOut": "à la limite",
+        "moreRest": "Plus de repos",
+        "newRecord": "Nouveau record :",
+        "next": "Ensuite",
+        "next2": "Ensuite {{set}}",
+        "nextExercise": "Exercice suivant",
+        "nextTime": "La prochaine fois",
+        "noHistoryForThisExercise": "Aucun historique pour cet exercice.",
+        "noSuitableAlternativeWithYour": "Aucune alternative adaptée avec ton matériel : passe à l'exercice suivant.",
+        "noteSeat4WideGrip": "Note : siège 4, prise large",
+        "painIsNotEffortStop": "La douleur n'est pas de l'effort : arrête cet exercice. Si elle est aiguë, avec gonflement, fourmillements ou douleur à la poitrine, termine l'entraînement et consulte un médecin ; en cas de douleur à la poitrine ou d'essoufflement, appelle le 112.",
+        "ready": "Prêt",
+        "recordsBroken": "Records battus :",
+        "reps": "{{reps}} rép.",
+        "repsYouHadLeft": "répétitions il te restait",
+        "rest": "Repos",
+        "restAtEndOfRound": "repos en fin de tour",
+        "restBetweenSets": "repos entre les séries",
+        "same": "identique",
+        "sameMuscle": "Même muscle : {{muscle}}.",
+        "secondsInReserveStepsYou": "crans de réserve il te restait",
+        "setOf": "Série {{index}} sur {{total}}",
+        "skip": "Passer",
+        "skipAndMoveOn": "Passer et continuer",
+        "start": "Démarrer",
+        "stopForAMoment": "Arrête-toi un instant",
+        "suggested": "Proposé",
+        "suggested2": "Proposition : {{set}}",
+        "supersetOf": "Superset, {{index}} sur {{total}}{{hint}}",
+        "thenRightAwayNoRest": "Puis tout de suite, sans pause :",
+        "toAvoid": "À éviter :",
+        "trainersNote": "Note du coach :",
+        "warmUp10RepsWith": "Échauffement : 10 répétitions à {{first}} kg, puis 5 à {{second}} kg. Elles ne comptent pas dans l'historique.",
+        "workoutFinished": "Entraînement terminé"
+      }
+    },
+    "shared": {
+      "account": "Compte",
+      "addExercise": "Ajouter un exercice",
+      "and": "et",
+      "backToTheApp": "Retour à l'app",
+      "bodyWeight": "Poids du corps",
+      "calendar": "Calendrier",
+      "cancel": "Annuler",
+      "cancelTheSession": "Annuler la séance",
+      "close": "Fermer",
+      "day": "Jour",
+      "delete": "Supprimer",
+      "delete2": "Supprimer {{name}} ?",
+      "discomfortReported": "Gêne signalée",
+      "done": "Fait",
+      "energised": "En forme",
+      "everything": "Tout",
+      "exercise": "Exercice",
+      "exercise2": "exercice",
+      "exercises": "exercices",
+      "exercises2": "Exercices",
+      "feedbackAndReports": "Avis et signalements",
+      "finishWorkout": "Terminer l'entraînement",
+      "freeWorkout": "Entraînement libre",
+      "goal": "Objectif",
+      "history": "Historique",
+      "illLetYouKnowWhen": "Je te préviens quand une personne que tu suis t'écrit.",
+      "language": "Langue",
+      "logOut": "Se déconnecter",
+      "message": "Message",
+      "minutes": "minutes",
+      "newMessages": "nouveaux messages",
+      "nextMonth": "Mois suivant",
+      "noConnection": "Pas de connexion",
+      "none": "Aucun",
+      "note": "Note",
+      "notifications": "Notifications",
+      "of": "{{done}} sur {{total}}",
+      "people": "personnes",
+      "peopleYouCoach": "Les personnes que tu suis",
+      "person": "personne",
+      "previousMonth": "Mois précédent",
+      "progress": "Progrès",
+      "reactivate": "Réactiver",
+      "reply": "Réponse :",
+      "reps": "répétitions",
+      "reps2": "rép.",
+      "reserve": "Réserve",
+      "save": "Enregistrer",
+      "search": "Chercher",
+      "sections": "Sections",
+      "send": "Envoyer",
+      "sessions": "séances",
+      "sessions2": "Séances",
+      "sets": "séries",
+      "sets2": "Séries",
+      "setsThisWeek": "Séries de cette semaine",
+      "skipExercise": "Passer l'exercice",
+      "skipped": "Passé",
+      "strength3SessionsNeeded": "force : il faut 3 séances",
+      "strengthSinceTheFirstTime": "force depuis la première fois",
+      "superset": "Superset",
+      "theChartNeedsAtLeast": "Il faut au moins deux enregistrements pour le graphique.",
+      "theStoryOfForentra": "L'histoire de FORENTRA",
+      "today": "Aujourd'hui",
+      "train": "S'entraîner",
+      "trainer": "Coach",
+      "trend": "Évolution",
+      "user": "utilisateur",
+      "user2": "Utilisateur",
+      "weighInHistory": "Historique des pesées",
+      "weight": "Poids",
+      "weight2": "poids",
+      "weightInKg": "Poids en kg",
+      "workout": "Entraînement",
+      "youHaveWorkoutsNotYet": "Tu as des entraînements pas encore enregistrés en ligne : ouvre l'app avec le réseau actif, puis déconnecte-toi.",
+      "youNeedAConnectionTry": "Il faut une connexion. Réessaie.",
+      "yourPersonalisedTrainingPlatformFollow": "Ta plateforme d'entraînement personnalisé : suis les programmes de ton coach, enregistre tes performances et vérifie tes progrès.",
+      "yourProfile": "Ton profil"
+    },
+    "enums": {
+      "Muscle": {
+        "petto": "Pectoraux",
+        "dorso": "Dos",
+        "spalle": "Épaules",
+        "bicipiti": "Biceps",
+        "tricipiti": "Triceps",
+        "quadricipiti": "Quadriceps",
+        "femorali": "Ischio-jambiers",
+        "glutei": "Fessiers",
+        "adduttori": "Adducteurs",
+        "polpacci": "Mollets",
+        "addome": "Abdominaux",
+        "lombari": "Lombaires"
+      },
+      "Equipment": {
+        "macchina": "Machines",
+        "cavi": "Poulies",
+        "manubri": "Haltères",
+        "bilanciere": "Barre",
+        "corpo": "Poids du corps",
+        "cardio": "Cardio"
+      },
+      "BodyArea": {
+        "spalle": "Épaules",
+        "schiena": "Bas du dos",
+        "ginocchia": "Genoux",
+        "gomiti": "Coudes et poignets",
+        "anche": "Bassin et hanches"
+      },
+      "Goal": {
+        "massa": "Prise de muscle",
+        "forza": "Force",
+        "dimagrimento": "Perte de poids",
+        "salute": "Rester en forme"
+      },
+      "Level": {
+        "0": "Débutant",
+        "1": "Intermédiaire",
+        "2": "Avancé"
+      },
+      "Focus": {
+        "full": "Corps entier",
+        "upper": "Haut du corps",
+        "lower": "Bas du corps",
+        "push": "Poussée",
+        "pull": "Tirage",
+        "legs": "Jambes"
+      },
+      "SessionTitle": {
+        "free": "Entraînement libre",
+        "workout": "Entraînement"
+      },
+      "Unit": {
+        "sec": "secondes",
+        "rip": "répétitions",
+        "min": "minutes",
+        "kg": "kg"
+      },
+      "Measure": {
+        "kg": "Poids (kg)",
+        "vita": "Taille (cm)",
+        "petto": "Poitrine (cm)",
+        "braccio": "Bras (cm)",
+        "coscia": "Cuisse (cm)"
+      },
+      "CardioSetting": {
+        "livello": "niveau",
+        "v": "km/h",
+        "p": "pente %"
+      },
+      "Role": {
+        "user": "Utilisateur",
+        "trainer": "Coach",
+        "admin": "Admin"
+      },
+      "AuditAction": {
+        "create": "Compte créé",
+        "disable": "Désactivé",
+        "enable": "Réactivé",
+        "rename": "Nom d'utilisateur modifié",
+        "reset": "Nouveau mot de passe provisoire",
+        "revoke": "Déconnecté partout",
+        "role": "Rôle modifié",
+        "trainer": "Coach assigné",
+        "delete": "Compte supprimé"
+      },
+      "TicketKind": {
+        "problema": "Problème",
+        "idea": "Idée",
+        "altro": "Autre"
+      },
+      "TicketHint": {
+        "problema": "Que faisais-tu et que s'est-il passé ?",
+        "idea": "Qu'aimerais-tu trouver dans l'app ?",
+        "altro": "Écris ici"
+      }
+    },
+    "apiErrors": {
+      "generic": "L'opération a échoué",
+      "loginRequired": "Connexion requise",
+      "passwordChangeRequired": "Change d'abord le mot de passe provisoire",
+      "forbidden": "Tu n'as pas accès à cette page",
+      "unavailable": "Service indisponible. Réessaie dans un instant.",
+      "missingSecret": "SESSION_SECRET (au moins 32 caractères) manque sur Vercel.",
+      "badAdminEnv": "ADMIN_PASSWORD doit avoir au moins 10 caractères et ADMIN_USER uniquement des lettres, chiffres, points, tirets.",
+      "invalidRequest": "Demande non valide",
+      "invalidData": "Données non valides",
+      "tooManyAttempts": "Trop de tentatives. Réessaie dans 15 minutes.",
+      "tooManyRequests": "Trop de demandes : réessaie plus tard",
+      "tempPasswordExpired": "Mot de passe provisoire expiré : demandes-en un nouveau à l'administrateur",
+      "badCredentials": "Utilisateur ou mot de passe incorrect",
+      "passwordTooShort": "Le nouveau mot de passe doit avoir au moins 10 caractères",
+      "wrongPassword": "Le mot de passe actuel est incorrect",
+      "samePassword": "Choisis un mot de passe différent de l'actuel",
+      "pushUnsupported": "Cet appareil ne peut pas recevoir de notifications",
+      "personNotFound": "Personne introuvable",
+      "noTrainer": "Tu n'as pas de coach associé",
+      "messageLength": "Le message doit avoir de 1 à 2000 caractères",
+      "tooManyMessages": "Trop de messages : réessaie dans quelques minutes",
+      "ticketTooShort": "Choisis le type et écris au moins quelques mots",
+      "tooManyTickets": "Tu as envoyé beaucoup de signalements : réessaie dans une heure",
+      "ticketNotFound": "Signalement introuvable",
+      "invalidProgram": "Programme non valide : vérifie séries, répétitions et repos",
+      "otherUserSession": "Session d'un autre utilisateur",
+      "storageFull": "Stockage plein",
+      "invalidUsername": "Nom d'utilisateur : de 3 à 32 caractères, uniquement lettres, chiffres, point, tiret",
+      "invalidRoleOrTrainer": "Rôle ou coach non valide",
+      "usernameTaken": "Ce nom d'utilisateur existe déjà",
+      "ownAccountLimits": "Sur ton compte, tu ne peux changer que le nom et le coach",
+      "invalidTrainer": "Coach non valide",
+      "userNotFound": "Utilisateur introuvable",
+      "cannotDelete": "Tu ne peux pas supprimer ce compte",
+      "invalidLang": "Langue non valide"
+    },
+    "exercises": {
+      "chestpress": {
+        "name": "Chest press",
+        "phases": [
+          "Pousse, expire",
+          "Reviens lentement, inspire"
+        ],
+        "setup": "Monte le siège jusqu'à ce que les poignées soient à mi-poitrine. Pieds à plat au sol, dos et tête sur le dossier.",
+        "steps": [
+          "Ramène les omoplates en arrière et vers le bas, contre le dossier.",
+          "Pousse vers l'avant sans verrouiller les coudes.",
+          "Reviens en 2-3 secondes, jusqu'à ce que les mains soient près de la poitrine."
+        ],
+        "mistakes": [
+          {
+            "title": "Dos qui se décolle",
+            "fix": "Garde les omoplates collées. Si tu n'y arrives pas, enlève une plaque."
+          },
+          {
+            "title": "Poignées trop hautes",
+            "fix": "Règle le siège : les mains doivent être sous la ligne des épaules."
+          },
+          {
+            "title": "Coudes écartés à 90°",
+            "fix": "Garde-les un peu plus bas que les épaules, à environ 45-60° du buste."
+          }
+        ],
+        "wrong": "Dos décollé du dossier"
+      },
+      "incline": {
+        "name": "Développé incliné à la machine",
+        "phases": [
+          "Pousse vers le haut, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Siège réglé pour que les poignées partent du haut de la poitrine.",
+        "steps": [
+          "Poitrine haute, omoplates serrées.",
+          "Pousse vers le haut et légèrement vers l'avant.",
+          "Descends en contrôlant jusqu'à frôler la poitrine."
+        ],
+        "mistakes": [
+          {
+            "title": "Épaules vers les oreilles",
+            "fix": "Baisse les épaules avant chaque série."
+          },
+          {
+            "title": "Dos très cambré",
+            "fix": "Garde les fesses sur le siège et les abdos engagés."
+          },
+          {
+            "title": "Rebond en bas",
+            "fix": "Arrête-toi un instant avant de pousser."
+          }
+        ],
+        "wrong": "Fesses décollées, dos cambré"
+      },
+      "pecdeck": {
+        "name": "Pec deck",
+        "phases": [
+          "Ferme, expire",
+          "Ouvre lentement, inspire"
+        ],
+        "setup": "Siège à la hauteur où les poignées sont alignées avec les épaules.",
+        "steps": [
+          "Dos immobile et poitrine haute.",
+          "Amène les mains devant la poitrine, coudes à peine fléchis, serre une seconde.",
+          "Rouvre lentement sans dépasser la ligne des épaules."
+        ],
+        "mistakes": [
+          {
+            "title": "Coudes qui descendent",
+            "fix": "Garde-les à hauteur des épaules ou juste en dessous."
+          },
+          {
+            "title": "Ouverture excessive",
+            "fix": "Arrête-toi quand tu sens l'étirement des pectoraux, sans douleur devant l'épaule."
+          },
+          {
+            "title": "Pousser avec les mains",
+            "fix": "Pense à fermer avec les coudes."
+          }
+        ],
+        "wrong": "Coudes qui tombent"
+      },
+      "bench": {
+        "name": "Développé couché à la barre",
+        "phases": [
+          "Pousse, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Yeux sous la barre, pieds ancrés. Mets les colliers et demande une parade ou les sécurités quand la charge est exigeante.",
+        "steps": [
+          "Omoplates serrées et basses, petite cambrure naturelle.",
+          "Descends jusqu'à frôler le bas de la poitrine.",
+          "Pousse vers le haut et légèrement vers le visage."
+        ],
+        "mistakes": [
+          {
+            "title": "Fesses qui se lèvent",
+            "fix": "Baisse la charge et pousse avec les pieds sans te soulever."
+          },
+          {
+            "title": "Poignets pliés",
+            "fix": "La barre au-dessus du poignet, pas sur les doigts."
+          },
+          {
+            "title": "Rebond sur la poitrine",
+            "fix": "Touche avec contrôle et repars."
+          }
+        ],
+        "wrong": "Fesses décollées du banc"
+      },
+      "dbbench": {
+        "name": "Développé couché aux haltères",
+        "phases": [
+          "Pousse, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Pose les haltères sur les cuisses, puis allonge-toi en les accompagnant avec les genoux.",
+        "steps": [
+          "Omoplates serrées, pieds au sol.",
+          "Descends avec les coudes à environ 45° du buste.",
+          "Pousse sans entrechoquer les haltères."
+        ],
+        "mistakes": [
+          {
+            "title": "Descente trop profonde",
+            "fix": "Arrête-toi quand les coudes sont un peu sous le banc."
+          },
+          {
+            "title": "Haltères qui oscillent",
+            "fix": "Réduis la charge et ralentis la descente."
+          },
+          {
+            "title": "Fesses levées",
+            "fix": "Pousse avec les pieds, mais reste sur le banc."
+          }
+        ],
+        "wrong": "Descente trop profonde"
+      },
+      "latpull": {
+        "name": "Tirage vertical",
+        "phases": [
+          "Tire vers le bas, expire",
+          "Remonte lentement, inspire"
+        ],
+        "setup": "Bloque les cuisses sous le rouleau. Prise un peu plus large que les épaules.",
+        "steps": [
+          "Baisse d'abord les épaules, puis plie les coudes.",
+          "Amène la barre vers le haut de la poitrine.",
+          "Remonte jusqu'à tendre les bras, sans relâcher."
+        ],
+        "mistakes": [
+          {
+            "title": "Buste qui se balance",
+            "fix": "Reste presque vertical. Si tu dois te balancer, c'est trop lourd."
+          },
+          {
+            "title": "Barre derrière la nuque",
+            "fix": "Tire-la toujours devant le visage."
+          },
+          {
+            "title": "Seulement les bras",
+            "fix": "Pense à mettre les coudes dans tes poches."
+          }
+        ],
+        "wrong": "Buste projeté en arrière"
+      },
+      "seatedrow": {
+        "name": "Tirage horizontal à la poulie",
+        "phases": [
+          "Tire vers le nombril, expire",
+          "Allonge lentement, inspire"
+        ],
+        "setup": "Pieds sur les plateformes, genoux souples, dos droit avant de décoller le poids.",
+        "steps": [
+          "Poitrine haute, épaules basses.",
+          "Tire vers le nombril en serrant les omoplates.",
+          "Allonge les bras en gardant le buste immobile."
+        ],
+        "mistakes": [
+          {
+            "title": "Dos qui va d'avant en arrière",
+            "fix": "Ne bouge que les bras et les omoplates."
+          },
+          {
+            "title": "Épaules levées",
+            "fix": "Éloigne les épaules des oreilles."
+          },
+          {
+            "title": "Dos rond à l'étirement",
+            "fix": "Arrête-toi avant de perdre la position droite."
+          }
+        ],
+        "wrong": "Buste qui se balance"
+      },
+      "rowmachine": {
+        "name": "Rowing poitrine en appui",
+        "phases": [
+          "Tire, expire",
+          "Allonge lentement, inspire"
+        ],
+        "setup": "Poitrine sur le support, siège réglé pour avoir les poignées au bas du sternum.",
+        "steps": [
+          "Reste en contact avec le coussin.",
+          "Tire les coudes en arrière et serre les omoplates.",
+          "Allonge en contrôlant, sans que les poids se touchent."
+        ],
+        "mistakes": [
+          {
+            "title": "Poitrine qui se décolle",
+            "fix": "Allège : le coussin sert à immobiliser le buste."
+          },
+          {
+            "title": "Épaules levées",
+            "fix": "Garde le cou long."
+          },
+          {
+            "title": "Mouvement court",
+            "fix": "Allonge bien les bras à chaque répétition."
+          }
+        ],
+        "wrong": "Poitrine décollée du coussin"
+      },
+      "dbrow": {
+        "name": "Rowing à l'haltère",
+        "phases": [
+          "Tire vers la hanche, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Genou et main du même côté sur le banc, dos presque parallèle au sol. Fais le même nombre de chaque côté.",
+        "steps": [
+          "Cou dans l'alignement du dos.",
+          "Amène le coude vers la hanche.",
+          "Descends jusqu'à ce que le bras soit tendu."
+        ],
+        "mistakes": [
+          {
+            "title": "Buste qui tourne",
+            "fix": "Garde les épaules parallèles au sol."
+          },
+          {
+            "title": "Tirer vers l'épaule",
+            "fix": "L'haltère va vers la hanche."
+          },
+          {
+            "title": "Dos rond",
+            "fix": "Poitrine sortie et abdos engagés."
+          }
+        ],
+        "wrong": "Dos rond"
+      },
+      "shoulderpress": {
+        "name": "Shoulder press",
+        "phases": [
+          "Pousse vers le haut, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Poignées à hauteur des oreilles ou un peu en dessous. Dos appuyé.",
+        "steps": [
+          "Abdos engagés, côtes basses.",
+          "Pousse vers le haut sans verrouiller les coudes.",
+          "Descends à hauteur du menton."
+        ],
+        "mistakes": [
+          {
+            "title": "Dos cambré",
+            "fix": "Serre les abdos et baisse le poids."
+          },
+          {
+            "title": "Tête en avant",
+            "fix": "Garde-la sur le dossier."
+          },
+          {
+            "title": "Descente trop basse",
+            "fix": "Arrête-toi si tu sens une gêne devant l'épaule."
+          }
+        ],
+        "wrong": "Dos cambré"
+      },
+      "dbpress": {
+        "name": "Développé épaules aux haltères",
+        "phases": [
+          "Pousse vers le haut, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Banc presque vertical. Monte les haltères en t'aidant des genoux.",
+        "steps": [
+          "Coudes légèrement en avant.",
+          "Pousse vers le haut, poignets au-dessus des coudes.",
+          "Descends jusqu'aux oreilles."
+        ],
+        "mistakes": [
+          {
+            "title": "Dos cambré",
+            "fix": "Côtes basses, fessiers contractés."
+          },
+          {
+            "title": "Coudes trop en arrière",
+            "fix": "Amène-les un peu devant le buste."
+          },
+          {
+            "title": "Élan avec les jambes",
+            "fix": "S'il faut de l'élan, baisse le poids."
+          }
+        ],
+        "wrong": "Dos cambré"
+      },
+      "lateral": {
+        "name": "Élévations latérales",
+        "phases": [
+          "Lève, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Debout, haltères sur les côtés, coudes à peine fléchis.",
+        "steps": [
+          "Guide le mouvement avec les coudes.",
+          "Arrête-toi quand les bras sont parallèles au sol.",
+          "Descends en 2-3 secondes."
+        ],
+        "mistakes": [
+          {
+            "title": "Mains au-dessus des épaules",
+            "fix": "Arrête-toi à hauteur des épaules."
+          },
+          {
+            "title": "Élan avec le buste",
+            "fix": "Reste immobile et réduis le poids."
+          },
+          {
+            "title": "Épaules levées",
+            "fix": "Pense à éloigner les mains, pas à les lever."
+          }
+        ],
+        "wrong": "Bras au-delà de la ligne des épaules"
+      },
+      "reversefly": {
+        "name": "Pec deck inversé",
+        "phases": [
+          "Ouvre, expire",
+          "Ferme lentement, inspire"
+        ],
+        "setup": "Poitrine contre le coussin, poignées à hauteur des épaules.",
+        "steps": [
+          "Bras presque tendus.",
+          "Ouvre vers l'extérieur jusqu'à la ligne des épaules.",
+          "Referme lentement sans que les poids se touchent."
+        ],
+        "mistakes": [
+          {
+            "title": "Épaules levées",
+            "fix": "Baisse-les avant d'ouvrir."
+          },
+          {
+            "title": "À-coup au départ",
+            "fix": "Pars doucement, la charge doit être légère."
+          },
+          {
+            "title": "Poitrine décollée",
+            "fix": "Reste sur le coussin pendant toute la série."
+          }
+        ],
+        "wrong": "Épaules vers les oreilles"
+      },
+      "dbcurl": {
+        "name": "Curl aux haltères",
+        "phases": [
+          "Monte, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Debout, coudes près des hanches, paumes vers l'avant.",
+        "steps": [
+          "Coudes fixes, poignets droits.",
+          "Monte jusqu'à contracter le biceps.",
+          "Descends jusqu'à tendre le bras."
+        ],
+        "mistakes": [
+          {
+            "title": "Élan avec le dos",
+            "fix": "Reste immobile : si tu te balances, baisse le poids."
+          },
+          {
+            "title": "Coudes en avant",
+            "fix": "Garde-les fixes contre les hanches."
+          },
+          {
+            "title": "Descente rapide",
+            "fix": "Compte jusqu'à trois."
+          }
+        ],
+        "wrong": "Élan avec le dos"
+      },
+      "cablecurl": {
+        "name": "Curl à la poulie",
+        "phases": [
+          "Monte, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Poulie en bas, un pas en arrière, coudes aux hanches.",
+        "steps": [
+          "Buste droit et immobile.",
+          "Plie les coudes jusqu'à contracter.",
+          "Descends en résistant au câble."
+        ],
+        "mistakes": [
+          {
+            "title": "Coudes qui bougent",
+            "fix": "Bloque-les contre les hanches."
+          },
+          {
+            "title": "Buste en arrière",
+            "fix": "Réduis le poids."
+          },
+          {
+            "title": "Poignets pliés",
+            "fix": "Garde-les alignés avec l'avant-bras."
+          }
+        ],
+        "wrong": "Buste projeté en arrière"
+      },
+      "preacher": {
+        "name": "Curl à la machine",
+        "phases": [
+          "Monte, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Aisselles contre le coussin, coudes alignés avec l'axe de la machine.",
+        "steps": [
+          "Bras immobiles sur le coussin.",
+          "Plie jusqu'à contracter.",
+          "Descends jusqu'à avoir les bras presque tendus."
+        ],
+        "mistakes": [
+          {
+            "title": "Coudes qui se lèvent",
+            "fix": "Garde tout le bras appuyé."
+          },
+          {
+            "title": "Extension brusque",
+            "fix": "Ralentis sur les derniers centimètres."
+          },
+          {
+            "title": "Siège mal réglé",
+            "fix": "Le coude doit coïncider avec l'axe."
+          }
+        ],
+        "wrong": "Coudes décollés du coussin"
+      },
+      "pushdown": {
+        "name": "Extensions triceps à la poulie",
+        "phases": [
+          "Pousse vers le bas, expire",
+          "Remonte lentement, inspire"
+        ],
+        "setup": "Poulie en haut, coudes aux hanches, buste à peine incliné.",
+        "steps": [
+          "Coudes fixes.",
+          "Tends les bras et contracte une seconde.",
+          "Remonte jusqu'à environ 90°."
+        ],
+        "mistakes": [
+          {
+            "title": "Coudes qui s'écartent",
+            "fix": "Garde-les serrés au buste."
+          },
+          {
+            "title": "Pousser avec les épaules",
+            "fix": "Ne bouge que l'avant-bras."
+          },
+          {
+            "title": "Remontée trop haute",
+            "fix": "Arrête-toi quand l'avant-bras est parallèle au sol."
+          }
+        ],
+        "wrong": "Coudes qui partent en avant"
+      },
+      "overhead": {
+        "name": "Extensions au-dessus de la tête",
+        "phases": [
+          "Tends, expire",
+          "Plie lentement, inspire"
+        ],
+        "setup": "Poulie en haut, dos au câble, corde derrière la nuque. Un pied devant et buste à peine incliné.",
+        "steps": [
+          "Coudes près de la tête.",
+          "Tends les bras vers le haut.",
+          "Reviens jusqu'à sentir le triceps s'étirer."
+        ],
+        "mistakes": [
+          {
+            "title": "Dos cambré",
+            "fix": "Serre abdos et fessiers."
+          },
+          {
+            "title": "Coudes écartés",
+            "fix": "Garde-les orientés vers l'avant."
+          },
+          {
+            "title": "Poids excessif",
+            "fix": "L'épaule doit rester immobile."
+          }
+        ],
+        "wrong": "Dos cambré"
+      },
+      "legpress": {
+        "name": "Presse à cuisses 45°",
+        "phases": [
+          "Pousse, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Dossier qui laisse le bassin bien appuyé. Pieds à largeur d'épaules, à mi-plateforme. Repère où sont les sécurités.",
+        "steps": [
+          "Débloque les sécurités avec les jambes presque tendues.",
+          "Descends tant que le bassin reste immobile sur le siège.",
+          "Pousse avec toute la plante, sans verrouiller les genoux."
+        ],
+        "mistakes": [
+          {
+            "title": "Bassin qui se décolle",
+            "fix": "Descends moins : le bas du dos doit rester appuyé."
+          },
+          {
+            "title": "Genoux verrouillés en haut",
+            "fix": "Garde une légère flexion."
+          },
+          {
+            "title": "Genoux vers l'intérieur",
+            "fix": "Pousse-les dans l'axe des pointes de pieds."
+          }
+        ],
+        "wrong": "Bassin qui se décolle du siège"
+      },
+      "hack": {
+        "name": "Hack squat",
+        "phases": [
+          "Monte, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Épaules sous les coussins, dos plaqué, pieds un peu en avant.",
+        "steps": [
+          "Débloque les sécurités et garde les abdos engagés.",
+          "Descends en contrôlant jusqu'à environ 90° ou tant que tu restes stable.",
+          "Pousse avec tout le pied."
+        ],
+        "mistakes": [
+          {
+            "title": "Talons qui se lèvent",
+            "fix": "Avance les pieds sur la plateforme."
+          },
+          {
+            "title": "Genoux vers l'intérieur",
+            "fix": "Aligne-les avec les pointes de pieds."
+          },
+          {
+            "title": "Dos décollé",
+            "fix": "Réduis la profondeur ou la charge."
+          }
+        ],
+        "wrong": "Talons levés"
+      },
+      "squat": {
+        "name": "Squat à la barre",
+        "phases": [
+          "Monte, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Barre sur les trapèzes, sécurités un peu sous le point le plus bas. Pieds à largeur d'épaules.",
+        "steps": [
+          "Inspire et gaine les abdos.",
+          "Assieds-toi en arrière et vers le bas, poitrine haute.",
+          "Remonte en poussant tout le pied au sol."
+        ],
+        "mistakes": [
+          {
+            "title": "Buste qui s'effondre",
+            "fix": "Poitrine haute et charge plus légère."
+          },
+          {
+            "title": "Talons levés",
+            "fix": "Poids au milieu du pied."
+          },
+          {
+            "title": "Genoux vers l'intérieur",
+            "fix": "Pousse-les vers l'extérieur, dans l'axe des pointes."
+          }
+        ],
+        "wrong": "Buste qui s'effondre en avant"
+      },
+      "goblet": {
+        "name": "Goblet squat",
+        "phases": [
+          "Monte, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Un seul haltère à la verticale contre la poitrine, coudes dessous.",
+        "steps": [
+          "Pieds à largeur d'épaules, pointes légèrement ouvertes.",
+          "Descends entre les jambes, poitrine haute.",
+          "Remonte en poussant le sol."
+        ],
+        "mistakes": [
+          {
+            "title": "Haltère loin de la poitrine",
+            "fix": "Garde-le en contact."
+          },
+          {
+            "title": "Dos rond",
+            "fix": "Réduis la profondeur."
+          },
+          {
+            "title": "Talons levés",
+            "fix": "Ramène le poids au milieu du pied."
+          }
+        ],
+        "wrong": "Dos rond et poitrine basse"
+      },
+      "legext": {
+        "name": "Leg extension",
+        "phases": [
+          "Tends, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Genou aligné avec l'axe de la machine, rouleau juste au-dessus du cou-de-pied.",
+        "steps": [
+          "Bassin immobile, mains sur les poignées.",
+          "Tends et contracte une seconde.",
+          "Descends en 3 secondes."
+        ],
+        "mistakes": [
+          {
+            "title": "Bassin qui se lève",
+            "fix": "Tiens les poignées et baisse le poids."
+          },
+          {
+            "title": "Coups de pied avec élan",
+            "fix": "Pars à l'arrêt."
+          },
+          {
+            "title": "Axe mal aligné",
+            "fix": "Règle le dossier jusqu'à ce que le genou coïncide."
+          }
+        ],
+        "wrong": "Bassin qui se lève du siège"
+      },
+      "legcurl": {
+        "name": "Leg curl assis",
+        "phases": [
+          "Plie, expire",
+          "Reviens lentement, inspire"
+        ],
+        "setup": "Genou sur l'axe, rouleau au-dessus du talon, coussin bien calé sur les cuisses.",
+        "steps": [
+          "Dos appuyé.",
+          "Amène les talons sous le siège.",
+          "Reviens lentement jusqu'à presque tendre."
+        ],
+        "mistakes": [
+          {
+            "title": "Bassin en avant",
+            "fix": "Reste contre le dossier."
+          },
+          {
+            "title": "Retour rapide",
+            "fix": "Contrôle pendant 3 secondes."
+          },
+          {
+            "title": "Mouvement partiel",
+            "fix": "Moins de poids, amplitude complète."
+          }
+        ],
+        "wrong": "Bassin qui glisse en avant"
+      },
+      "lyingcurl": {
+        "name": "Leg curl allongé",
+        "phases": [
+          "Plie, expire",
+          "Reviens lentement, inspire"
+        ],
+        "setup": "Genoux juste hors du coussin, rouleau au-dessus du talon.",
+        "steps": [
+          "Bassin plaqué sur le coussin.",
+          "Amène les talons vers les fessiers.",
+          "Descends lentement."
+        ],
+        "mistakes": [
+          {
+            "title": "Bassin qui se lève",
+            "fix": "Pousse les hanches dans le coussin et réduis le poids."
+          },
+          {
+            "title": "Élan",
+            "fix": "Pars à l'arrêt."
+          },
+          {
+            "title": "Cou tendu",
+            "fix": "Pose la tête sur le côté ou garde le regard vers le bas."
+          }
+        ],
+        "wrong": "Bassin qui se lève"
+      },
+      "rdl": {
+        "name": "Soulevé de terre roumain aux haltères",
+        "phases": [
+          "Monte, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Debout, haltères devant les cuisses, genoux souples.",
+        "steps": [
+          "Recule les fesses, dos droit.",
+          "Descends jusqu'à sentir tirer derrière les cuisses.",
+          "Remonte en poussant les hanches vers l'avant."
+        ],
+        "mistakes": [
+          {
+            "title": "Dos rond",
+            "fix": "Arrête-toi avant et garde la poitrine haute."
+          },
+          {
+            "title": "Devient un squat",
+            "fix": "Les genoux plient peu : c'est la hanche qui bouge."
+          },
+          {
+            "title": "Haltères éloignés",
+            "fix": "Fais-les glisser près des jambes."
+          }
+        ],
+        "wrong": "Dos rond"
+      },
+      "hipthrust": {
+        "name": "Hip thrust",
+        "phases": [
+          "Pousse les hanches, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Bord du banc sous les omoplates, barre protégée sur les hanches.",
+        "steps": [
+          "Menton vers la poitrine, pieds à plat.",
+          "Monte jusqu'à aligner buste et cuisses, tibias verticaux.",
+          "Serre les fessiers une seconde et descends."
+        ],
+        "mistakes": [
+          {
+            "title": "Dos en hyperextension en haut",
+            "fix": "Arrête-toi aligné, côtes basses."
+          },
+          {
+            "title": "Pieds trop loin",
+            "fix": "En haut, le tibia doit être vertical."
+          },
+          {
+            "title": "Poussée sur la pointe des pieds",
+            "fix": "Pousse avec les talons."
+          }
+        ],
+        "wrong": "Dos en hyperextension, trop haut"
+      },
+      "abductor": {
+        "name": "Machine à abducteurs",
+        "phases": [
+          "Ouvre, expire",
+          "Ferme lentement, inspire"
+        ],
+        "setup": "Dos appuyé, coussins à l'extérieur des genoux.",
+        "steps": [
+          "Bassin immobile.",
+          "Ouvre les jambes et tiens une seconde.",
+          "Ferme sans que les poids se touchent."
+        ],
+        "mistakes": [
+          {
+            "title": "Buste qui se décale",
+            "fix": "Tiens les poignées et reste centré."
+          },
+          {
+            "title": "Rebond",
+            "fix": "Ralentis la fermeture."
+          },
+          {
+            "title": "Trop de poids",
+            "fix": "Préfère une ouverture ample et contrôlée."
+          }
+        ],
+        "wrong": "Buste qui se décale sur le côté"
+      },
+      "adductor": {
+        "name": "Machine à adducteurs",
+        "phases": [
+          "Ferme, expire",
+          "Ouvre lentement, inspire"
+        ],
+        "setup": "Règle l'ouverture de départ : étirement léger, jamais de douleur.",
+        "steps": [
+          "Dos sur le dossier.",
+          "Ferme les jambes et contracte.",
+          "Rouvre lentement."
+        ],
+        "mistakes": [
+          {
+            "title": "Ouverture excessive",
+            "fix": "Pars d'un angle confortable."
+          },
+          {
+            "title": "Retour brusque",
+            "fix": "Résiste pendant 3 secondes."
+          },
+          {
+            "title": "Buste incliné",
+            "fix": "Reste centré sur le siège."
+          }
+        ],
+        "wrong": "Ouverture excessive et buste incliné"
+      },
+      "calf": {
+        "name": "Mollets debout",
+        "phases": [
+          "Monte sur la pointe des pieds, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Avant-pied sur la marche, talons libres, épaules sous les coussins.",
+        "steps": [
+          "Genoux presque tendus.",
+          "Monte le plus haut possible et tiens une seconde.",
+          "Descends jusqu'à ce que le talon soit sous la marche."
+        ],
+        "mistakes": [
+          {
+            "title": "Rebond en bas",
+            "fix": "Fais une pause en position étirée."
+          },
+          {
+            "title": "Genoux qui plient",
+            "fix": "Garde-les immobiles."
+          },
+          {
+            "title": "Montée à moitié",
+            "fix": "Moins de poids, mouvement complet."
+          }
+        ],
+        "wrong": "Genoux qui plient"
+      },
+      "seatedcalf": {
+        "name": "Mollets assis",
+        "phases": [
+          "Monte sur la pointe des pieds, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Coussin juste au-dessus des genoux, avant-pied sur la plateforme.",
+        "steps": [
+          "Débloque le levier.",
+          "Monte sur la pointe des pieds et contracte.",
+          "Descends lentement sous le niveau de la plateforme."
+        ],
+        "mistakes": [
+          {
+            "title": "Rebond",
+            "fix": "Pause d'une seconde en bas."
+          },
+          {
+            "title": "Tirer avec les bras",
+            "fix": "Les mains servent seulement à la stabilité."
+          },
+          {
+            "title": "Coussin sur la rotule",
+            "fix": "Déplace-le sur la cuisse."
+          }
+        ],
+        "wrong": "Tirer le levier avec les bras"
+      },
+      "crunch": {
+        "name": "Crunch à la machine",
+        "phases": [
+          "Ferme, expire",
+          "Reviens lentement, inspire"
+        ],
+        "setup": "Axe à hauteur du nombril, pieds fixes.",
+        "steps": [
+          "Expire et rapproche les côtes du bassin.",
+          "Contracte une seconde.",
+          "Reviens lentement sans poser les poids."
+        ],
+        "mistakes": [
+          {
+            "title": "Tirer avec les bras",
+            "fix": "Les mains accompagnent seulement."
+          },
+          {
+            "title": "Se plier depuis les hanches",
+            "fix": "Enroule le dos, ne t'incline pas."
+          },
+          {
+            "title": "Retenir sa respiration",
+            "fix": "Expire en fermant."
+          }
+        ],
+        "wrong": "Tirer avec les bras, dos rigide"
+      },
+      "legraise": {
+        "name": "Relevés de genoux",
+        "phases": [
+          "Lève les genoux, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Avant-bras sur les coussins, dos appuyé.",
+        "steps": [
+          "Épaules basses et immobiles.",
+          "Amène les genoux vers la poitrine en basculant le bassin.",
+          "Descends sans te balancer."
+        ],
+        "mistakes": [
+          {
+            "title": "Se balancer",
+            "fix": "Arrête-toi en bas avant de repartir."
+          },
+          {
+            "title": "Dos qui se cambre",
+            "fix": "Lève seulement tant que tu contrôles."
+          },
+          {
+            "title": "Épaules qui cèdent",
+            "fix": "Pousse les avant-bras dans les coussins."
+          }
+        ],
+        "wrong": "Corps qui se balance"
+      },
+      "plank": {
+        "name": "Planche",
+        "phases": [
+          "Respire et tiens",
+          "Respire et tiens"
+        ],
+        "setup": "Coudes sous les épaules, avant-bras au sol.",
+        "steps": [
+          "Corps aligné de la tête aux talons.",
+          "Serre abdos et fessiers.",
+          "Respire régulièrement."
+        ],
+        "mistakes": [
+          {
+            "title": "Bassin qui s'affaisse",
+            "fix": "Arrête la série quand tu ne peux plus le tenir."
+          },
+          {
+            "title": "Fesses trop hautes",
+            "fix": "Abaisse-les jusqu'à la ligne du corps."
+          },
+          {
+            "title": "Bloquer son souffle",
+            "fix": "Respirations courtes et régulières."
+          }
+        ],
+        "wrong": "Bassin qui s'affaisse"
+      },
+      "backext": {
+        "name": "Extensions lombaires",
+        "phases": [
+          "Monte, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Bord du coussin sous les hanches, chevilles bloquées.",
+        "steps": [
+          "Bras croisés sur la poitrine, cou neutre.",
+          "Descends en pliant les hanches.",
+          "Monte jusqu'à aligner buste et jambes."
+        ],
+        "mistakes": [
+          {
+            "title": "Dépasser la ligne du corps",
+            "fix": "Arrête-toi droit, ne cambre pas."
+          },
+          {
+            "title": "Montée brusque",
+            "fix": "Utilise fessiers et ischio-jambiers, lentement."
+          },
+          {
+            "title": "Cou en arrière",
+            "fix": "Regarde le sol devant toi."
+          }
+        ],
+        "wrong": "Dos au-delà de la ligne du corps"
+      },
+      "tbar": {
+        "name": "T-bar poitrine en appui",
+        "phases": [
+          "Tire, expire",
+          "Allonge lentement, inspire"
+        ],
+        "setup": "Règle le coussin pour que le sternum soit au bord supérieur. Pieds bien ancrés sur la plateforme, jambes presque tendues.",
+        "steps": [
+          "Poitrine toujours collée au coussin.",
+          "Tire les coudes en arrière et serre les omoplates une seconde.",
+          "Descends lentement jusqu'à tendre les bras."
+        ],
+        "mistakes": [
+          {
+            "title": "Poitrine qui se décolle",
+            "fix": "Allège : si tu te soulèves, tu tires avec le bas du dos."
+          },
+          {
+            "title": "Cou en arrière",
+            "fix": "Regarde le sol devant toi."
+          },
+          {
+            "title": "À-coup initial",
+            "fix": "Pars doucement, surtout avec des disques lourds."
+          }
+        ],
+        "wrong": "Poitrine qui se décolle du coussin"
+      },
+      "inclbar": {
+        "name": "Développé incliné à la barre",
+        "phases": [
+          "Pousse, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Banc à 30-40°. Yeux sous la barre, sécurités réglées. Avec des charges exigeantes, fais-toi assister.",
+        "steps": [
+          "Omoplates serrées et basses, pieds au sol.",
+          "Descends jusqu'au haut de la poitrine, avant-bras verticaux.",
+          "Pousse vers le haut, au-dessus des épaules."
+        ],
+        "mistakes": [
+          {
+            "title": "Fesses qui se lèvent",
+            "fix": "Ça devient un développé couché : baisse la charge."
+          },
+          {
+            "title": "Banc trop vertical",
+            "fix": "Au-delà de 45°, ce sont surtout les épaules qui travaillent."
+          },
+          {
+            "title": "Barre trop basse sur la poitrine",
+            "fix": "Touche un peu sous les clavicules."
+          }
+        ],
+        "wrong": "Fesses levées du banc"
+      },
+      "incldb": {
+        "name": "Développé incliné aux haltères",
+        "phases": [
+          "Pousse, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Banc à 30-40°. Monte les haltères en t'aidant des genoux.",
+        "steps": [
+          "Omoplates serrées, poitrine haute.",
+          "Descends avec les coudes un peu rentrés vers le buste.",
+          "Pousse au-dessus des épaules sans entrechoquer les haltères."
+        ],
+        "mistakes": [
+          {
+            "title": "Descente trop profonde",
+            "fix": "Arrête-toi quand les coudes sont un peu sous le buste."
+          },
+          {
+            "title": "Dos très cambré",
+            "fix": "Garde les fesses sur le banc."
+          },
+          {
+            "title": "Poignets pliés",
+            "fix": "Haltère aligné avec l'avant-bras."
+          }
+        ],
+        "wrong": "Descente trop profonde"
+      },
+      "cablefly": {
+        "name": "Écartés à la poulie",
+        "phases": [
+          "Ferme, expire",
+          "Ouvre lentement, inspire"
+        ],
+        "setup": "Poulies en haut, un pas en avant, buste à peine incliné.",
+        "steps": [
+          "Coudes à peine fléchis et fixes.",
+          "Amène les mains devant le bassin et serre les pectoraux.",
+          "Rouvre lentement jusqu'à la ligne des épaules."
+        ],
+        "mistakes": [
+          {
+            "title": "Coudes qui plient",
+            "fix": "Ça devient une poussée : réduis le poids et bloque l'angle."
+          },
+          {
+            "title": "Ouverture au-delà des épaules",
+            "fix": "Arrête-toi avant, sans tirer sur l'avant de l'épaule."
+          },
+          {
+            "title": "Buste qui oscille",
+            "fix": "Un pied devant et abdos engagés."
+          }
+        ],
+        "wrong": "Coudes qui plient trop"
+      },
+      "latclose": {
+        "name": "Tirage vertical prise serrée",
+        "phases": [
+          "Tire vers le bas, expire",
+          "Remonte lentement, inspire"
+        ],
+        "setup": "Accroche le triangle. Cuisses bloquées sous le rouleau.",
+        "steps": [
+          "Épaules basses avant de tirer.",
+          "Amène le triangle vers le haut de la poitrine, coudes près du buste.",
+          "Remonte jusqu'à tendre les bras."
+        ],
+        "mistakes": [
+          {
+            "title": "Buste qui se balance",
+            "fix": "Reste presque vertical."
+          },
+          {
+            "title": "Épaules vers les oreilles",
+            "fix": "Baisse-les au début de chaque répétition."
+          },
+          {
+            "title": "Remontée rapide",
+            "fix": "Compte jusqu'à trois."
+          }
+        ],
+        "wrong": "Buste projeté en arrière"
+      },
+      "latrev": {
+        "name": "Tirage vertical prise inversée",
+        "phases": [
+          "Tire vers le bas, expire",
+          "Remonte lentement, inspire"
+        ],
+        "setup": "Paumes vers toi, mains à largeur d'épaules. Cuisses bloquées.",
+        "steps": [
+          "Poitrine haute.",
+          "Tire en amenant les coudes vers les hanches.",
+          "Remonte lentement sans lever les épaules."
+        ],
+        "mistakes": [
+          {
+            "title": "Tirer seulement avec les biceps",
+            "fix": "Pense à pousser les coudes vers le bas."
+          },
+          {
+            "title": "Buste en arrière",
+            "fix": "Réduis le poids."
+          },
+          {
+            "title": "Poignets pliés",
+            "fix": "Garde-les alignés avec l'avant-bras."
+          }
+        ],
+        "wrong": "Dos rond, épaules en avant"
+      },
+      "platefront": {
+        "name": "Élévations frontales au disque",
+        "phases": [
+          "Lève, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Tiens le disque par les côtés, comme un volant, bras devant les cuisses. La charge est le poids du disque.",
+        "steps": [
+          "Coudes à peine fléchis, abdos engagés.",
+          "Lève jusqu'à hauteur des épaules.",
+          "Descends en 2-3 secondes sans t'appuyer sur les cuisses."
+        ],
+        "mistakes": [
+          {
+            "title": "Élan avec le dos",
+            "fix": "Si tu dois te cambrer, prends un disque plus léger."
+          },
+          {
+            "title": "Disque au-dessus de la tête",
+            "fix": "Arrête-toi à hauteur des épaules."
+          },
+          {
+            "title": "Descente en chute libre",
+            "fix": "Accompagne le disque jusqu'en bas."
+          }
+        ],
+        "wrong": "Élan avec le dos"
+      },
+      "facepull": {
+        "name": "Face pull à la poulie",
+        "phases": [
+          "Tire vers le visage, expire",
+          "Reviens lentement, inspire"
+        ],
+        "setup": "Poulie à hauteur du visage, corde, un pas en arrière.",
+        "steps": [
+          "Coudes hauts, alignés avec les épaules.",
+          "Tire la corde vers le front en ouvrant les mains.",
+          "Reviens lentement sans perdre la posture."
+        ],
+        "mistakes": [
+          {
+            "title": "Coudes bas",
+            "fix": "Lève-les : ils doivent être à hauteur des épaules."
+          },
+          {
+            "title": "Trop de poids",
+            "fix": "Si tu perds l'équilibre, réduis."
+          },
+          {
+            "title": "Tête en avant",
+            "fix": "Amène la corde au visage, pas l'inverse."
+          }
+        ],
+        "wrong": "Coudes trop bas"
+      },
+      "hammer": {
+        "name": "Curl marteau",
+        "phases": [
+          "Monte, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Debout, paumes face à face, coudes aux hanches.",
+        "steps": [
+          "Pouces vers le haut pendant tout le mouvement.",
+          "Monte sans déplacer les coudes.",
+          "Descends jusqu'à tendre le bras."
+        ],
+        "mistakes": [
+          {
+            "title": "Élan avec le dos",
+            "fix": "Reste immobile et réduis le poids."
+          },
+          {
+            "title": "Coudes en avant",
+            "fix": "Garde-les contre les hanches."
+          },
+          {
+            "title": "Poignets qui tournent",
+            "fix": "Garde la prise neutre."
+          }
+        ],
+        "wrong": "Élan avec le dos"
+      },
+      "elliptical": {
+        "name": "Elliptique",
+        "phases": [
+          "Pousse et tire",
+          "Pousse et tire"
+        ],
+        "setup": "Pieds entiers sur les pédales, mains sur les poignées mobiles. Commence avec une faible résistance.",
+        "steps": [
+          "Buste droit, épaules relâchées.",
+          "Pousse avec les pieds et tire avec les bras en même temps.",
+          "Rythme constant, talons posés."
+        ],
+        "mistakes": [
+          {
+            "title": "S'appuyer sur les poignées",
+            "fix": "Le poids reste sur les jambes : garde le buste droit."
+          },
+          {
+            "title": "Rester sur la pointe des pieds",
+            "fix": "Pousse avec tout le pied."
+          },
+          {
+            "title": "Résistance trop faible",
+            "fix": "Si les pédales t'entraînent, augmente d'un niveau."
+          }
+        ],
+        "wrong": "Appuyé sur les poignées"
+      },
+      "inclinewalk": {
+        "name": "Marche en pente",
+        "phases": [
+          "Pas",
+          "Pas"
+        ],
+        "setup": "Accroche la pince de sécurité. Commence à plat, puis augmente la pente petit à petit.",
+        "steps": [
+          "Buste droit, à peine incliné depuis les chevilles.",
+          "Pas complets, pousse avec le talon.",
+          "Un rythme où tu peux encore parler."
+        ],
+        "mistakes": [
+          {
+            "title": "Se tenir aux poignées",
+            "fix": "Ça annule la pente : réduis-la et lâche les poignées."
+          },
+          {
+            "title": "Se pencher en avant",
+            "fix": "Garde la poitrine haute."
+          },
+          {
+            "title": "S'arrêter d'un coup",
+            "fix": "Reviens d'abord à plat et ralentis."
+          }
+        ],
+        "wrong": "Agrippé et penché en avant"
+      },
+      "run": {
+        "name": "Course sur tapis",
+        "phases": [
+          "Cours en souplesse",
+          "Cours en souplesse"
+        ],
+        "setup": "Accroche la pince de sécurité. Marche 3 minutes, puis augmente la vitesse.",
+        "steps": [
+          "Pas courts et fréquents.",
+          "Le pied se pose sous le corps, pas devant.",
+          "Bras pliés à 90°, épaules souples."
+        ],
+        "mistakes": [
+          {
+            "title": "Foulée trop longue",
+            "fix": "Raccourcis : tu réduis l'impact sur les genoux."
+          },
+          {
+            "title": "Regarder ses pieds",
+            "fix": "Regard devant."
+          },
+          {
+            "title": "Partir trop vite",
+            "fix": "Tu dois pouvoir dire une phrase entière."
+          }
+        ],
+        "wrong": "Foulée trop longue, buste penché"
+      },
+      "declcrunch": {
+        "name": "Crunchs sur banc décliné",
+        "phases": [
+          "Monte, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Accroche les pieds sous les rouleaux. Commence avec une légère pente : plus c'est raide, plus c'est dur.",
+        "steps": [
+          "Mains aux tempes ou sur la poitrine, coudes ouverts.",
+          "Enroule le buste depuis les épaules, côtes vers le bassin.",
+          "Descends lentement et arrête-toi avant de t'allonger complètement."
+        ],
+        "mistakes": [
+          {
+            "title": "Tirer sur la nuque",
+            "fix": "Les mains soutiennent seulement : regarde devant, menton loin de la poitrine."
+          },
+          {
+            "title": "Monter avec élan",
+            "fix": "Ralentis, surtout à la descente."
+          },
+          {
+            "title": "Dos rigide",
+            "fix": "Enroule-toi : si tu montes droit, ce sont les hanches qui travaillent."
+          }
+        ],
+        "wrong": "Tirer sur la nuque avec les mains"
+      },
+      "benchleg": {
+        "name": "Relevés de jambes sur banc",
+        "phases": [
+          "Lève, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Allonge-toi, bassin près du bord, et tiens le banc sur les côtés.",
+        "steps": [
+          "Plaque le bas du dos contre le banc.",
+          "Lève les jambes presque tendues jusqu'à la verticale.",
+          "Descends lentement et arrête-toi avant que le dos se décolle."
+        ],
+        "mistakes": [
+          {
+            "title": "Dos qui se cambre",
+            "fix": "Descends moins ou plie les genoux."
+          },
+          {
+            "title": "Laisser tomber les jambes",
+            "fix": "Compte jusqu'à trois à la descente."
+          },
+          {
+            "title": "Élan",
+            "fix": "Arrête-toi un instant en bas."
+          }
+        ],
+        "wrong": "Dos qui se cambre"
+      },
+      "revbench": {
+        "name": "Crunch inversé sur banc",
+        "phases": [
+          "Enroule le bassin, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Allonge-toi sur le banc et tiens-le derrière la tête. Hanches et genoux à 90°.",
+        "steps": [
+          "Garde l'angle des genoux fixe.",
+          "Amène le bassin vers les côtes, en le décollant à peine.",
+          "Redescends lentement."
+        ],
+        "mistakes": [
+          {
+            "title": "Élan avec les jambes",
+            "fix": "Bouge le bassin, ne lance pas les genoux."
+          },
+          {
+            "title": "Dos qui se décolle entièrement",
+            "fix": "Quelques centimètres suffisent."
+          },
+          {
+            "title": "Retenir sa respiration",
+            "fix": "Expire en enroulant."
+          }
+        ],
+        "wrong": "Élan, dos entièrement décollé"
+      },
+      "kneein": {
+        "name": "Genoux-poitrine sur banc",
+        "phases": [
+          "Ramène, expire",
+          "Tends lentement, inspire"
+        ],
+        "setup": "Assis au bord du banc, mains en appui derrière, buste en arrière.",
+        "steps": [
+          "Poitrine ouverte, abdos engagés.",
+          "Rapproche les genoux et le buste.",
+          "Tends les jambes sans toucher le sol."
+        ],
+        "mistakes": [
+          {
+            "title": "Dos qui s'effondre",
+            "fix": "Garde la poitrine haute."
+          },
+          {
+            "title": "Tirer avec les bras",
+            "fix": "Les mains servent seulement à l'équilibre."
+          },
+          {
+            "title": "Mouvement rapide",
+            "fix": "Contrôle l'extension."
+          }
+        ],
+        "wrong": "Dos qui s'effondre"
+      },
+      "cablecrunch": {
+        "name": "Crunch à la poulie à genoux",
+        "phases": [
+          "Ferme, expire",
+          "Reviens lentement, inspire"
+        ],
+        "setup": "Corde à la poulie haute, à genoux sur un tapis, mains de chaque côté de la tête.",
+        "steps": [
+          "Hanches immobiles pendant toute la série.",
+          "Enroule le buste en amenant les coudes vers les cuisses.",
+          "Remonte lentement sans te cambrer."
+        ],
+        "mistakes": [
+          {
+            "title": "S'asseoir sur les talons",
+            "fix": "Bloque les hanches : seul le dos bouge."
+          },
+          {
+            "title": "Tirer avec les bras",
+            "fix": "Les mains restent fixes près de la tête."
+          },
+          {
+            "title": "Trop de poids",
+            "fix": "Si tu n'arrives pas à t'enrouler, allège."
+          }
+        ],
+        "wrong": "S'asseoir sur les talons"
+      },
+      "bicycle": {
+        "name": "Crunch bicyclette",
+        "phases": [
+          "Change de côté, expire",
+          "Change de côté, expire"
+        ],
+        "setup": "Allongé sur le dos sur le tapis, mains aux tempes, épaules décollées. Compte les répétitions par côté.",
+        "steps": [
+          "Bas du dos plaqué au tapis.",
+          "Tourne le buste vers le genou qui s'approche.",
+          "Tends l'autre jambe, sans te presser."
+        ],
+        "mistakes": [
+          {
+            "title": "Tirer sur la nuque",
+            "fix": "Coudes ouverts, menton loin de la poitrine."
+          },
+          {
+            "title": "Pédaler vite",
+            "fix": "Une seconde entière par côté."
+          },
+          {
+            "title": "Dos qui se cambre",
+            "fix": "Garde la jambe tendue plus haute."
+          }
+        ],
+        "wrong": "Tirer sur la nuque avec les mains"
+      },
+      "dips": {
+        "name": "Dips aux barres parallèles",
+        "phases": [
+          "Pousse, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Mains sur les barres, bras tendus, épaules basses. S'il y en a une, utilise la machine assistée pour commencer.",
+        "steps": [
+          "Buste à peine incliné, coudes en arrière.",
+          "Descends jusqu'à ce que le bras soit à peu près parallèle au sol.",
+          "Pousse jusqu'à tendre les bras."
+        ],
+        "mistakes": [
+          {
+            "title": "Descendre trop",
+            "fix": "Arrête-toi à environ 90° au coude : ça protège les épaules."
+          },
+          {
+            "title": "Épaules vers les oreilles",
+            "fix": "Pousse les mains vers le bas."
+          },
+          {
+            "title": "Se balancer",
+            "fix": "Arrête-toi en haut entre deux répétitions."
+          }
+        ],
+        "wrong": "Descendre trop bas"
+      },
+      "pullup": {
+        "name": "Tractions à la barre",
+        "phases": [
+          "Monte, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Prise un peu plus large que les épaules. Si tu n'en fais pas 4 propres, prends un élastique ou la machine assistée.",
+        "steps": [
+          "Baisse les épaules avant de tirer.",
+          "Amène la poitrine vers la barre, menton au-dessus.",
+          "Descends jusqu'à avoir les bras presque tendus."
+        ],
+        "mistakes": [
+          {
+            "title": "Élan avec les jambes",
+            "fix": "Garde-les immobiles et croisées."
+          },
+          {
+            "title": "Demi-répétitions",
+            "fix": "Mieux vaut moins, mais complètes."
+          },
+          {
+            "title": "Épaules levées",
+            "fix": "Garde-les loin des oreilles."
+          }
+        ],
+        "wrong": "Élan avec les jambes"
+      },
+      "lunge": {
+        "name": "Fentes aux haltères",
+        "phases": [
+          "Monte, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Un pied devant et un derrière, haltères le long du corps. Compte les répétitions par jambe.",
+        "steps": [
+          "Buste droit.",
+          "Descends à la verticale jusqu'à ce que le genou arrière frôle le sol.",
+          "Pousse avec le talon avant."
+        ],
+        "mistakes": [
+          {
+            "title": "Buste qui tombe en avant",
+            "fix": "Poitrine haute et charge plus légère."
+          },
+          {
+            "title": "Pas trop court",
+            "fix": "Allonge-le : le tibia avant reste presque vertical."
+          },
+          {
+            "title": "Genou vers l'intérieur",
+            "fix": "Garde-le dans l'axe de la pointe du pied."
+          }
+        ],
+        "wrong": "Buste qui tombe en avant"
+      },
+      "bulgarian": {
+        "name": "Squat bulgare",
+        "phases": [
+          "Monte, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Dessus du pied arrière sur le banc, pied avant à environ deux pas. Compte par jambe.",
+        "steps": [
+          "Trouve l'équilibre avant de commencer.",
+          "Descends en inclinant à peine le buste.",
+          "Pousse avec tout le pied avant."
+        ],
+        "mistakes": [
+          {
+            "title": "Pousser avec la jambe arrière",
+            "fix": "Elle sert seulement à l'équilibre."
+          },
+          {
+            "title": "Pied trop près du banc",
+            "fix": "Avance-le si le talon se lève."
+          },
+          {
+            "title": "Buste qui s'effondre",
+            "fix": "Réduis la charge."
+          }
+        ],
+        "wrong": "Buste qui s'effondre en avant"
+      },
+      "deadlift": {
+        "name": "Soulevé de terre",
+        "phases": [
+          "Pousse le sol, expire",
+          "Descends en contrôlant, inspire"
+        ],
+        "setup": "Barre au-dessus du milieu du pied, au contact des tibias. Apprends d'abord avec peu de poids et un instructeur.",
+        "steps": [
+          "Dos droit, épaules au-dessus de la barre.",
+          "Inspire, gaine les abdos et pousse avec les jambes.",
+          "Barre toujours près des jambes, puis étends les hanches."
+        ],
+        "mistakes": [
+          {
+            "title": "Dos rond",
+            "fix": "Arrête-toi tout de suite : c'est trop lourd."
+          },
+          {
+            "title": "Barre éloignée",
+            "fix": "Fais-la glisser le long des jambes."
+          },
+          {
+            "title": "Se cambrer en haut",
+            "fix": "Termine droit, fessiers contractés."
+          }
+        ],
+        "wrong": "Dos rond"
+      },
+      "skull": {
+        "name": "Barre au front",
+        "phases": [
+          "Tends, expire",
+          "Plie lentement, inspire"
+        ],
+        "setup": "Allongé, barre EZ, bras verticaux légèrement inclinés vers la tête.",
+        "steps": [
+          "Coudes fixes et serrés.",
+          "Descends vers le front ou juste derrière.",
+          "Tends sans bouger les bras."
+        ],
+        "mistakes": [
+          {
+            "title": "Coudes qui bougent",
+            "fix": "Garde-les pointés vers le haut."
+          },
+          {
+            "title": "Coudes écartés",
+            "fix": "À largeur d'épaules."
+          },
+          {
+            "title": "Descente rapide",
+            "fix": "La barre est au-dessus du visage : contrôle."
+          }
+        ],
+        "wrong": "Coudes qui bougent"
+      },
+      "straightarm": {
+        "name": "Tirage bras tendus",
+        "phases": [
+          "Tire vers le bas, expire",
+          "Remonte lentement, inspire"
+        ],
+        "setup": "Poulie haute, un pas en arrière, buste à peine incliné.",
+        "steps": [
+          "Bras presque tendus et fixes.",
+          "Amène la barre aux cuisses avec le dos.",
+          "Remonte à hauteur du visage."
+        ],
+        "mistakes": [
+          {
+            "title": "Coudes qui plient",
+            "fix": "Ça devient un exercice pour les triceps : réduis le poids."
+          },
+          {
+            "title": "Buste qui oscille",
+            "fix": "Abdos engagés, pieds fixes."
+          },
+          {
+            "title": "Épaules levées",
+            "fix": "Garde-les basses."
+          }
+        ],
+        "wrong": "Coudes qui plient"
+      },
+      "kickback": {
+        "name": "Kickbacks à la poulie",
+        "phases": [
+          "Pousse vers l'arrière, expire",
+          "Reviens lentement, inspire"
+        ],
+        "setup": "Sangle de cheville à la poulie basse, mains en appui. Compte les répétitions par jambe.",
+        "steps": [
+          "Buste immobile, à peine incliné.",
+          "Amène la jambe en arrière avec le fessier.",
+          "Contracte une seconde et reviens lentement."
+        ],
+        "mistakes": [
+          {
+            "title": "Dos qui se cambre",
+            "fix": "Lève moins la jambe et serre les abdos."
+          },
+          {
+            "title": "Élan",
+            "fix": "Pars à l'arrêt."
+          },
+          {
+            "title": "Bassin qui tourne",
+            "fix": "Garde les hanches orientées vers l'avant."
+          }
+        ],
+        "wrong": "Dos qui se cambre"
+      },
+      "treadmill": {
+        "name": "Marche sur tapis",
+        "phases": [
+          "Pas",
+          "Pas"
+        ],
+        "setup": "Accroche la pince de sécurité. Commence doucement et augmente en 2-3 minutes.",
+        "steps": [
+          "Buste droit, regard devant.",
+          "Pas courts et réguliers.",
+          "Un rythme où tu peux encore parler."
+        ],
+        "mistakes": [
+          {
+            "title": "S'agripper aux poignées",
+            "fix": "Ralentis jusqu'à pouvoir les lâcher."
+          },
+          {
+            "title": "Regarder ses pieds",
+            "fix": "Garde le regard devant."
+          },
+          {
+            "title": "S'arrêter d'un coup",
+            "fix": "Réduis la vitesse progressivement."
+          }
+        ],
+        "wrong": "Agrippé et penché en avant"
+      },
+      "bike": {
+        "name": "Vélo d'appartement",
+        "phases": [
+          "Pédale",
+          "Pédale"
+        ],
+        "setup": "Selle à hauteur de hanche : en bas, le genou reste légèrement fléchi.",
+        "steps": [
+          "Épaules relâchées.",
+          "Pédalage fluide.",
+          "Augmente la résistance petit à petit."
+        ],
+        "mistakes": [
+          {
+            "title": "Selle trop basse",
+            "fix": "Monte-la pour protéger les genoux."
+          },
+          {
+            "title": "Dos rond",
+            "fix": "Rapproche le guidon."
+          },
+          {
+            "title": "Rebondir sur la selle",
+            "fix": "Augmente un peu la résistance."
+          }
+        ],
+        "wrong": "Selle trop basse"
+      }
+    },
+    "supersets": {
+      "ss1": {
+        "name": "Épaules avec disque",
+        "note": "Élévations latérales aux haltères, puis tout de suite le disque devant."
+      },
+      "ss2": {
+        "name": "Épaules complètes",
+        "note": "Trois faces de l'épaule en un seul tour. Prends des charges légères."
+      },
+      "ss3": {
+        "name": "Épaules et posture",
+        "note": "Poussée devant, tirage derrière."
+      },
+      "ss4": {
+        "name": "Pectoraux et dos au banc",
+        "note": "Muscles opposés : l'un travaille, l'autre se repose."
+      },
+      "ss5": {
+        "name": "Pectoraux et dos aux machines",
+        "note": "Le plus simple à organiser en salle."
+      },
+      "ss6": {
+        "name": "Pectoraux : poussée et écartés",
+        "note": "D'abord le lourd, puis l'isolation."
+      },
+      "ss7": {
+        "name": "Pectoraux à la machine",
+        "note": "Pec deck pour fatiguer les pectoraux, puis poussée."
+      },
+      "ss8": {
+        "name": "Dos : deux prises",
+        "note": "Prise large et prise serrée. Réduis le poids sur la seconde."
+      },
+      "ss9": {
+        "name": "Bras aux haltères et à la poulie",
+        "note": "Biceps et triceps en alternance."
+      },
+      "ss10": {
+        "name": "Bras à la poulie",
+        "note": "Même poste, tu changes seulement l'accessoire."
+      },
+      "ss11": {
+        "name": "Biceps : deux prises",
+        "note": "Mêmes haltères, change la prise."
+      },
+      "ss12": {
+        "name": "Jambes : avant et arrière",
+        "note": "Quadriceps et ischio-jambiers sans charge sur le dos."
+      },
+      "ss13": {
+        "name": "Intérieur et extérieur des cuisses",
+        "note": "C'est souvent la même machine."
+      },
+      "ss14": {
+        "name": "Mollets et abdominaux",
+        "note": "Deux zones éloignées, tu récupères en travaillant."
+      },
+      "ss16": {
+        "name": "Abdominaux sur banc",
+        "note": "D'abord le buste, puis les jambes, sans changer de banc."
+      },
+      "ss17": {
+        "name": "Abdominaux complets",
+        "note": "Trois stimulations différentes en un tour."
+      },
+      "ss18": {
+        "name": "Jambes aux haltères",
+        "note": "Mêmes haltères pour l'avant et l'arrière."
+      },
+      "ss19": {
+        "name": "Barre fixe et parallèles",
+        "note": "Poids du corps : tirage et poussée."
+      },
+      "ss20": {
+        "name": "Bras sur banc",
+        "note": "Triceps allongé, biceps debout."
+      },
+      "ss15": {
+        "name": "Abdominaux",
+        "note": "D'abord le mouvement, puis la tenue."
+      }
+    }
+  }
+}

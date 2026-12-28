@@ -9,7 +9,7 @@
     try { r = await fetch(url, { signal: AbortSignal.timeout(65000), ...opt }); } catch (e) { throw opt.signal?.aborted ? e : fail('unavailable'); }
     if (r.status === 401) { localStorage.removeItem('pt-auth'); location.replace('/login.html'); throw fail('revoked'); }
     if (r.status === 403) { location.replace('/account.html'); throw fail('revoked'); }
-    if (!r.ok) throw fail({ 400: 'invalid_argument', 429: 'rate_limited', 501: 'not_granted' }[r.status] || 'unavailable');
+    if (!r.ok) throw fail({ 400: 'invalid_argument', 429: 'rate_limited', 501: 'not_granted', 507: 'quota_exceeded' }[r.status] || 'unavailable');
     return r.json();
   }
   const send = (url, method, body, signal) => call(url, { method, headers: { 'content-type': 'application/json' }, body: JSON.stringify(body), ...(signal ? { signal } : {}) });
@@ -52,13 +52,13 @@
   window.claude = { use: async (n) => services[n] || null };
   window.PT = {
     info() { try { return JSON.parse(localStorage.getItem('pt-me')) || {}; } catch { return {}; } },
-    panel() { return { admin: ['Pannello admin', '/admin.html'], trainer: ['Le persone che segui', '/trainer.html'] }[this.info().role]; },
-    noauth: 'Dati salvati solo su questo dispositivo.',
+    panel() { return { admin: [tx('pages.app.adminPanel'), '/admin.html'], trainer: [tx('shared.peopleYouCoach'), '/trainer.html'] }[this.info().role]; },
+    noauth: tx('pages.app.dataSavedOnlyOnThis'),
     async logout(pending) {
       const t = document.getElementById('toast'), say = (m) => { t.textContent = m; t.classList.add('on'); setTimeout(() => t.classList.remove('on'), 4000); };
-      if (pending) return say('Ci sono dati non ancora salvati online. Riprova tra poco, con la rete attiva.');
+      if (pending) return say(tx('pages.app.someDataIsntSavedOnline'));
       await Push.off();
-      try { await call('/api/login', { method: 'DELETE' }); } catch { return say('Serve la connessione per uscire.'); }
+      try { await call('/api/login', { method: 'DELETE' }); } catch { return say(tx('pages.app.youNeedAConnectionTo')); }
       for (const k of ['pt-auth', 'pt-v1', 'pt-me']) localStorage.removeItem(k); location.replace('/login.html');
     },
   };

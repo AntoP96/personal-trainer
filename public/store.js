@@ -6,11 +6,11 @@ const Store=(()=>{const KEY='pt-v1';let d={uid:null,profile:null,sessions:{},bod
  const saveLocal=()=>{try{localStorage.setItem(KEY,JSON.stringify(d))}catch{}};
  const mark=(k)=>{d.dirty[k]=(d.dirty[k]||0)+1;saveLocal();clearTimeout(timer);timer=setTimeout(push,400)};
  const ref=k=>{const[t,id]=k.split('/');return t==='profile'?db.doc(base+'/profile'):db.doc(base+'/lists/'+t+'/'+id)};
- async function push(){if(!db||busy||!ready.all)return;busy=true;
+ async function push(){if(!db||busy||!ready.all)return;busy=true;let bad=null; /* un documento rifiutato non ferma gli altri */
   try{for(const k of Object.keys(d.dirty)){const n=d.dirty[k],[t,id]=k.split('/');const v=t==='profile'?d.profile:d[t][id];
-    if(v)await ref(k).set(JSON.parse(JSON.stringify(v)));else if(t==='profile')await ref(k).delete();else await ref(k).set({id,del:Date.now()}); /* segno di eliminazione, letto dagli altri dispositivi */
+    try{if(v)await ref(k).set(JSON.parse(JSON.stringify(v)));else if(t==='profile')await ref(k).delete();else await ref(k).set({id,del:Date.now()})}catch(e){if(!['invalid_argument','quota_exceeded'].includes(e?.code))throw e;bad=e;continue} /* segno di eliminazione, letto dagli altri dispositivi */
     if(d.dirty[k]===n){delete d.dirty[k];if(!v)delete d.dead[k]}saveLocal()}
-   set('ok')}catch(e){set(e&&e.code==='quota_exceeded'?'full':'wait')}busy=false;cb('sync');
+   if(bad)throw bad;set('ok')}catch(e){set(e&&e.code==='quota_exceeded'?'full':'wait')}busy=false;cb('sync');
   if(Object.keys(d.dirty).length&&status==='ok')push()}
  const set=s=>{if(s!==status){status=s;cb('status')}};
  function listen(){let got=0;const seen=k=>{ready[k]=1;if(ready.profile&&ready.sessions&&ready.body&&!ready.all){ready.all=1;clearTimeout(t0);set('ok');push()}};

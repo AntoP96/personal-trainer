@@ -22,7 +22,7 @@ export const GET = route(async (request, me) => {
     return json({ clients: rows.map((r) => ({ id: r.id, username: r.username, last_login: r.last_login, days: r.profile?.days ?? null, goal: r.profile?.goal ?? null, sessions: r.sessions })) });
   }
   const { rows: [c] } = await query('SELECT id, username FROM pt_users WHERE id = $1 AND trainer_id = $2 AND active', [id, me.id]);
-  if (!c) return json({ error: 'Persona non trovata' }, 404);
+  if (!c) return json({ error: 'personNotFound' }, 404);
   const { rows } = await query(`(SELECT path, body FROM pt_docs WHERE user_id = $1 AND path LIKE 'lists/sessions/%' AND body->'done' = 'true'::jsonb ORDER BY body->'start' DESC LIMIT 200)
     UNION ALL (SELECT path, body FROM pt_docs WHERE user_id = $1 AND (path IN ('profile', 'program') OR path LIKE 'lists/body/%') AND NOT body ? 'del' LIMIT 500)`, [c.id]);
   const pick = (p) => rows.filter((r) => r.path.startsWith(p)).map((r) => r.body);
@@ -45,7 +45,7 @@ function clean(p) {
       items.push(x);
     }
     if (new Set(items.map((i) => i.ex)).size !== items.length) return null;
-    days.push({ id: d.id, name: str(d.name, 40) || 'Allenamento', items });
+    days.push({ id: d.id, name: str(d.name, 40), items });
   }
   if (new Set(days.map((d) => d.id)).size !== days.length) return null;
   return { note: str(p.note, 600), off: [...new Set(p.off)], days };
@@ -56,15 +56,15 @@ const save = (id, body, me) => query(`INSERT INTO pt_docs (user_id, path, body, 
 // Scheda della persona: la scrive solo il suo trainer. La persona la riceve ma non può modificarla.
 export const PUT = route(async (request, me) => {
   const b = await readJson(request, 128 * 1024), p = clean(b?.program);
-  if (typeof b?.id !== 'string' || !p) return json({ error: 'Scheda non valida: controlla serie, ripetizioni e recuperi' }, 400);
+  if (typeof b?.id !== 'string' || !p) return json({ error: 'invalidProgram' }, 400);
   const program = { ...p, by: me.username, at: Date.now() };
-  if (!(await save(b.id, program, me)).rowCount) return json({ error: 'Persona non trovata' }, 404);
-  await notify(b.id, originOf(request), { title: me.username, body: 'Ha aggiornato la tua scheda', url: '/', tag: 'scheda' });
+  if (!(await save(b.id, program, me)).rowCount) return json({ error: 'personNotFound' }, 404);
+  await notify(b.id, originOf(request), { title: me.username, body: ['programUpdated'], url: '/', tag: 'scheda' });
   return json({ ok: true, program });
 }, 'trainer');
 
 export const DELETE = route(async (request, me) => {
   const b = await readJson(request, 4096);
-  if (typeof b?.id !== 'string' || !(await save(b.id, { del: Date.now() }, me)).rowCount) return json({ error: 'Persona non trovata' }, 404);
+  if (typeof b?.id !== 'string' || !(await save(b.id, { del: Date.now() }, me)).rowCount) return json({ error: 'personNotFound' }, 404);
   return json({ ok: true });
 }, 'trainer');

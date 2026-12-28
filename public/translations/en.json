@@ -1,0 +1,2876 @@
+{
+  "translations": {
+    "pages": {
+      "account": {
+        "accountForentra": "Account, FORENTRA",
+        "backToThePanel": "Back to the panel",
+        "changePassword": "Change password",
+        "coachedBy": "coached by",
+        "currentPassword": "Current password",
+        "newPasswordAtLeast10": "New password, at least 10 characters",
+        "passwordChangedYourOtherDevices": "Password changed. Your other devices will have to sign in again.",
+        "savePassword": "Save password",
+        "youreUsingATemporaryPassword": "You're using a temporary password: choose your own to continue."
+      },
+      "admin": {
+        "accountDeactivated": "Account deactivated",
+        "accountDeactivated2": "account deactivated",
+        "accountReactivated": "Account reactivated",
+        "accountReactivated2": "account reactivated",
+        "accountsDeactivated": "accounts deactivated",
+        "accountsReactivated": "accounts reactivated",
+        "active": "Active",
+        "active2": "Active",
+        "activeAccountsOf": "active accounts of {{total}}",
+        "adminUserOrAdminPassword": "ADMIN_USER or ADMIN_PASSWORD are still on Vercel: you can remove them now",
+        "administration": "Administration",
+        "administrationForentra": "Administration, FORENTRA",
+        "all": "All",
+        "allResults": "All results",
+        "allRoles": "All roles",
+        "allStatuses": "All statuses",
+        "allTrainers": "All trainers",
+        "allUsers": "All users",
+        "assign": "Assign",
+        "assignTrainer": "Assign trainer",
+        "change": "Change",
+        "changeUsername": "Change username",
+        "changes": "changes",
+        "changes2": "Changes",
+        "clearSelection": "Clear selection",
+        "closed": "Closed",
+        "closed2": "Closed",
+        "coaches": "Coaches",
+        "copied": "Copied",
+        "copyFailedSelectThePassword": "Copy failed: select the password",
+        "copySignInDetails": "Copy sign-in details",
+        "createUser": "Create user",
+        "createdOn": "Created on",
+        "database": "Database",
+        "deactivate": "Deactivate {{accounts}}?",
+        "deactivateAccount": "Deactivate account",
+        "deactivated": "Deactivated",
+        "deactivated2": "Deactivated",
+        "deactivated3": "(deactivated)",
+        "deleteUserAndWorkouts": "Delete user and workouts",
+        "detail": "Detail",
+        "device": "device",
+        "device2": "Device",
+        "devices": "devices",
+        "eGJohnSmith": "e.g. john.smith",
+        "editReply": "Edit reply",
+        "exportCsv": "Export CSV",
+        "firstSignInPending": "First sign-in pending",
+        "from": "From",
+        "fromTheDatabaseAndCannot": "{{workouts}} from the database and cannot be recovered. Their messages disappear too. If you only want to block access, deactivate the account.",
+        "fromTheNextSignIn": "From the next sign-in the name is {{name}}",
+        "fromTo": "from {{from}} to {{to}}",
+        "generatePassword": "Generate password",
+        "getAnAlertWhenSomeone": "Get an alert when someone sends a report, even with the app closed.",
+        "hasnt": "hasn't",
+        "haventSignedInForThe": "Haven't signed in for the first time yet",
+        "ifYouChangeTheRole": "If you change the role, the people they coach are left without a trainer.",
+        "illLetYouKnowWhen": "I'll let you know when a new report arrives.",
+        "inactive": "inactive",
+        "inactive2": "inactive",
+        "inactiveForDays": "Inactive for {{days}} days",
+        "ipAddress": "IP address",
+        "keptFor90DaysIncluding": "Kept for 90 days, including refused attempts.",
+        "lastSignIn": "Last sign-in",
+        "lastWorkout": "Last workout",
+        "logOutOfAllDevices": "Log out of all devices",
+        "madeBy": "Made by",
+        "manySignInsRefusedToday": "Many sign-ins refused today",
+        "mbOfThe1Gb": "{{used}} MB, {{percent}}% of the 1 GB in the free Neon plan",
+        "messagesWithTrainersLast7": "Messages with trainers, last 7 days",
+        "n3To32CharactersLetters": "3 to 32 characters: letters, numbers, dot, hyphen.",
+        "name": "Name",
+        "never": "never",
+        "newPasswordFor": "New password for {{name}}?",
+        "newTemporaryPassword": "New temporary password",
+        "newUser": "New user",
+        "newUsername": "New username",
+        "noChangesRecordedSoFar": "No changes recorded so far.",
+        "noOpenReports": "No open reports.",
+        "noReports": "No reports.",
+        "noSignInsInThe": "No sign-ins in the last 90 days.",
+        "noSignInsWithThese": "No sign-ins with these filters.",
+        "noTrainer": "No trainer",
+        "noTrainersCreateAUser": "No trainers. Create a user with the Trainer role to assign people to them.",
+        "noUsers": "No users.",
+        "noUsersWithTheseFilters": "No users with these filters.",
+        "noWorkoutsForDays": "No workouts for {{days}} days",
+        "none": "none",
+        "notSentThePhoneCant": "Not sent: the phone can't be reached any more. Turn them on again from there.",
+        "nothingToReport": "Nothing to report.",
+        "notificationsAreOff": "Notifications are off",
+        "notificationsOnThisDevice": "Notifications on this device",
+        "off": "off",
+        "onFor": "on for {{devices}}",
+        "onlyOneAdminIfThey": "Only one admin: if they lose the password nobody can reset it",
+        "open": "Open",
+        "open2": "Open",
+        "open3": "Open",
+        "openReports": "Open reports",
+        "openTheApp": "Open the app",
+        "otherDevice": "other device",
+        "overview": "Overview",
+        "passwordAndDataStayThe": "Password and data stay the same.",
+        "previously": "previously {{name}}",
+        "reactivateAccount": "Reactivate account",
+        "recentSignIns": "Recent sign-ins",
+        "refused": "Refused",
+        "refused2": "Refused",
+        "reopen": "Reopen",
+        "reply": "Reply",
+        "reply2": "Reply",
+        "replyTo": "Reply to {{name}}",
+        "reports": "Reports",
+        "result": "Result",
+        "role": "role {{role}}",
+        "role2": "Role",
+        "roleTrainer": "role {{role}}, trainer {{trainer}}",
+        "saveName": "Save name",
+        "saveRoleAndTrainer": "Save role and trainer",
+        "saveTrainer": "Save trainer",
+        "saved": "Saved",
+        "searchByName": "Search by name",
+        "searchUser": "Search user",
+        "select": "Select",
+        "selectAll": "Select all",
+        "selected": "selected",
+        "selected2": "selected",
+        "sendAndCloseTheReport": "Send and close the report",
+        "sendAndLeaveOpen": "Send and leave open",
+        "sendTestNotification": "Send test notification",
+        "sentToOf": "Sent to {{devices}} of {{total}}",
+        "showMore": "Show more",
+        "showMore2": "Show more",
+        "signIns": "sign-ins",
+        "signIns2": "Sign-ins",
+        "signInsLast14Days": "Sign-ins, last 14 days",
+        "signInsPerDay": "Sign-ins per day:",
+        "signInsRefusedInThe": "sign-ins refused in the last 24 hours",
+        "signedIn": "Signed in",
+        "signedIn2": "Signed in",
+        "signedInOverTheLast": "signed in over the last 7 days",
+        "status": "Status",
+        "successful": "Successful",
+        "successfulAndRefused": "{{day}}, {{ok}} successful and {{failed}} refused",
+        "successfulRefused": "{{day}}: {{ok}} successful, {{failed}} refused",
+        "system": "System",
+        "temporaryPassword": "Temporary password: {{password}}",
+        "temporaryPasswordCopyItNow": "Temporary password. Copy it now: it won't be shown again. It lasts 7 days and must be changed at first sign-in.",
+        "theCurrentOneStopsWorking": "The current one stops working right away and the user is logged out of all devices.",
+        "theReportBy": "the report by",
+        "theSenderSeesYourReply": "The sender sees your reply in Feedback and reports.",
+        "theirWorkoutWillBeDeleted": "Their workout will be deleted",
+        "theirWorkoutsWillBeDeleted": "Their {{count}} workouts will be deleted",
+        "theyAreLoggedOutRight": "They are logged out right away. Workouts stay and you can reactivate them whenever you want.",
+        "thisIsYourAccountOnly": "This is your account: only another admin can change its role and status.",
+        "thisUsernameAlreadyExists": "This username already exists.",
+        "toCheck": "To check",
+        "trainerFor": "Trainer for {{users}}",
+        "turnedThemOnForAny": "{{subject}} turned them on for any phone yet. They are turned on from the phone: when the app opens, or in Profile, App, Notifications.",
+        "unknownUser": "Unknown user",
+        "user": "User: {{name}}",
+        "userDeleted": "User deleted",
+        "userUpdated": "user updated",
+        "username": "Username",
+        "users": "users",
+        "users2": "Users",
+        "usersUpdated": "users updated",
+        "usersWithoutATrainer": "Users without a trainer",
+        "when": "When",
+        "whoChangedAccountsAndWhen": "Who changed accounts and when. Kept for one year.",
+        "willHaveToSignIn": "{{name}} will have to sign in again with their password",
+        "workouts": "Workouts",
+        "workoutsInTheLast7": "workouts in the last 7 days",
+        "writeTheReply": "Write the reply",
+        "youHavent": "You haven't"
+      },
+      "app": {
+        "adminPanel": "Admin panel",
+        "all": "All",
+        "atLeastOneTypeOf": "At least one type of equipment is needed",
+        "bodyweight": "Bodyweight",
+        "changesSaved": "Changes saved",
+        "checkWeightAndDay": "Check weight and day",
+        "chooseAValidDayNot": "Choose a valid day, not in the future",
+        "chooseAtLeastOneType": "Choose at least one type of equipment",
+        "completed": "completed",
+        "continue": "Continue",
+        "dataSavedOnlyOnThis": "Data saved only on this device.",
+        "deleteTheSession": "Delete the session?",
+        "deleteWeighIn": "Delete weigh-in",
+        "doYouWantToFinish": "Do you want to finish?",
+        "editWeighIn": "Edit weigh-in",
+        "enterAWeightBetween30": "Enter a weight between 30 and 300 kg",
+        "enterAtLeastOneValue": "Enter at least one value",
+        "enterYourWeightInKg": "Enter your weight in kg",
+        "exerciseSkipped": "Exercise skipped",
+        "exercisesAreLeft": "{{count}} exercises are left",
+        "finishAndSave": "Finish and save",
+        "firstExercise": "First exercise",
+        "iCantLoadTheApp": "I can't load the app. Check your connection and reopen it.",
+        "illAlsoAddItTo": "I'll also add it to your weight history.",
+        "illLogAsSuggested": "I'll log {{sets}} as suggested:",
+        "incline": "incline {{value}}%",
+        "itsSetsWillDisappearFrom": "Its sets will disappear from your history and calculations.",
+        "level": "level {{value}}",
+        "loadingYourHistory": "Loading your history",
+        "markAsCompleted": "Mark as completed",
+        "messagesFromYourTrainerProgramme": "Messages from your trainer, programme updates and replies to your reports.",
+        "minutes": "{{minutes}} minutes",
+        "newMeasurements": "New measurements",
+        "oneExercise": "1 exercise",
+        "oneExerciseIsLeft": "1 exercise is left",
+        "oneSet": "1 set",
+        "openTheExercise": "Open the exercise",
+        "pairWith": "Pair with",
+        "perHand": "per hand",
+        "perHand2": ", per hand",
+        "preparingYourWorkout": "Preparing your workout",
+        "repsMustBeAtLeast": "Reps must be at least 1",
+        "secondExercise": "Second exercise",
+        "someDataIsntSavedOnline": "Some data isn't saved online yet. Try again shortly, with a connection.",
+        "supersetCreated": "Superset created",
+        "theBestPairingsAreAt": ". The best pairings are at the top.",
+        "theRemainingSet": "the remaining set",
+        "theRemainingSets": "the {{count}} remaining sets",
+        "toCompleteIllSaveThe": "{{left}} to complete. I'll save the sets you've already done.",
+        "weighInDeleted": "Weigh-in deleted",
+        "weightLogged": "Weight logged",
+        "with": "With",
+        "youCanCorrectThisLater": "{{target}}. You can correct this later with Edit sets.",
+        "youNeedAConnectionTo": "You need a connection to log out."
+      },
+      "chat": {
+        "earlierMessages": "Earlier messages",
+        "loading": "Loading…",
+        "messagesAreDeletedAfter30": "Messages are deleted after 30 days.",
+        "read": ", read",
+        "writeAMessage": "Write a message",
+        "writeToThemWheneverYou": "Write to them whenever you like: form, weights, discomfort, days you can't train.",
+        "youDontHaveATrainer": "You don't have a trainer yet. Once the administrator assigns you one, you can write to them here.",
+        "yourMessageIsStillHere": ". Your message is still here: press Send to try again.",
+        "yourTrainerIsMessagesAre": "Your trainer is {{name}}. Messages are deleted after 30 days."
+      },
+      "coach": {
+        "illLetYouKnowWhen": "I'll let you know when a report or a message from your trainer arrives.",
+        "illLetYouKnowWhenYour": "I'll let you know when your trainer writes to you or updates your programme.",
+        "newMessagesFromThePeople": "new messages from the people you coach"
+      },
+      "engine": {
+        "aCautiousEstimateForThe": "A cautious estimate for the first time. If it's too light or heavy, I'll correct it from the next set.",
+        "aPaceAtWhichYou": "A pace at which you can still talk.",
+        "backAfterDaysIStart": "Back after {{days}} days: I start lighter where needed.",
+        "belowThePlannedRestWell": "Below the planned {{min}}: rest well. If it happens again, lower the weight and tell your trainer.",
+        "consolidate": "Consolidate: {{last}}.",
+        "deloadTwoDropsInA": "Deload: two drops in a row. Less weight and fewer sets to recover.",
+        "durationChosenByYourTrainer": "Duration chosen by your trainer.",
+        "easyExtendingTheNextSet": "Easy: extending the next set.",
+        "easyTellYourTrainerThey": "Easy: tell your trainer, they can raise the weight.",
+        "firstSessionCautiousWeightsThen": "First session: cautious weights, then I calibrate them on your feedback.",
+        "firstTimeStopWhenYour": "First time: stop when your form gets worse.",
+        "goodReserveKeepTheWeight": "Good reserve: keep the weight and mind your form.",
+        "goodSameTarget": "Good, same target.",
+        "goodSameWeight": "Good, same weight.",
+        "kgWithInReserve": "+{{kg}} kg: {{last}}, with {{reserve}} in reserve.",
+        "lastTime": "last time {{weight}}{{reps}}",
+        "lastTimeMinutesKeepA": "Last time {{minutes}} minutes. Keep a pace at which you can still talk.",
+        "lettingTheseRest": "Letting these rest: {{muscles}}.",
+        "lowEnergyFewerSetsAnd": "Low energy: fewer sets and lighter weights.",
+        "lowEnergyTodayOneSet": "Low energy today: one set less and a lighter weight.",
+        "oneMoreRep": "One more rep: {{last}}.",
+        "oneMoreRepAddingKg": "One more rep: adding {{kg}} kg would be too big a jump.",
+        "planned": ", planned",
+        "priorityToRecoveredAndBehind": "Priority to {{muscles}}: recovered and behind on weekly volume.",
+        "reducedBy15DaysOff": "Reduced by 15%: {{days}} days off this exercise.",
+        "removedBecauseOfTodaysDiscomfort": "Removed because of today's discomfort: {{exercises}}.",
+        "rightWeightKeepGoing": "Right weight, keep going.",
+        "sameTargetMaxedOut": "Same target: {{last}}, maxed out.",
+        "seconds": "seconds",
+        "shortWeekIFocusOn": "Short week: I focus on the muscles that are furthest behind.",
+        "slightlyLessBelowThePlanned": "Slightly less: {{last}}, below the planned {{min}}.",
+        "startLighterDaysHavePassed": "Start lighter: {{days}} days have passed.",
+        "startLighterYouReportedDiscomfort": "Start lighter: you reported discomfort last time.",
+        "tooHeavyGoingDownTo": "Too heavy: going down to {{kg}} kg.",
+        "tooLightGoingUpTo": "Too light: going up to {{kg}} kg.",
+        "weightChosenByYou": "Weight chosen by you.",
+        "weightSetByYourTrainer": "Weight set by your trainer.",
+        "workoutDone": ", workout done",
+        "youWereMaxedOutSame": "You were maxed out: same weight, aim for {{reps}}.",
+        "youWereMaxedOutShortening": "You were maxed out: shortening the next set.",
+        "youreAlreadyAtTheMinimum": "You're already at the minimum: do fewer reps.",
+        "youveAlreadyDoneThisWeeks": "You've already done this week's {{count}} sessions: rest is part of the programme. This one is optional.",
+        "youveAlreadyTrainedTodayBetter": "You've already trained today: better to rest. If you still want to go on, here is what's least tired.",
+        "youveAlreadyTrainedTodayBetterTo": "You've already trained today: better to rest."
+      },
+      "exercise": {
+        "addAnExerciseToThe": "Add an exercise to the superset",
+        "addToSession": "Add to session",
+        "allSets": "All sets",
+        "backToTheSuggestion": "Back to the suggestion",
+        "beCarefulIfYouHave": "Be careful if you have discomfort in: {{areas}}.",
+        "best": "best, × {{reps}}",
+        "best2": "best,",
+        "breathing": "Breathing:",
+        "correct": "Correct",
+        "correctForm": "correct form",
+        "createYourOwn": "Create your own",
+        "doTheExercisesOneAfter": "{{intro}} Do the exercises one after the other and rest only at the end of the round.",
+        "dontSuggestIt": "Don't suggest it",
+        "excludedByYourTrainer": "Excluded by your trainer.",
+        "extraKg": "extra kg",
+        "favourite": "Favourite",
+        "howToDoIt": "How to do it",
+        "iHideThoseWithEquipment": "I hide those with equipment you don't have, sensitive areas or excluded exercises.",
+        "iWontSuggestItIf": "I won't suggest it: if you want to do it, ask them first.",
+        "illAddItToThe": "I'll add it to the current session.",
+        "illAddItToTodays": "I'll add it to today's session.",
+        "kgPerHand": "kg per hand",
+        "last": "Last: {{set}}",
+        "less": "Less {{label}}",
+        "mistakeToAvoid": "mistake to avoid",
+        "mistakes": "Mistakes",
+        "more": "More {{label}}",
+        "muscleMapFrontAndBack": "Muscle map, front and back",
+        "muscles": "Muscles",
+        "mySuggestionWas": "My suggestion was {{target}}.",
+        "noExerciseFound": "No exercise found.",
+        "pairInASuperset": "Pair in a superset",
+        "rearView": "rear view",
+        "removeFromFavourites": "Remove from favourites",
+        "removeFromToday": "Remove from today",
+        "replace": "Replace",
+        "restInSeconds": "rest in seconds",
+        "restSeconds": "rest, seconds",
+        "searchExerciseOrEquipment": "Search exercise or equipment",
+        "seeSupersets": "See supersets",
+        "setUpTheStation": "Set up the station",
+        "setup": "Setup",
+        "splitTheSuperset": "Split the superset",
+        "suggestedWeight": "Suggested weight",
+        "supersetAdded": "Superset added",
+        "theFigureShowsTheMistake": "The figure shows the mistake, circled in yellow.",
+        "toAvoid": "To avoid",
+        "totalSets": "total sets",
+        "weightStacksVaryBetweenMachines": "Weight stacks vary between machines: only compare loads on the same one.",
+        "with": ", with {{muscles}}",
+        "youCanChangeItIt": "You can change it: it will be there when you start the workout.",
+        "youHaventDoneItYet": "You haven't done it yet.",
+        "yourHistory": "Your history",
+        "yourWeight": "Your weight"
+      },
+      "feedback": {
+        "alongWithTheMessageWe": "Along with the message we send your username and phone type.",
+        "closed": "closed",
+        "feedbackAndReportsForentra": "Feedback and reports, FORENTRA",
+        "idea": "Idea",
+        "open": "open",
+        "other": "Other",
+        "problem": "Problem",
+        "sentToTheAdministratorsThank": "Sent to the administrators. Thank you!",
+        "whatIsItAbout": "What is it about?",
+        "whatWereYouDoingAnd": "What were you doing and what happened?",
+        "writeAtLeastAFew": "Write at least a few words",
+        "youHaventSentAnyYet": "You haven't sent any yet.",
+        "yourMessageGoesToThe": "Your message goes to the app administrators, not to your trainer.",
+        "yourReports": "Your reports"
+      },
+      "history": {
+        "best": "Best {{set}}",
+        "chooseWhenYouUsuallyTrain": "Choose when you usually train: the days are marked here and in Today.",
+        "date": "Date",
+        "days": "days",
+        "deleteSession": "Delete session",
+        "deleteSet": "Delete set {{index}}",
+        "done": "done",
+        "eG785": "E.g. 78.5",
+        "edit": "Edit",
+        "editSets": "Edit sets",
+        "editWeighInOf": "Edit weigh-in of {{date}}",
+        "everySetWillAppearHere": "Every set will appear here, with weight and reps",
+        "exportAllCsv": "Export all (CSV)",
+        "exportFailedTryAgain": "Export failed, try again",
+        "fileNotAvailableBackupCopied": "File not available: backup copied to clipboard",
+        "fileNotAvailableHistoryCopied": "File not available: history copied to clipboard",
+        "firstWeighIn": ", first weigh-in",
+        "fri": "Fri",
+        "itFillsUpOnIts": "It fills up on its own as you train.",
+        "kgLastWeighIn": "kg, last weigh-in, {{date}}",
+        "kgLifted": "{{exercises}}, {{sets}}, {{kg}} kg lifted",
+        "kgSince": "kg since",
+        "kgSince2": "kg since",
+        "logWeight": "Log weight",
+        "minutes": ", {{minutes}} minutes",
+        "mon": "Mon",
+        "muscle": "Muscle",
+        "n30Days": "30 days",
+        "n3Months": "3 months",
+        "noWeighInsLogged": "No weigh-ins logged.",
+        "noWorkout": "No workout.",
+        "oneDay": "1 day",
+        "oneDone": "1 done",
+        "oneMonthMoreWeighIns": "one month: more weigh-ins needed",
+        "oneWorkoutImported": "1 workout imported",
+        "oneYear": "1 year",
+        "planned": "Planned:",
+        "planned2": "Planned",
+        "quantity": "Quantity",
+        "reps": "Reps",
+        "reserve": "reserve",
+        "sat": "Sat",
+        "session": "Session",
+        "sessions": "{{sessions}} sessions, {{sets}}",
+        "set": "{{field}}, set {{index}}",
+        "sinceTheFirstWeighIn": "since the first weigh-in",
+        "suggestedKg": "Suggested kg",
+        "sun": "Sun",
+        "supersetWith": "Superset with {{exercises}}",
+        "thisFileIsNotAn": "This file is not an app backup",
+        "thu": "Thu",
+        "tue": "Tue",
+        "unchanged": "unchanged",
+        "unit": "Unit",
+        "wed": "Wed",
+        "weightKg": "Weight kg",
+        "workoutsAWeekThisMonth": "{{goal}} workouts a week. {{done}} this month.",
+        "workoutsImported": "{{count}} workouts imported",
+        "yes": "yes",
+        "youChoseButTheGoal": "You chose {{days}}, but the goal in your profile is {{goal}} workouts a week.",
+        "yourDays": "Your days"
+      },
+      "login": {
+        "noConnectionTryAgainWhen": "No connection. Try again when you're online.",
+        "password": "Password",
+        "signIn": "Sign in",
+        "signInForentra": "Sign in, FORENTRA",
+        "signingIn": "Signing in"
+      },
+      "profile": {
+        "aboutYou": "About you",
+        "accountAndPassword": "Account and password",
+        "addsWhatIsMissing": "Adds what is missing",
+        "admin": "Admin",
+        "alreadyHaveABackup": "Already have a backup?",
+        "answerJustOnceThenYour": "Answer just once. Then your programme and weights adapt to every set you do.",
+        "backup": "Backup",
+        "blocked": "Blocked",
+        "bodyWeightInKg": "Body weight in kg",
+        "changesSaveAutomaticallyAndApply": "Changes save automatically and apply from your next session.",
+        "coachedBy": "Coached by {{name}}",
+        "createMyWorkout": "Create my workout",
+        "daysPerWeek": "Days per week",
+        "download": "Download",
+        "duration": "Duration",
+        "eG78": "E.g. 78",
+        "equipment": "Equipment",
+        "experience": "Experience",
+        "female": "Female",
+        "gymExperience": "Gym experience",
+        "health": "Health",
+        "help": "Help",
+        "iLeaveOutTheExercises": "I leave out the exercises that load them most.",
+        "ifYouHaveHeartProblems": "If you have heart problems, chest pain, a recent injury or are pregnant, talk to a doctor before you start. This app does not replace a doctor or instructor.",
+        "import": "Import",
+        "importItAndPickUp": "Import it and pick up where you left off.",
+        "male": "Male",
+        "musclesToPrioritise": "Muscles to prioritise",
+        "none": "None",
+        "notAvailable": "Not available",
+        "notSpecified": "Not specified",
+        "off": "Off",
+        "on": "On",
+        "optional": "Optional.",
+        "optionalItRefinesTheEstimate": "Optional, it refines the estimate of your first weights.",
+        "preferNotToSay": "Prefer not to say",
+        "priorityMuscles": "Priority muscles",
+        "schedule": "Schedule",
+        "selected": "{{count}} selected",
+        "sensitiveAreas": "Sensitive areas",
+        "sessionLength": "Session length",
+        "sex": "Sex",
+        "usedToEstimateYourFirst": "Used to estimate your first weights.",
+        "welcomeToForentra": "Welcome to FORENTRA",
+        "whatCanSee": "What {{name}} can see",
+        "whatYourGymHas": "What your gym has",
+        "workoutsAlsoWhileYouDo": "Workouts (also while you do them), weights, notes, discomfort, body weight and measurements.",
+        "workoutsAndMeasurements": "Workouts and measurements",
+        "yourBody": "Your body"
+      },
+      "program": {
+        "aDay": "A day",
+        "aboutMinutes": "{{exercises}}, about {{minutes}} minutes",
+        "addAtLeastOneExercise": "Add at least one exercise.",
+        "addAtLeastOneExerciseOr": "{{name}}: add at least one exercise or delete it",
+        "addDay": "Add day",
+        "automatic": "automatic",
+        "careful": "Careful,",
+        "checkTheReps": "check the reps",
+        "checkTheWeight": "check the weight",
+        "completedSessionsStayInThe": "Completed sessions stay in the history.",
+        "copy": "copy",
+        "deleteDay": "Delete day",
+        "deleteProgramme": "Delete programme",
+        "deleteTheProgramme": "Delete the programme?",
+        "discomfortReportedOn": "discomfort reported on",
+        "duplicate": "Duplicate",
+        "eGDeloadWeekStay": "e.g. Deload week: stay well below your limit",
+        "eGNarrowGrip": "e.g. narrow grip",
+        "equipmentTheyDontHave": "equipment they don't have",
+        "excludeAnExercise": "Exclude an exercise",
+        "exercisesToAvoid": "Exercises to avoid",
+        "extraWeightKg": "Extra weight, kg",
+        "from": "from",
+        "generalNote": "General note",
+        "goesBackToAutomaticWorkouts": "{{name}} goes back to automatic workouts. Excluded exercises become available again too. The history stays.",
+        "lastEdited": "Last edited {{date}}",
+        "lastTime": "Last time, {{date}}: {{sets}}",
+        "minutes": "Minutes",
+        "moveDown": "Move {{exercise}} down",
+        "moveEarlier": "Move {{name}} earlier",
+        "moveLater": "Move {{name}} later",
+        "moveUp": "Move {{exercise}} up",
+        "nameOfDay": "Name of day {{index}}",
+        "neverDone": "Never done",
+        "noDaysInTheProgramme": "No days in the programme: while it's empty, automatic workouts are used.",
+        "notSavedYet": "Not saved yet",
+        "programmeDeleted": "Programme deleted",
+        "programmeSavedWillSeeIt": "Programme saved: {{name}} will see it next time they open the app",
+        "remove": "Remove {{exercise}}",
+        "removeFromTheExcludedList": "Remove {{exercise}} from the excluded list",
+        "reps": "Reps",
+        "restFrom0To600": "rest from 0 to 600 seconds",
+        "restS": "Rest s",
+        "sProgramme": "{{name}}'s programme",
+        "saveProgramme": "Save programme",
+        "saved": "Saved",
+        "searchExerciseMuscleOrEquipment": "Search exercise, muscle or equipment",
+        "seconds": "Seconds",
+        "sensitiveArea": "sensitive area:",
+        "setsFrom1To10": "sets from 1 to 10",
+        "startFromAnAutomaticDraft": "Start from an automatic draft",
+        "supersetWithTheNextOne": "Superset with the next one",
+        "theAppNoLongerSuggests": "The app no longer suggests them, not even as an alternative.",
+        "theAutomaticDraftWillBe": "The automatic draft will be available once they fill in their profile.",
+        "theMinimumIsAboveThe": "the minimum is above the maximum",
+        "theyExcludedIt": "they excluded it",
+        "theySeeItEveryTime": "They see it every time they open the session.",
+        "to": "to",
+        "unsavedChanges": "Unsaved changes",
+        "weightKg": "Weight, kg",
+        "weightKgPerHand": "Weight, kg per hand",
+        "youChooseExercisesSetsAnd": "You choose exercises, sets and reps. Where you leave the weight empty, the app adjusts it after each session."
+      },
+      "progress": {
+        "addMeasurements": "Add measurements",
+        "appearsAfterYourFirstWorkout": "Appears after your first workout.",
+        "deleteMeasurements": "Delete measurements",
+        "fullWeeksInARow": "full weeks in a row",
+        "greenRestedOrangeStillTired": "Green: rested. Orange: still tired. This is an estimate from your sets.",
+        "measurements": "Measurements",
+        "muscleRecovery": "Muscle recovery",
+        "oneRepMaxEstimatedFrom": "One-rep max estimated from weight, reps and reserve.",
+        "strengthByExercise": "Strength by exercise",
+        "trendFromTo": "Trend from {{from}} to {{to}} {{unit}}",
+        "weightHistoryAndTrend": "Weight history and trend",
+        "workouts": "workouts"
+      },
+      "push": {
+        "addForentraToYourHome": "Add FORENTRA to your Home Screen",
+        "doYouWantToGet": "Do you want to get notifications?",
+        "gotIt": "Got it",
+        "iCouldntTurnThemOn": "I couldn't turn them on. Try again.",
+        "iveSentYouATest": "I've sent you a test notification.",
+        "notNow": "Not now",
+        "notificationsAreOnButThe": "Notifications are on, but the test wasn't sent. Turn them off and try again.",
+        "notificationsAreOnForThis": "Notifications are on for this device",
+        "notificationsBlockedToTurnThem": "Notifications blocked. To turn them back on: Settings, Notifications, Forentra.",
+        "notificationsBlockedToTurnThemBack": "Notifications blocked. To turn them back on: long-press the app icon, App info, Notifications. If you use Chrome without installing the app: menu, Settings, Site settings, Notifications.",
+        "notificationsBlockedTurnThemBack": "Notifications blocked: turn them back on in your browser settings for this site.",
+        "onIphoneNotificationsOnlyReach": "On iPhone, notifications only reach the app added to your Home Screen. In Safari tap Share, then Add to Home Screen, and open it from there.",
+        "thisBrowserDoesntSupportNotifications": "This browser doesn't support notifications.",
+        "toGetNotificationsOpenThe": "To get notifications open the site in Safari, tap Share and Add to Home Screen, then open it from there.",
+        "turnOff": "Turn off",
+        "turnOnNotifications": "Turn on notifications"
+      },
+      "story": {
+        "clarityEasyToReadEven": "Clarity. Easy to read even between sets.",
+        "energyItMarksWhatMatters": "Energy. It marks what matters now.",
+        "focusItRemovesTheRest": "Focus. It removes the rest.",
+        "forentraIsYourPersonalisedTraining": "FORENTRA is your personalised training platform, all in a single app.",
+        "forentraWasBornAmongFriends": "FORENTRA was born among friends, at the gym. Same hours, same equipment and the same question before every set: how much did I lift last time?",
+        "howItBegan": "How it began",
+        "limeAndBlackGiveForentra": "Lime and black give FORENTRA an energetic, determined character. The others come from the gym.",
+        "personalCoach": "Personal coach",
+        "personalisedTraining": "Personalised training",
+        "planning": "Planning",
+        "programmesExercisesSetsAndReps": "Programmes, exercises, sets and reps.",
+        "sessionCalendarAndWeeklyGoal": "Session calendar and weekly goal.",
+        "soWeImaginedTheTool": "So we imagined the tool we were missing. An app that remembers every set, suggests the right weight and keeps your coach close even when they're not in the room.",
+        "theAnswersWereScatteredEverywhere": "The answers were scattered everywhere: a folded sheet in a pocket, a note on the phone, the memory of whoever stood nearby. Meanwhile our coach had to remember everything about everyone.",
+        "theColours": "The colours",
+        "theEnergyYouPutIn": "The energy you put in. One kilo, one rep, one week after another.",
+        "theIronOfPlatesAnd": "The iron of plates and dumbbells.",
+        "theNameAndTheSymbol": "The name and the symbol",
+        "theSteelOfTheBarbell": "The steel of the barbell.",
+        "theStrengthYouBuildIts": "The strength you build. It's the base, everything else rests on it.",
+        "theSymbolIsAGeometric": "The symbol is a geometric F pointing upwards: movement, strength and constant improvement. It is made of three blades, one for each word, read from the bottom.",
+        "theTrainingThatBringsThem": "The training that brings them together. It's the longest blade and points up, because there is no finish line.",
+        "threeWordsFoundInEvery": "Three words found in every workout, joined into one.",
+        "whatItDoesForYou": "What it does for you",
+        "whereTheNameForentraComes": "Where the name FORENTRA comes from, what the symbol stands for and how the app began.",
+        "workoutHistoryWeightsAndPersonal": "Workout history, weights and personal records.",
+        "writeToYourCoachWho": "Write to your coach, who can follow you even while you train.",
+        "yourCoach": "Your coach,",
+        "yourEvolution": "your evolution.",
+        "yourGoals": "your goals,"
+      },
+      "today": {
+        "aboutMinutesWeekOf": "{{exercises}}, about {{minutes}} minutes. Week: {{done}} of {{goal}}",
+        "addSuperset": "Add superset",
+        "adjustTheSession": "Adjust the session",
+        "anyDiscomfortToday": "Any discomfort today?",
+        "automatic": "Automatic",
+        "automaticSupersets": "Automatic supersets",
+        "backToBackThenRest": "Back to back, then rest {{time}}",
+        "backToSProgramme": "Back to {{name}}'s programme",
+        "chooseTheFirstExercise": "Choose the first exercise",
+        "completed": "Completed",
+        "continue": "Continue: {{exercise}}",
+        "dataSavedOnlyOnThis": "Data saved only on this device: sign in to Claude to keep it online.",
+        "historySavedOnline": "History saved online.",
+        "howAreYouToday": "How are you today?",
+        "howMuchTimeDoYou": "How much time do you have?",
+        "iPairExercisesForDifferent": "I pair exercises for different muscles: same sets in less time, but more demanding.",
+        "iRemoveTheExercisesThat": "I remove the exercises that load that area from your programme. With sharp pain or swelling, don't train: see a doctor.",
+        "iTrainThemLessOr": "I train them less or skip them.",
+        "jointDiscomfortToday": "Joint discomfort today",
+        "justTheBar": "Just the bar",
+        "kgPerSide": "kg per side",
+        "kgShort": ", {{kg}} kg short",
+        "markAsCompleted": "Mark as completed",
+        "mtwtfss": "MTWTFSS",
+        "no": "No",
+        "normal": "Normal",
+        "note": "Note: {{note}}",
+        "ofSetsDoneMinutes": "{{done}} of {{total}}, {{sets}} sets done, {{minutes}} minutes",
+        "onlineStorageFullDeleteSome": "Online storage full: delete some old sessions.",
+        "programmeBy": "Programme by",
+        "rest": "Rest {{time}}",
+        "reviewTheLastExercise": "Review the last exercise",
+        "savedOnYourPhoneWaiting": "Saved on your phone, waiting to sync.",
+        "sessionInProgress": "Session in progress",
+        "soreMuscles": "Sore muscles",
+        "startWorkout": "Start workout",
+        "theChosenMusclesStillNeed": "The chosen muscles still need to recover, or the filters exclude everything. Change muscles or aches above.",
+        "timeMusclesSupersetsAches": "Time, muscles, supersets, aches",
+        "tired": "Tired",
+        "todayIPreferTheAutomatic": "Today I prefer the automatic session",
+        "todaysExercises": "Today's exercises",
+        "trainersWeight": "Trainer's weight",
+        "under20KgUseA": "Under 20 kg: use a lighter bar.",
+        "updatedOn": ", updated on {{date}}.",
+        "weightChosenByYou": "Weight chosen by you",
+        "whatAreWeTraining": "What are we training?",
+        "withA20KgBar": "With a 20 kg bar{{missing}}",
+        "withSharpPainOrSwelling": "With sharp pain or swelling, don't train: see a doctor.",
+        "yes": "Yes",
+        "yourSession": "Your session"
+      },
+      "trainer": {
+        "best": "{{prefix}}Best {{best}}, {{sessions}}.",
+        "choosingTheFirstExercise": "Choosing the first exercise.",
+        "daysAWeekKg": "{{goal}}, {{level}}, {{days}} days a week, {{kg}} kg",
+        "daysAgo": "{{days}} days ago",
+        "discomfortInTheLast30": "Discomfort in the last 30 days",
+        "discomfortReportedInTheLast": "Discomfort reported in the last 14 days",
+        "doneInAdditionOrInstead": "Done in addition or instead: {{exercises}}.",
+        "estimatedOneRepMax": "Estimated one-rep max.",
+        "everyone": "Everyone",
+        "finished": "Finished: {{sets}}",
+        "fromTheProgrammeOf": "From the programme: {{done}} of {{total}}.",
+        "fromTo": "From {{from}} to {{to}} {{unit}}",
+        "hasntFilledInTheProfile": "Hasn't filled in the profile yet",
+        "inactiveForDays": "Inactive for {{days}} days",
+        "lastSignalAgoTheyMay": "Last signal {{time}} ago: they may be offline or taking a break.",
+        "lastWorkout": "Last workout {{date}}",
+        "lastWorkout2": "last workout",
+        "live": "Live",
+        "messages": "Messages",
+        "minute": "minute",
+        "newMessage": "new message",
+        "noExercisesLoggedYet": "No exercises logged yet.",
+        "noOneAssigned": "No one assigned",
+        "noProgrammeAutomaticWorkoutsAre": "No programme: automatic workouts are used.{{hint}}",
+        "noSessions": "No sessions.",
+        "noWorkoutsInTheLast": "No workouts in the last 60 days",
+        "notDone": "Not done: {{exercises}}.",
+        "notTrainingRightNow": "Not training right now.",
+        "peopleYouCoachForentra": "People you coach, FORENTRA",
+        "programme": "Programme",
+        "programmeLastEdited": "Programme: {{days}}. Last edited {{date}}.{{hint}}",
+        "progressByExercise": "Progress by exercise",
+        "reportedDiscomfortOnThisExercise": "Reported discomfort on this exercise.",
+        "reserve": "reserve {{value}}",
+        "resting": "Resting",
+        "sensitiveAreas": "Sensitive areas:",
+        "session": "session",
+        "sessionOf": "Session: {{done}} of {{total}}",
+        "setOf": "Set {{index}} of {{total}}{{hint}}",
+        "setsKgLifted": "{{exercises}}, {{sets}} sets, {{kg}} kg lifted",
+        "startedAgo": "{{title}}, started {{time}} ago. {{status}}",
+        "target": ", target {{target}}",
+        "this": "This",
+        "thisWeek": "{{people}}, {{trained}} {{verb}} this week",
+        "thisWeek2": "this week",
+        "toDo": "To do",
+        "today": "today",
+        "trained": "trained",
+        "trained2": "trained",
+        "trainingNow": "Training now{{exercise}}",
+        "trainingNowWatchLive": "Training now: watch live",
+        "updatedJustNow": "Updated just now.",
+        "weighIn": "weigh-in",
+        "weighIns": "weigh-ins",
+        "whenTheAdminAssignsYou": "When the admin assigns you a person, you'll find them here with their progress.",
+        "workoutFinishedYoullFindIt": "Workout finished. You'll find it in Overview, under Sessions.",
+        "workoutsIn4Weeks": "workouts in 4 weeks",
+        "workoutsPerWeek": "Workouts per week",
+        "yesterday": "yesterday",
+        "youHaveAnUnsavedDraft": "You have an unsaved draft.",
+        "youHaveUnsavedChanges": "You have unsaved changes."
+      },
+      "workout": {
+        "afterTheSetTapHow": "After the set, tap how many {{label}}",
+        "alternatives": "Alternatives",
+        "backToSession": "Back to session",
+        "chooseExercise": "Choose exercise",
+        "chooseTheFirstExerciseIll": "Choose the first exercise: I'll suggest weight and reps.",
+        "comfortable": "light",
+        "doAnotherSet": "Do another set",
+        "done": "Done: {{sets}}.",
+        "easy": "easy",
+        "editSets": "Edit sets",
+        "emptySessionNotSaved": "Empty session, not saved",
+        "endTheWorkout": "End the workout",
+        "enterTheRepsYouDid": "Enter the reps you did",
+        "exerciseNote": "Exercise note",
+        "exerciseOf": "Exercise {{index}} of {{total}}",
+        "exerciseSkipped": "Exercise skipped.",
+        "go": "Go",
+        "goRightAway": ": go right away",
+        "hard": "hard",
+        "iFeelDiscomfort": "I feel discomfort",
+        "iWontSuggestItFor": "I won't suggest it for two weeks. If the discomfort is mild, you can try:",
+        "justRight": "just right",
+        "kgLifted": "kg lifted",
+        "lastOfTheRoundRest": "Last of the round: rest after this set.",
+        "lastSetDone": "Last set done",
+        "lastTimeBest": "Last time ({{date}}): {{sets}}. Best: {{best}}.",
+        "lessRest": "Less rest",
+        "log": "Log",
+        "machineTaken": "Machine taken",
+        "maxedOut": "maxed out",
+        "moreRest": "More rest",
+        "newRecord": "New record:",
+        "next": "Next",
+        "next2": "Next {{set}}",
+        "nextExercise": "Next exercise",
+        "nextTime": "Next time",
+        "noHistoryForThisExercise": "No history for this exercise.",
+        "noSuitableAlternativeWithYour": "No suitable alternative with your equipment: move on to the next exercise.",
+        "noteSeat4WideGrip": "Note: seat 4, wide grip",
+        "painIsNotEffortStop": "Pain is not effort: stop this exercise. If it is sharp, with swelling, tingling or chest pain, end the workout and see a doctor; for chest pain or shortness of breath call 112.",
+        "ready": "Ready",
+        "recordsBroken": "Records broken:",
+        "reps": "{{reps}} reps",
+        "repsYouHadLeft": "reps you had left",
+        "rest": "Rest",
+        "restAtEndOfRound": "rest at end of round",
+        "restBetweenSets": "rest between sets",
+        "same": "same",
+        "sameMuscle": "Same muscle: {{muscle}}.",
+        "secondsInReserveStepsYou": "seconds-in-reserve steps you had left",
+        "setOf": "Set {{index}} of {{total}}",
+        "skip": "Skip",
+        "skipAndMoveOn": "Skip and move on",
+        "start": "Start",
+        "stopForAMoment": "Stop for a moment",
+        "suggested": "Suggested",
+        "suggested2": "Suggested: {{set}}",
+        "supersetOf": "Superset, {{index}} of {{total}}{{hint}}",
+        "thenRightAwayNoRest": "Then right away, no rest:",
+        "toAvoid": "To avoid:",
+        "trainersNote": "Trainer's note:",
+        "warmUp10RepsWith": "Warm-up: 10 reps with {{first}} kg, then 5 with {{second}} kg. They don't count in your history.",
+        "workoutFinished": "Workout finished"
+      }
+    },
+    "shared": {
+      "account": "Account",
+      "addExercise": "Add exercise",
+      "and": "and",
+      "backToTheApp": "Back to the app",
+      "bodyWeight": "Body weight",
+      "calendar": "Calendar",
+      "cancel": "Cancel",
+      "cancelTheSession": "Cancel the session",
+      "close": "Close",
+      "day": "Day",
+      "delete": "Delete",
+      "delete2": "Delete {{name}}?",
+      "discomfortReported": "Discomfort reported",
+      "done": "Done",
+      "energised": "Energised",
+      "everything": "Everything",
+      "exercise": "Exercise",
+      "exercise2": "exercise",
+      "exercises": "exercises",
+      "exercises2": "Exercises",
+      "feedbackAndReports": "Feedback and reports",
+      "finishWorkout": "Finish workout",
+      "freeWorkout": "Free workout",
+      "goal": "Goal",
+      "history": "History",
+      "illLetYouKnowWhen": "I'll let you know when someone you coach writes to you.",
+      "language": "Language",
+      "logOut": "Log out",
+      "message": "Message",
+      "minutes": "minutes",
+      "newMessages": "new messages",
+      "nextMonth": "Next month",
+      "noConnection": "No connection",
+      "none": "None",
+      "note": "Note",
+      "notifications": "Notifications",
+      "of": "{{done}} of {{total}}",
+      "people": "people",
+      "peopleYouCoach": "People you coach",
+      "person": "person",
+      "previousMonth": "Previous month",
+      "progress": "Progress",
+      "reactivate": "Reactivate",
+      "reply": "Reply:",
+      "reps": "reps",
+      "reps2": "reps",
+      "reserve": "Reserve",
+      "save": "Save",
+      "search": "Search",
+      "sections": "Sections",
+      "send": "Send",
+      "sessions": "sessions",
+      "sessions2": "Sessions",
+      "sets": "sets",
+      "sets2": "Sets",
+      "setsThisWeek": "Sets this week",
+      "skipExercise": "Skip exercise",
+      "skipped": "Skipped",
+      "strength3SessionsNeeded": "strength: 3 sessions needed",
+      "strengthSinceTheFirstTime": "strength since the first time",
+      "superset": "Superset",
+      "theChartNeedsAtLeast": "The chart needs at least two entries.",
+      "theStoryOfForentra": "The story of FORENTRA",
+      "today": "Today",
+      "train": "Train",
+      "trainer": "Trainer",
+      "trend": "Trend",
+      "user": "user",
+      "user2": "User",
+      "weighInHistory": "Weigh-in history",
+      "weight": "Weight",
+      "weight2": "weight",
+      "weightInKg": "Weight in kg",
+      "workout": "Workout",
+      "youHaveWorkoutsNotYet": "You have workouts not yet saved online: open the app with a connection, then log out.",
+      "youNeedAConnectionTry": "You need a connection. Try again.",
+      "yourPersonalisedTrainingPlatformFollow": "Your personalised training platform: follow your coach's programmes, log your performance and check your progress.",
+      "yourProfile": "Your profile"
+    },
+    "enums": {
+      "Muscle": {
+        "petto": "Chest",
+        "dorso": "Back",
+        "spalle": "Shoulders",
+        "bicipiti": "Biceps",
+        "tricipiti": "Triceps",
+        "quadricipiti": "Quads",
+        "femorali": "Hamstrings",
+        "glutei": "Glutes",
+        "adduttori": "Adductors",
+        "polpacci": "Calves",
+        "addome": "Abs",
+        "lombari": "Lower back"
+      },
+      "Equipment": {
+        "macchina": "Machines",
+        "cavi": "Cables",
+        "manubri": "Dumbbells",
+        "bilanciere": "Barbell",
+        "corpo": "Bodyweight",
+        "cardio": "Cardio"
+      },
+      "BodyArea": {
+        "spalle": "Shoulders",
+        "schiena": "Lower back",
+        "ginocchia": "Knees",
+        "gomiti": "Elbows and wrists",
+        "anche": "Pelvis and hips"
+      },
+      "Goal": {
+        "massa": "Muscle gain",
+        "forza": "Strength",
+        "dimagrimento": "Weight loss",
+        "salute": "Staying fit"
+      },
+      "Level": {
+        "0": "Beginner",
+        "1": "Intermediate",
+        "2": "Advanced"
+      },
+      "Focus": {
+        "full": "Full body",
+        "upper": "Upper body",
+        "lower": "Lower body",
+        "push": "Push",
+        "pull": "Pull",
+        "legs": "Legs"
+      },
+      "SessionTitle": {
+        "free": "Free workout",
+        "workout": "Workout"
+      },
+      "Unit": {
+        "sec": "seconds",
+        "rip": "reps",
+        "min": "minutes",
+        "kg": "kg"
+      },
+      "Measure": {
+        "kg": "Weight (kg)",
+        "vita": "Waist (cm)",
+        "petto": "Chest (cm)",
+        "braccio": "Arm (cm)",
+        "coscia": "Thigh (cm)"
+      },
+      "CardioSetting": {
+        "livello": "level",
+        "v": "km/h",
+        "p": "incline %"
+      },
+      "Role": {
+        "user": "User",
+        "trainer": "Trainer",
+        "admin": "Admin"
+      },
+      "AuditAction": {
+        "create": "Account created",
+        "disable": "Deactivated",
+        "enable": "Reactivated",
+        "rename": "Username changed",
+        "reset": "New temporary password",
+        "revoke": "Logged out everywhere",
+        "role": "Role changed",
+        "trainer": "Trainer assigned",
+        "delete": "Account deleted"
+      },
+      "TicketKind": {
+        "problema": "Problem",
+        "idea": "Idea",
+        "altro": "Other"
+      },
+      "TicketHint": {
+        "problema": "What were you doing and what happened?",
+        "idea": "What would you like to see in the app?",
+        "altro": "Write here"
+      }
+    },
+    "apiErrors": {
+      "generic": "Something went wrong",
+      "loginRequired": "You need to sign in",
+      "passwordChangeRequired": "Change the temporary password first",
+      "forbidden": "You don't have permission for this page",
+      "unavailable": "Service unavailable. Try again shortly.",
+      "missingSecret": "SESSION_SECRET (at least 32 characters) is missing on Vercel.",
+      "badAdminEnv": "ADMIN_PASSWORD must have at least 10 characters and ADMIN_USER only letters, numbers, dot, hyphen.",
+      "invalidRequest": "Invalid request",
+      "invalidData": "Invalid data",
+      "tooManyAttempts": "Too many attempts. Try again in 15 minutes.",
+      "tooManyRequests": "Too many requests: try again later",
+      "tempPasswordExpired": "Temporary password expired: ask the administrator for a new one",
+      "badCredentials": "Wrong username or password",
+      "passwordTooShort": "The new password must have at least 10 characters",
+      "wrongPassword": "The current password is wrong",
+      "samePassword": "Choose a password different from the current one",
+      "pushUnsupported": "This device can't receive notifications",
+      "personNotFound": "Person not found",
+      "noTrainer": "You don't have a trainer assigned",
+      "messageLength": "The message must have 1 to 2000 characters",
+      "tooManyMessages": "Too many messages: try again in a few minutes",
+      "ticketTooShort": "Choose the type and write at least a few words",
+      "tooManyTickets": "You've sent many reports: try again in an hour",
+      "ticketNotFound": "Report not found",
+      "invalidProgram": "Invalid programme: check sets, reps and rest times",
+      "otherUserSession": "Session of another user",
+      "storageFull": "Storage full",
+      "invalidUsername": "Username: 3 to 32 characters, only letters, numbers, dot, hyphen",
+      "invalidRoleOrTrainer": "Invalid role or trainer",
+      "usernameTaken": "This username already exists",
+      "ownAccountLimits": "On your own account you can only change name and trainer",
+      "invalidTrainer": "Invalid trainer",
+      "userNotFound": "User not found",
+      "cannotDelete": "You can't delete this account",
+      "invalidLang": "Invalid language"
+    },
+    "exercises": {
+      "chestpress": {
+        "name": "Chest press",
+        "phases": [
+          "Push, breathe out",
+          "Return slowly, breathe in"
+        ],
+        "setup": "Raise the seat until the handles are at mid-chest. Feet flat on the floor, back and head on the backrest.",
+        "steps": [
+          "Bring your shoulder blades back and down, against the backrest.",
+          "Push forward without locking your elbows.",
+          "Return in 2-3 seconds, until your hands are close to your chest."
+        ],
+        "mistakes": [
+          {
+            "title": "Back coming off",
+            "fix": "Keep your shoulder blades glued. If you can't, drop one plate."
+          },
+          {
+            "title": "Handles too high",
+            "fix": "Adjust the seat: your hands must be below shoulder line."
+          },
+          {
+            "title": "Elbows flared at 90°",
+            "fix": "Keep them slightly below your shoulders, about 45-60° from your torso."
+          }
+        ],
+        "wrong": "Back off the backrest"
+      },
+      "incline": {
+        "name": "Incline chest press machine",
+        "phases": [
+          "Push up, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Set the seat so the handles start at your upper chest.",
+        "steps": [
+          "Chest up, shoulder blades squeezed.",
+          "Push up and slightly forward.",
+          "Lower with control until you brush your chest."
+        ],
+        "mistakes": [
+          {
+            "title": "Shoulders up to your ears",
+            "fix": "Lower your shoulders before every set."
+          },
+          {
+            "title": "Back arched too much",
+            "fix": "Keep your hips on the seat and your abs tight."
+          },
+          {
+            "title": "Bouncing at the bottom",
+            "fix": "Stop for a moment before pushing."
+          }
+        ],
+        "wrong": "Hips lifted, back arched"
+      },
+      "pecdeck": {
+        "name": "Pec deck",
+        "phases": [
+          "Close, breathe out",
+          "Open slowly, breathe in"
+        ],
+        "setup": "Seat at the height where the handles line up with your shoulders.",
+        "steps": [
+          "Back still and chest up.",
+          "Bring your hands in front of your chest with elbows slightly bent, squeeze for a second.",
+          "Open slowly without going past shoulder line."
+        ],
+        "mistakes": [
+          {
+            "title": "Elbows dropping",
+            "fix": "Keep them at shoulder height or just below."
+          },
+          {
+            "title": "Opening too wide",
+            "fix": "Stop when you feel your chest stretch, with no pain at the front of the shoulder."
+          },
+          {
+            "title": "Pushing with your hands",
+            "fix": "Think about closing with your elbows."
+          }
+        ],
+        "wrong": "Elbows dropping"
+      },
+      "bench": {
+        "name": "Barbell bench press",
+        "phases": [
+          "Push, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Eyes under the bar, feet planted. Use collars and ask for a spotter or safeties when the weight is demanding.",
+        "steps": [
+          "Shoulder blades tight and low, small natural arch.",
+          "Lower until you brush your lower chest.",
+          "Push up and slightly towards your face."
+        ],
+        "mistakes": [
+          {
+            "title": "Hips lifting",
+            "fix": "Lower the weight and push with your feet without lifting up."
+          },
+          {
+            "title": "Bent wrists",
+            "fix": "Bar over your wrist, not on your fingers."
+          },
+          {
+            "title": "Bouncing off your chest",
+            "fix": "Touch with control and push again."
+          }
+        ],
+        "wrong": "Hips off the bench"
+      },
+      "dbbench": {
+        "name": "Dumbbell bench press",
+        "phases": [
+          "Push, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Rest the dumbbells on your thighs, then lie back guiding them with your knees.",
+        "steps": [
+          "Shoulder blades tight, feet on the floor.",
+          "Lower with your elbows about 45° from your torso.",
+          "Push without banging the dumbbells together."
+        ],
+        "mistakes": [
+          {
+            "title": "Going down too far",
+            "fix": "Stop when your elbows are just below the bench."
+          },
+          {
+            "title": "Dumbbells wobbling",
+            "fix": "Lower the weight and slow the descent."
+          },
+          {
+            "title": "Hips lifted",
+            "fix": "Push with your feet, but stay on the bench."
+          }
+        ],
+        "wrong": "Going down too far"
+      },
+      "latpull": {
+        "name": "Lat pulldown",
+        "phases": [
+          "Pull down, breathe out",
+          "Rise slowly, breathe in"
+        ],
+        "setup": "Lock your thighs under the roller. Grip slightly wider than your shoulders.",
+        "steps": [
+          "First lower your shoulders, then bend your elbows.",
+          "Bring the bar towards your upper chest.",
+          "Rise until your arms are straight, without letting go of the tension."
+        ],
+        "mistakes": [
+          {
+            "title": "Torso swinging",
+            "fix": "Stay almost upright. If you have to swing, the weight is too much."
+          },
+          {
+            "title": "Bar behind your neck",
+            "fix": "Always pull it in front of your face."
+          },
+          {
+            "title": "Arms only",
+            "fix": "Think of putting your elbows in your pockets."
+          }
+        ],
+        "wrong": "Torso thrown backwards"
+      },
+      "seatedrow": {
+        "name": "Seated cable row",
+        "phases": [
+          "Pull to your navel, breathe out",
+          "Extend slowly, breathe in"
+        ],
+        "setup": "Feet on the platforms, knees soft, back straight before lifting the weight.",
+        "steps": [
+          "Chest up, shoulders down.",
+          "Pull towards your navel, squeezing your shoulder blades.",
+          "Extend your arms keeping your torso still."
+        ],
+        "mistakes": [
+          {
+            "title": "Back rocking back and forth",
+            "fix": "Move only your arms and shoulder blades."
+          },
+          {
+            "title": "Shoulders raised",
+            "fix": "Move your shoulders away from your ears."
+          },
+          {
+            "title": "Rounded back in the stretch",
+            "fix": "Stop before you lose the straight position."
+          }
+        ],
+        "wrong": "Torso swinging"
+      },
+      "rowmachine": {
+        "name": "Chest-supported row",
+        "phases": [
+          "Pull, breathe out",
+          "Extend slowly, breathe in"
+        ],
+        "setup": "Chest on the support, seat set so the handles are at the lower sternum.",
+        "steps": [
+          "Stay in contact with the pad.",
+          "Pull your elbows back and squeeze your shoulder blades.",
+          "Extend with control, without letting the weights touch."
+        ],
+        "mistakes": [
+          {
+            "title": "Chest coming off",
+            "fix": "Go lighter: the pad is there to keep your torso still."
+          },
+          {
+            "title": "Shoulders raised",
+            "fix": "Keep your neck long."
+          },
+          {
+            "title": "Short movement",
+            "fix": "Fully extend your arms on every rep."
+          }
+        ],
+        "wrong": "Chest off the pad"
+      },
+      "dbrow": {
+        "name": "Dumbbell row",
+        "phases": [
+          "Pull towards your hip, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Knee and hand of the same side on the bench, back almost parallel to the floor. Do the same number per side.",
+        "steps": [
+          "Neck in line with your back.",
+          "Bring your elbow towards your hip.",
+          "Lower until your arm is straight."
+        ],
+        "mistakes": [
+          {
+            "title": "Torso rotating",
+            "fix": "Keep your shoulders parallel to the floor."
+          },
+          {
+            "title": "Pulling towards your shoulder",
+            "fix": "The dumbbell goes towards your hip."
+          },
+          {
+            "title": "Rounded back",
+            "fix": "Chest out and abs tight."
+          }
+        ],
+        "wrong": "Rounded back"
+      },
+      "shoulderpress": {
+        "name": "Shoulder press",
+        "phases": [
+          "Push up, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Handles at ear height or slightly below. Back supported.",
+        "steps": [
+          "Abs tight, ribs down.",
+          "Push up without locking your elbows.",
+          "Lower to chin height."
+        ],
+        "mistakes": [
+          {
+            "title": "Arched back",
+            "fix": "Tighten your abs and lower the weight."
+          },
+          {
+            "title": "Head forward",
+            "fix": "Keep it on the backrest."
+          },
+          {
+            "title": "Going down too low",
+            "fix": "Stop if you feel discomfort at the front of the shoulder."
+          }
+        ],
+        "wrong": "Arched back"
+      },
+      "dbpress": {
+        "name": "Dumbbell shoulder press",
+        "phases": [
+          "Push up, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Bench almost upright. Bring the dumbbells up with the help of your knees.",
+        "steps": [
+          "Elbows slightly forward.",
+          "Push upwards, wrists over elbows.",
+          "Lower to your ears."
+        ],
+        "mistakes": [
+          {
+            "title": "Arched back",
+            "fix": "Ribs down, glutes tight."
+          },
+          {
+            "title": "Elbows too far back",
+            "fix": "Bring them slightly in front of your torso."
+          },
+          {
+            "title": "Swinging with your legs",
+            "fix": "If you need momentum, lower the weight."
+          }
+        ],
+        "wrong": "Arched back"
+      },
+      "lateral": {
+        "name": "Lateral raises",
+        "phases": [
+          "Raise, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Standing, dumbbells at your sides, elbows slightly bent.",
+        "steps": [
+          "Lead the movement with your elbows.",
+          "Stop when your arms are parallel to the floor.",
+          "Lower in 2-3 seconds."
+        ],
+        "mistakes": [
+          {
+            "title": "Hands above your shoulders",
+            "fix": "Stop at shoulder height."
+          },
+          {
+            "title": "Swinging with your torso",
+            "fix": "Stay still and lower the weight."
+          },
+          {
+            "title": "Shoulders raised",
+            "fix": "Think of moving your hands away, not up."
+          }
+        ],
+        "wrong": "Arms past shoulder line"
+      },
+      "reversefly": {
+        "name": "Reverse pec deck",
+        "phases": [
+          "Open, breathe out",
+          "Close slowly, breathe in"
+        ],
+        "setup": "Chest against the pad, handles at shoulder height.",
+        "steps": [
+          "Arms almost straight.",
+          "Open outwards to shoulder line.",
+          "Close slowly without letting the weights touch."
+        ],
+        "mistakes": [
+          {
+            "title": "Shoulders raised",
+            "fix": "Lower them before opening."
+          },
+          {
+            "title": "Jerky start",
+            "fix": "Start gently, the weight should be light."
+          },
+          {
+            "title": "Chest off the pad",
+            "fix": "Stay on the pad for the whole set."
+          }
+        ],
+        "wrong": "Shoulders up to your ears"
+      },
+      "dbcurl": {
+        "name": "Dumbbell curl",
+        "phases": [
+          "Go up, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Standing, elbows close to your sides, palms forward.",
+        "steps": [
+          "Elbows still, wrists straight.",
+          "Go up until your biceps is fully contracted.",
+          "Lower until your arm is straight."
+        ],
+        "mistakes": [
+          {
+            "title": "Swinging with your back",
+            "fix": "Stay still: if you swing, lower the weight."
+          },
+          {
+            "title": "Elbows forward",
+            "fix": "Keep them fixed at your sides."
+          },
+          {
+            "title": "Fast descent",
+            "fix": "Count to three."
+          }
+        ],
+        "wrong": "Swinging with your back"
+      },
+      "cablecurl": {
+        "name": "Cable curl",
+        "phases": [
+          "Go up, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Pulley low, one step back, elbows at your sides.",
+        "steps": [
+          "Torso straight and still.",
+          "Bend your elbows until contracted.",
+          "Lower while resisting the cable."
+        ],
+        "mistakes": [
+          {
+            "title": "Elbows moving",
+            "fix": "Lock them at your sides."
+          },
+          {
+            "title": "Torso leaning back",
+            "fix": "Lower the weight."
+          },
+          {
+            "title": "Bent wrists",
+            "fix": "Keep them in line with your forearm."
+          }
+        ],
+        "wrong": "Torso thrown back"
+      },
+      "preacher": {
+        "name": "Machine curl",
+        "phases": [
+          "Go up, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Armpits against the pad, elbows lined up with the machine's pivot.",
+        "steps": [
+          "Arms still on the pad.",
+          "Bend until contracted.",
+          "Lower until your arms are almost straight."
+        ],
+        "mistakes": [
+          {
+            "title": "Elbows lifting",
+            "fix": "Keep the whole arm supported."
+          },
+          {
+            "title": "Snapping into extension",
+            "fix": "Slow down over the last few centimetres."
+          },
+          {
+            "title": "Wrong seat height",
+            "fix": "Your elbow must line up with the pivot."
+          }
+        ],
+        "wrong": "Elbows off the pad"
+      },
+      "pushdown": {
+        "name": "Cable pushdown",
+        "phases": [
+          "Push down, breathe out",
+          "Rise slowly, breathe in"
+        ],
+        "setup": "Pulley high, elbows at your sides, torso slightly leaning.",
+        "steps": [
+          "Elbows fixed.",
+          "Extend your arms and squeeze for a second.",
+          "Rise to about 90°."
+        ],
+        "mistakes": [
+          {
+            "title": "Elbows flaring out",
+            "fix": "Keep them tight to your torso."
+          },
+          {
+            "title": "Pushing with your shoulders",
+            "fix": "Move only your forearms."
+          },
+          {
+            "title": "Coming up too high",
+            "fix": "Stop when your forearm is parallel to the floor."
+          }
+        ],
+        "wrong": "Elbows drifting forward"
+      },
+      "overhead": {
+        "name": "Overhead extensions",
+        "phases": [
+          "Extend, breathe out",
+          "Bend slowly, breathe in"
+        ],
+        "setup": "Pulley high, back to the cable, rope behind your neck. One foot forward and torso slightly leaning.",
+        "steps": [
+          "Elbows close to your head.",
+          "Extend your arms upwards.",
+          "Return until you feel your triceps stretch."
+        ],
+        "mistakes": [
+          {
+            "title": "Arched back",
+            "fix": "Tighten your abs and glutes."
+          },
+          {
+            "title": "Elbows wide",
+            "fix": "Keep them pointing forward."
+          },
+          {
+            "title": "Too much weight",
+            "fix": "Your shoulder must stay still."
+          }
+        ],
+        "wrong": "Arched back"
+      },
+      "legpress": {
+        "name": "45° leg press",
+        "phases": [
+          "Push, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Backrest set so your pelvis stays flat. Feet shoulder-width apart, mid-platform. Learn where the safeties are.",
+        "steps": [
+          "Release the safeties with your legs almost straight.",
+          "Lower as long as your pelvis stays still on the seat.",
+          "Push with your whole foot, without locking your knees."
+        ],
+        "mistakes": [
+          {
+            "title": "Pelvis lifting off",
+            "fix": "Don't go as low: your lower back must stay supported."
+          },
+          {
+            "title": "Knees locked at the top",
+            "fix": "Keep a slight bend."
+          },
+          {
+            "title": "Knees caving in",
+            "fix": "Push them in line with your toes."
+          }
+        ],
+        "wrong": "Pelvis lifting off the seat"
+      },
+      "hack": {
+        "name": "Hack squat",
+        "phases": [
+          "Go up, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Shoulders under the pads, back flat, feet slightly forward.",
+        "steps": [
+          "Release the safeties and keep your abs tight.",
+          "Lower with control to about 90° or as far as you stay stable.",
+          "Push with your whole foot."
+        ],
+        "mistakes": [
+          {
+            "title": "Heels lifting",
+            "fix": "Move your feet further forward on the platform."
+          },
+          {
+            "title": "Knees caving in",
+            "fix": "Line them up with your toes."
+          },
+          {
+            "title": "Back off the pad",
+            "fix": "Reduce depth or weight."
+          }
+        ],
+        "wrong": "Heels lifted"
+      },
+      "squat": {
+        "name": "Barbell squat",
+        "phases": [
+          "Go up, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Bar on your traps, safeties just below the lowest point. Feet shoulder-width apart.",
+        "steps": [
+          "Breathe in and brace your abs.",
+          "Sit back and down, chest up.",
+          "Rise by pushing your whole foot into the floor."
+        ],
+        "mistakes": [
+          {
+            "title": "Torso collapsing",
+            "fix": "Chest up and a lighter weight."
+          },
+          {
+            "title": "Heels lifted",
+            "fix": "Weight over mid-foot."
+          },
+          {
+            "title": "Knees caving in",
+            "fix": "Push them outwards, in line with your toes."
+          }
+        ],
+        "wrong": "Torso collapsing forward"
+      },
+      "goblet": {
+        "name": "Goblet squat",
+        "phases": [
+          "Go up, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "A single dumbbell held vertically against your chest, elbows under it.",
+        "steps": [
+          "Feet shoulder-width apart, toes slightly out.",
+          "Lower between your legs with your chest up.",
+          "Rise by pushing the floor away."
+        ],
+        "mistakes": [
+          {
+            "title": "Dumbbell away from your chest",
+            "fix": "Keep it in contact."
+          },
+          {
+            "title": "Rounded back",
+            "fix": "Reduce the depth."
+          },
+          {
+            "title": "Heels lifted",
+            "fix": "Bring the weight over mid-foot."
+          }
+        ],
+        "wrong": "Rounded back and low chest"
+      },
+      "legext": {
+        "name": "Leg extension",
+        "phases": [
+          "Extend, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Knee lined up with the machine's pivot, roller just above the top of your foot.",
+        "steps": [
+          "Pelvis still, hands on the handles.",
+          "Extend and squeeze for a second.",
+          "Lower in 3 seconds."
+        ],
+        "mistakes": [
+          {
+            "title": "Pelvis lifting",
+            "fix": "Hold the handles and lower the weight."
+          },
+          {
+            "title": "Kicking with momentum",
+            "fix": "Start from a dead stop."
+          },
+          {
+            "title": "Pivot not lined up",
+            "fix": "Adjust the backrest until your knee matches it."
+          }
+        ],
+        "wrong": "Pelvis rising off the seat"
+      },
+      "legcurl": {
+        "name": "Seated leg curl",
+        "phases": [
+          "Bend, breathe out",
+          "Return slowly, breathe in"
+        ],
+        "setup": "Knee at the pivot, roller above your heel, pad firm on your thighs.",
+        "steps": [
+          "Back supported.",
+          "Bring your heels under the seat.",
+          "Return slowly until almost straight."
+        ],
+        "mistakes": [
+          {
+            "title": "Pelvis forward",
+            "fix": "Stay against the backrest."
+          },
+          {
+            "title": "Fast return",
+            "fix": "Control it for 3 seconds."
+          },
+          {
+            "title": "Partial movement",
+            "fix": "Less weight, full range."
+          }
+        ],
+        "wrong": "Pelvis sliding forward"
+      },
+      "lyingcurl": {
+        "name": "Lying leg curl",
+        "phases": [
+          "Bend, breathe out",
+          "Return slowly, breathe in"
+        ],
+        "setup": "Knees just off the pad, roller above your heel.",
+        "steps": [
+          "Pelvis pressed into the pad.",
+          "Bring your heels towards your glutes.",
+          "Lower slowly."
+        ],
+        "mistakes": [
+          {
+            "title": "Pelvis lifting",
+            "fix": "Press your hips into the pad and lower the weight."
+          },
+          {
+            "title": "Momentum",
+            "fix": "Start from a dead stop."
+          },
+          {
+            "title": "Tense neck",
+            "fix": "Rest your head sideways or keep your eyes down."
+          }
+        ],
+        "wrong": "Pelvis lifting"
+      },
+      "rdl": {
+        "name": "Dumbbell Romanian deadlift",
+        "phases": [
+          "Go up, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Standing, dumbbells in front of your thighs, knees soft.",
+        "steps": [
+          "Push your hips back, back straight.",
+          "Lower until you feel the stretch behind your thighs.",
+          "Rise by pushing your hips forward."
+        ],
+        "mistakes": [
+          {
+            "title": "Rounded back",
+            "fix": "Stop earlier and keep your chest up."
+          },
+          {
+            "title": "Turns into a squat",
+            "fix": "Knees bend only a little: the hips do the moving."
+          },
+          {
+            "title": "Dumbbells too far away",
+            "fix": "Slide them close to your legs."
+          }
+        ],
+        "wrong": "Rounded back"
+      },
+      "hipthrust": {
+        "name": "Hip thrust",
+        "phases": [
+          "Drive your hips up, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Edge of the bench under your shoulder blades, padded bar on your hips.",
+        "steps": [
+          "Chin towards your chest, feet flat.",
+          "Rise until your torso and thighs are in line, with shins vertical.",
+          "Squeeze your glutes for a second and lower."
+        ],
+        "mistakes": [
+          {
+            "title": "Back overextended at the top",
+            "fix": "Stop in line, ribs down."
+          },
+          {
+            "title": "Feet too far away",
+            "fix": "At the top your shins must be vertical."
+          },
+          {
+            "title": "Pushing through your toes",
+            "fix": "Push through your heels."
+          }
+        ],
+        "wrong": "Overextended back, too high"
+      },
+      "abductor": {
+        "name": "Abductor machine",
+        "phases": [
+          "Open, breathe out",
+          "Close slowly, breathe in"
+        ],
+        "setup": "Back supported, pads outside your knees.",
+        "steps": [
+          "Pelvis still.",
+          "Open your legs and hold for a second.",
+          "Close without letting the weights touch."
+        ],
+        "mistakes": [
+          {
+            "title": "Torso shifting",
+            "fix": "Hold the handles and stay centred."
+          },
+          {
+            "title": "Bouncing",
+            "fix": "Slow down the closing."
+          },
+          {
+            "title": "Too much weight",
+            "fix": "Prefer a wide, controlled opening."
+          }
+        ],
+        "wrong": "Torso shifting sideways"
+      },
+      "adductor": {
+        "name": "Adductor machine",
+        "phases": [
+          "Close, breathe out",
+          "Open slowly, breathe in"
+        ],
+        "setup": "Set the starting opening: a light stretch, never pain.",
+        "steps": [
+          "Back on the backrest.",
+          "Close your legs and squeeze.",
+          "Open slowly."
+        ],
+        "mistakes": [
+          {
+            "title": "Opening too wide",
+            "fix": "Start from a comfortable angle."
+          },
+          {
+            "title": "Snapping back",
+            "fix": "Resist for 3 seconds."
+          },
+          {
+            "title": "Torso leaning",
+            "fix": "Stay centred on the seat."
+          }
+        ],
+        "wrong": "Opening too wide, torso leaning"
+      },
+      "calf": {
+        "name": "Standing calf raise",
+        "phases": [
+          "Rise onto your toes, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Balls of your feet on the step, heels free, shoulders under the pads.",
+        "steps": [
+          "Knees almost straight.",
+          "Rise as high as you can and hold for a second.",
+          "Lower until your heel is below the step."
+        ],
+        "mistakes": [
+          {
+            "title": "Bouncing at the bottom",
+            "fix": "Pause in the stretched position."
+          },
+          {
+            "title": "Knees bending",
+            "fix": "Keep them still."
+          },
+          {
+            "title": "Rising halfway",
+            "fix": "Less weight, full movement."
+          }
+        ],
+        "wrong": "Knees bending"
+      },
+      "seatedcalf": {
+        "name": "Seated calf raise",
+        "phases": [
+          "Rise onto your toes, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Pad just above your knees, balls of your feet on the platform.",
+        "steps": [
+          "Release the lever.",
+          "Rise onto your toes and squeeze.",
+          "Lower slowly below platform level."
+        ],
+        "mistakes": [
+          {
+            "title": "Bouncing",
+            "fix": "Pause for a second at the bottom."
+          },
+          {
+            "title": "Pulling with your arms",
+            "fix": "Your hands are only for stability."
+          },
+          {
+            "title": "Pad on your kneecap",
+            "fix": "Move it onto your thigh."
+          }
+        ],
+        "wrong": "Pulling the lever with your arms"
+      },
+      "crunch": {
+        "name": "Crunch machine",
+        "phases": [
+          "Close, breathe out",
+          "Return slowly, breathe in"
+        ],
+        "setup": "Pivot at navel height, feet still.",
+        "steps": [
+          "Breathe out and bring your ribs towards your pelvis.",
+          "Squeeze for a second.",
+          "Return slowly without resting the weights."
+        ],
+        "mistakes": [
+          {
+            "title": "Pulling with your arms",
+            "fix": "Your hands only follow along."
+          },
+          {
+            "title": "Bending from your hips",
+            "fix": "Curl your back, don't lean."
+          },
+          {
+            "title": "Holding your breath",
+            "fix": "Breathe out as you close."
+          }
+        ],
+        "wrong": "Pulling with your arms, stiff back"
+      },
+      "legraise": {
+        "name": "Knee raises",
+        "phases": [
+          "Raise your knees, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Forearms on the pads, back supported.",
+        "steps": [
+          "Shoulders low and still.",
+          "Bring your knees towards your chest, tilting your pelvis.",
+          "Lower without swinging."
+        ],
+        "mistakes": [
+          {
+            "title": "Swinging",
+            "fix": "Stop at the bottom before starting again."
+          },
+          {
+            "title": "Back arching",
+            "fix": "Raise only as far as you have control."
+          },
+          {
+            "title": "Shoulders giving way",
+            "fix": "Press your forearms into the pads."
+          }
+        ],
+        "wrong": "Body swinging"
+      },
+      "plank": {
+        "name": "Plank",
+        "phases": [
+          "Breathe and hold",
+          "Breathe and hold"
+        ],
+        "setup": "Elbows under your shoulders, forearms on the floor.",
+        "steps": [
+          "Body in line from head to heels.",
+          "Tighten your abs and glutes.",
+          "Breathe steadily."
+        ],
+        "mistakes": [
+          {
+            "title": "Hips sagging",
+            "fix": "End the set when you can't hold it."
+          },
+          {
+            "title": "Hips too high",
+            "fix": "Lower them to body line."
+          },
+          {
+            "title": "Holding your breath",
+            "fix": "Short, regular breaths."
+          }
+        ],
+        "wrong": "Hips sagging"
+      },
+      "backext": {
+        "name": "Back extensions",
+        "phases": [
+          "Go up, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Edge of the pad below your hips, ankles locked.",
+        "steps": [
+          "Arms crossed on your chest, neck neutral.",
+          "Lower by bending at the hips.",
+          "Rise until your torso and legs are in line."
+        ],
+        "mistakes": [
+          {
+            "title": "Going past body line",
+            "fix": "Stop straight, don't arch."
+          },
+          {
+            "title": "Jerking upwards",
+            "fix": "Use your glutes and hamstrings, slowly."
+          },
+          {
+            "title": "Neck bent back",
+            "fix": "Look at the floor in front of you."
+          }
+        ],
+        "wrong": "Back past the body line"
+      },
+      "tbar": {
+        "name": "Chest-supported T-bar row",
+        "phases": [
+          "Pull, breathe out",
+          "Extend slowly, breathe in"
+        ],
+        "setup": "Set the pad so your sternum is at the top edge. Feet firmly on the platform, legs almost straight.",
+        "steps": [
+          "Chest always glued to the pad.",
+          "Pull your elbows back and squeeze your shoulder blades for a second.",
+          "Lower slowly until your arms are straight."
+        ],
+        "mistakes": [
+          {
+            "title": "Chest coming off",
+            "fix": "Go lighter: if you rise up, you're pulling with your lower back."
+          },
+          {
+            "title": "Neck bent back",
+            "fix": "Look at the floor in front of you."
+          },
+          {
+            "title": "Jerk at the start",
+            "fix": "Start gently, especially with heavy plates."
+          }
+        ],
+        "wrong": "Chest lifting off the pad"
+      },
+      "inclbar": {
+        "name": "Incline barbell bench press",
+        "phases": [
+          "Push, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Bench at 30-40°. Eyes under the bar, safeties set. With demanding weights use a spotter.",
+        "steps": [
+          "Shoulder blades tight and low, feet on the floor.",
+          "Lower to your upper chest, forearms vertical.",
+          "Push up, over your shoulders."
+        ],
+        "mistakes": [
+          {
+            "title": "Hips lifting",
+            "fix": "It becomes a flat bench press: lower the weight."
+          },
+          {
+            "title": "Bench too upright",
+            "fix": "Past 45° it's mostly your shoulders working."
+          },
+          {
+            "title": "Bar too low on your chest",
+            "fix": "Touch just below your collarbones."
+          }
+        ],
+        "wrong": "Hips lifted off the bench"
+      },
+      "incldb": {
+        "name": "Incline dumbbell bench press",
+        "phases": [
+          "Push, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Bench at 30-40°. Bring the dumbbells up with the help of your knees.",
+        "steps": [
+          "Shoulder blades tight, chest up.",
+          "Lower with your elbows slightly tucked towards your torso.",
+          "Push over your shoulders without banging the dumbbells."
+        ],
+        "mistakes": [
+          {
+            "title": "Going down too far",
+            "fix": "Stop when your elbows are just below your torso."
+          },
+          {
+            "title": "Back arched too much",
+            "fix": "Keep your hips on the bench."
+          },
+          {
+            "title": "Bent wrists",
+            "fix": "Dumbbell in line with your forearm."
+          }
+        ],
+        "wrong": "Going down too far"
+      },
+      "cablefly": {
+        "name": "Cable flyes",
+        "phases": [
+          "Close, breathe out",
+          "Open slowly, breathe in"
+        ],
+        "setup": "Pulleys high, one step forward, torso slightly leaning.",
+        "steps": [
+          "Elbows slightly bent and still.",
+          "Bring your hands in front of your pelvis and squeeze your chest.",
+          "Open slowly to shoulder line."
+        ],
+        "mistakes": [
+          {
+            "title": "Elbows bending",
+            "fix": "It becomes a press: lower the weight and lock the angle."
+          },
+          {
+            "title": "Opening past your shoulders",
+            "fix": "Stop earlier, without straining the front of your shoulder."
+          },
+          {
+            "title": "Torso swaying",
+            "fix": "One foot forward and abs tight."
+          }
+        ],
+        "wrong": "Elbows bending too much"
+      },
+      "latclose": {
+        "name": "Close-grip lat pulldown",
+        "phases": [
+          "Pull down, breathe out",
+          "Rise slowly, breathe in"
+        ],
+        "setup": "Attach the V-handle. Thighs locked under the roller.",
+        "steps": [
+          "Shoulders down before pulling.",
+          "Bring the handle towards your upper chest, elbows close to your torso.",
+          "Rise until your arms are straight."
+        ],
+        "mistakes": [
+          {
+            "title": "Torso swinging",
+            "fix": "Stay almost upright."
+          },
+          {
+            "title": "Shoulders up to your ears",
+            "fix": "Lower them at the start of each rep."
+          },
+          {
+            "title": "Rising too fast",
+            "fix": "Count to three."
+          }
+        ],
+        "wrong": "Torso thrown backwards"
+      },
+      "latrev": {
+        "name": "Reverse-grip lat pulldown",
+        "phases": [
+          "Pull down, breathe out",
+          "Rise slowly, breathe in"
+        ],
+        "setup": "Palms facing you, hands shoulder-width apart. Thighs locked.",
+        "steps": [
+          "Chest up.",
+          "Pull bringing your elbows towards your sides.",
+          "Rise slowly without lifting your shoulders."
+        ],
+        "mistakes": [
+          {
+            "title": "Pulling only with your biceps",
+            "fix": "Think of pushing your elbows down."
+          },
+          {
+            "title": "Torso leaning back",
+            "fix": "Lower the weight."
+          },
+          {
+            "title": "Bent wrists",
+            "fix": "Keep them in line with your forearm."
+          }
+        ],
+        "wrong": "Rounded back, shoulders forward"
+      },
+      "platefront": {
+        "name": "Plate front raises",
+        "phases": [
+          "Raise, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Hold the plate by its sides, like a steering wheel, arms in front of your thighs. The weight is that of the plate.",
+        "steps": [
+          "Elbows slightly bent, abs tight.",
+          "Raise to shoulder height.",
+          "Lower in 2-3 seconds without resting on your thighs."
+        ],
+        "mistakes": [
+          {
+            "title": "Swinging with your back",
+            "fix": "If you have to arch, take a lighter plate."
+          },
+          {
+            "title": "Plate above your head",
+            "fix": "Stop at shoulder height."
+          },
+          {
+            "title": "Letting it drop",
+            "fix": "Guide the plate all the way down."
+          }
+        ],
+        "wrong": "Swinging with your back"
+      },
+      "facepull": {
+        "name": "Cable face pull",
+        "phases": [
+          "Pull to your face, breathe out",
+          "Return slowly, breathe in"
+        ],
+        "setup": "Pulley at face height, rope, one step back.",
+        "steps": [
+          "Elbows high, in line with your shoulders.",
+          "Pull the rope towards your forehead, opening your hands.",
+          "Return slowly without losing your posture."
+        ],
+        "mistakes": [
+          {
+            "title": "Elbows low",
+            "fix": "Raise them: they must be at shoulder height."
+          },
+          {
+            "title": "Too much weight",
+            "fix": "If you lose balance, go lighter."
+          },
+          {
+            "title": "Head forward",
+            "fix": "Bring the rope to your face, not the other way round."
+          }
+        ],
+        "wrong": "Elbows too low"
+      },
+      "hammer": {
+        "name": "Hammer curl",
+        "phases": [
+          "Go up, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Standing, palms facing each other, elbows at your sides.",
+        "steps": [
+          "Thumbs up for the whole movement.",
+          "Go up without moving your elbows.",
+          "Lower until your arm is straight."
+        ],
+        "mistakes": [
+          {
+            "title": "Swinging with your back",
+            "fix": "Stay still and lower the weight."
+          },
+          {
+            "title": "Elbows forward",
+            "fix": "Keep them at your sides."
+          },
+          {
+            "title": "Wrists turning",
+            "fix": "Keep a neutral grip."
+          }
+        ],
+        "wrong": "Swinging with your back"
+      },
+      "elliptical": {
+        "name": "Elliptical",
+        "phases": [
+          "Push and pull",
+          "Push and pull"
+        ],
+        "setup": "Whole feet on the pedals, hands on the moving handles. Start with low resistance.",
+        "steps": [
+          "Torso tall, shoulders relaxed.",
+          "Push with your feet and pull with your arms together.",
+          "Steady pace, heels down."
+        ],
+        "mistakes": [
+          {
+            "title": "Leaning on the handles",
+            "fix": "The weight stays on your legs: keep your torso straight."
+          },
+          {
+            "title": "Going only on your toes",
+            "fix": "Push with your whole foot."
+          },
+          {
+            "title": "Resistance too low",
+            "fix": "If the pedals drag you along, go up one level."
+          }
+        ],
+        "wrong": "Leaning on the handles"
+      },
+      "inclinewalk": {
+        "name": "Incline walk",
+        "phases": [
+          "Step",
+          "Step"
+        ],
+        "setup": "Attach the safety clip. Start flat, then raise the incline a little at a time.",
+        "steps": [
+          "Torso tall, leaning slightly from your ankles.",
+          "Full steps, push off with your heel.",
+          "A pace at which you can still talk."
+        ],
+        "mistakes": [
+          {
+            "title": "Holding the handrails",
+            "fix": "It cancels the climb: lower the incline and let go."
+          },
+          {
+            "title": "Bending forward",
+            "fix": "Keep your chest up."
+          },
+          {
+            "title": "Stopping suddenly",
+            "fix": "Go back to flat first and slow down."
+          }
+        ],
+        "wrong": "Holding on and bent forward"
+      },
+      "run": {
+        "name": "Treadmill run",
+        "phases": [
+          "Run lightly",
+          "Run lightly"
+        ],
+        "setup": "Attach the safety clip. Walk for 3 minutes, then increase the speed.",
+        "steps": [
+          "Short, frequent steps.",
+          "Your foot lands under your body, not in front.",
+          "Arms bent at 90°, shoulders loose."
+        ],
+        "mistakes": [
+          {
+            "title": "Stride too long",
+            "fix": "Shorten it: you reduce the impact on your knees."
+          },
+          {
+            "title": "Looking at your feet",
+            "fix": "Look ahead."
+          },
+          {
+            "title": "Starting too fast",
+            "fix": "You should be able to say a full sentence."
+          }
+        ],
+        "wrong": "Stride too long, torso bent"
+      },
+      "declcrunch": {
+        "name": "Decline bench crunches",
+        "phases": [
+          "Go up, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Hook your feet under the rollers. Start with a slight decline: the steeper it is, the harder it gets.",
+        "steps": [
+          "Hands at your temples or on your chest, elbows open.",
+          "Curl your torso starting from your shoulders, ribs towards your pelvis.",
+          "Lower slowly and stop before lying down completely."
+        ],
+        "mistakes": [
+          {
+            "title": "Pulling your neck",
+            "fix": "Your hands only support: look ahead, chin away from your chest."
+          },
+          {
+            "title": "Coming up with momentum",
+            "fix": "Slow down, especially on the way down."
+          },
+          {
+            "title": "Stiff back",
+            "fix": "Curl up: if you rise straight, your hips do more of the work."
+          }
+        ],
+        "wrong": "Pulling your neck with your hands"
+      },
+      "benchleg": {
+        "name": "Bench leg raises",
+        "phases": [
+          "Raise, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Lie down with your pelvis near the edge and hold the sides of the bench.",
+        "steps": [
+          "Press your lower back into the bench.",
+          "Raise your legs, almost straight, to vertical.",
+          "Lower slowly and stop before your back comes off."
+        ],
+        "mistakes": [
+          {
+            "title": "Back arching",
+            "fix": "Don't go as low, or bend your knees."
+          },
+          {
+            "title": "Letting your legs drop",
+            "fix": "Count to three on the way down."
+          },
+          {
+            "title": "Momentum",
+            "fix": "Stop for a moment at the bottom."
+          }
+        ],
+        "wrong": "Back arching"
+      },
+      "revbench": {
+        "name": "Bench reverse crunch",
+        "phases": [
+          "Curl your pelvis, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Lie on the bench and hold it behind your head. Hips and knees at 90°.",
+        "steps": [
+          "Keep the angle of your knees fixed.",
+          "Bring your pelvis towards your ribs, lifting it slightly.",
+          "Return slowly."
+        ],
+        "mistakes": [
+          {
+            "title": "Swinging with your legs",
+            "fix": "Move your pelvis, don't throw your knees."
+          },
+          {
+            "title": "Whole back coming off",
+            "fix": "A few centimetres are enough."
+          },
+          {
+            "title": "Holding your breath",
+            "fix": "Breathe out as you curl."
+          }
+        ],
+        "wrong": "Swinging, whole back off the bench"
+      },
+      "kneein": {
+        "name": "Bench knee tucks",
+        "phases": [
+          "Tuck in, breathe out",
+          "Extend slowly, breathe in"
+        ],
+        "setup": "Sit on the edge of the bench, hands behind you for support, torso leaning back.",
+        "steps": [
+          "Chest open, abs tight.",
+          "Bring your knees and torso towards each other.",
+          "Extend your legs without touching the floor."
+        ],
+        "mistakes": [
+          {
+            "title": "Back collapsing",
+            "fix": "Keep your chest up."
+          },
+          {
+            "title": "Pulling with your arms",
+            "fix": "Your hands are only for balance."
+          },
+          {
+            "title": "Fast movement",
+            "fix": "Control the extension."
+          }
+        ],
+        "wrong": "Back collapsing"
+      },
+      "cablecrunch": {
+        "name": "Kneeling cable crunch",
+        "phases": [
+          "Close, breathe out",
+          "Return slowly, breathe in"
+        ],
+        "setup": "Rope on the high pulley, kneeling on a mat, hands beside your head.",
+        "steps": [
+          "Hips still for the whole set.",
+          "Curl your torso bringing your elbows towards your thighs.",
+          "Rise slowly without arching."
+        ],
+        "mistakes": [
+          {
+            "title": "Sitting on your heels",
+            "fix": "Lock your hips: only your back moves."
+          },
+          {
+            "title": "Pulling with your arms",
+            "fix": "Your hands stay still beside your head."
+          },
+          {
+            "title": "Too much weight",
+            "fix": "If you can't curl, lower the weight."
+          }
+        ],
+        "wrong": "Sitting on your heels"
+      },
+      "bicycle": {
+        "name": "Bicycle crunch",
+        "phases": [
+          "Switch sides, breathe out",
+          "Switch sides, breathe out"
+        ],
+        "setup": "Lie on your back on the mat, hands at your temples, shoulders off the floor. Count the reps per side.",
+        "steps": [
+          "Lower back flat on the mat.",
+          "Rotate your torso towards the approaching knee.",
+          "Extend the other leg, without rushing."
+        ],
+        "mistakes": [
+          {
+            "title": "Pulling your neck",
+            "fix": "Elbows open, chin away from your chest."
+          },
+          {
+            "title": "Pedalling fast",
+            "fix": "A full second per side."
+          },
+          {
+            "title": "Back arching",
+            "fix": "Keep the straight leg higher."
+          }
+        ],
+        "wrong": "Pulling your neck with your hands"
+      },
+      "dips": {
+        "name": "Parallel bar dips",
+        "phases": [
+          "Push, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Hands on the bars, arms straight, shoulders down. If there is one, use the assisted machine to start.",
+        "steps": [
+          "Torso slightly leaning, elbows back.",
+          "Lower until your upper arm is about parallel to the floor.",
+          "Push until straight."
+        ],
+        "mistakes": [
+          {
+            "title": "Going down too far",
+            "fix": "Stop at about 90° at the elbow: it protects your shoulders."
+          },
+          {
+            "title": "Shoulders up to your ears",
+            "fix": "Push your hands down."
+          },
+          {
+            "title": "Swinging",
+            "fix": "Stop at the top between reps."
+          }
+        ],
+        "wrong": "Going down too low"
+      },
+      "pullup": {
+        "name": "Pull-ups",
+        "phases": [
+          "Go up, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Grip slightly wider than your shoulders. If you can't do 4 clean ones, use a band or an assisted machine.",
+        "steps": [
+          "Lower your shoulders before pulling.",
+          "Bring your chest towards the bar, chin over it.",
+          "Lower until your arms are almost straight."
+        ],
+        "mistakes": [
+          {
+            "title": "Swinging with your legs",
+            "fix": "Keep them still and crossed."
+          },
+          {
+            "title": "Half reps",
+            "fix": "Better fewer, but complete."
+          },
+          {
+            "title": "Shoulders raised",
+            "fix": "Keep them away from your ears."
+          }
+        ],
+        "wrong": "Swinging with your legs"
+      },
+      "lunge": {
+        "name": "Dumbbell lunges",
+        "phases": [
+          "Go up, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "One foot forward and one back, dumbbells at your sides. Count the reps per leg.",
+        "steps": [
+          "Torso tall.",
+          "Lower straight down until your back knee brushes the floor.",
+          "Push with your front heel."
+        ],
+        "mistakes": [
+          {
+            "title": "Torso falling forward",
+            "fix": "Chest up and a lighter weight."
+          },
+          {
+            "title": "Step too short",
+            "fix": "Lengthen it: your front shin stays almost vertical."
+          },
+          {
+            "title": "Knee caving in",
+            "fix": "Keep it in line with your toes."
+          }
+        ],
+        "wrong": "Torso falling forward"
+      },
+      "bulgarian": {
+        "name": "Bulgarian split squat",
+        "phases": [
+          "Go up, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Top of your back foot on the bench, front foot about two steps away. Count per leg.",
+        "steps": [
+          "Find your balance before starting.",
+          "Lower leaning your torso slightly.",
+          "Push with your whole front foot."
+        ],
+        "mistakes": [
+          {
+            "title": "Pushing with your back leg",
+            "fix": "It's only there for balance."
+          },
+          {
+            "title": "Foot too close to the bench",
+            "fix": "Move it forward if your heel lifts."
+          },
+          {
+            "title": "Torso collapsing",
+            "fix": "Lower the weight."
+          }
+        ],
+        "wrong": "Torso collapsing forward"
+      },
+      "deadlift": {
+        "name": "Deadlift",
+        "phases": [
+          "Push the floor away, breathe out",
+          "Lower with control, breathe in"
+        ],
+        "setup": "Bar over mid-foot, touching your shins. Learn first with little weight and an instructor.",
+        "steps": [
+          "Back straight, shoulders over the bar.",
+          "Breathe in, brace your abs and push with your legs.",
+          "Bar always close to your legs, then extend your hips."
+        ],
+        "mistakes": [
+          {
+            "title": "Rounded back",
+            "fix": "Stop right away: the weight is too much."
+          },
+          {
+            "title": "Bar too far away",
+            "fix": "Slide it along your legs."
+          },
+          {
+            "title": "Arching at the top",
+            "fix": "Finish straight, glutes tight."
+          }
+        ],
+        "wrong": "Rounded back"
+      },
+      "skull": {
+        "name": "Lying French press",
+        "phases": [
+          "Extend, breathe out",
+          "Bend slowly, breathe in"
+        ],
+        "setup": "Lying down, EZ bar, arms vertical and leaning slightly towards your head.",
+        "steps": [
+          "Elbows still and narrow.",
+          "Lower towards your forehead or just behind it.",
+          "Extend without moving your upper arms."
+        ],
+        "mistakes": [
+          {
+            "title": "Elbows moving",
+            "fix": "Keep them pointing up."
+          },
+          {
+            "title": "Elbows wide",
+            "fix": "Keep them shoulder-width apart."
+          },
+          {
+            "title": "Fast descent",
+            "fix": "The bar is over your face: stay in control."
+          }
+        ],
+        "wrong": "Elbows moving"
+      },
+      "straightarm": {
+        "name": "Straight-arm pulldown",
+        "phases": [
+          "Pull down, breathe out",
+          "Rise slowly, breathe in"
+        ],
+        "setup": "Pulley high, one step back, torso slightly leaning.",
+        "steps": [
+          "Arms almost straight and fixed.",
+          "Bring the bar to your thighs using your back.",
+          "Rise to face height."
+        ],
+        "mistakes": [
+          {
+            "title": "Elbows bending",
+            "fix": "It becomes a triceps exercise: lower the weight."
+          },
+          {
+            "title": "Torso swaying",
+            "fix": "Abs tight, feet still."
+          },
+          {
+            "title": "Shoulders raised",
+            "fix": "Keep them down."
+          }
+        ],
+        "wrong": "Elbows bending"
+      },
+      "kickback": {
+        "name": "Cable kickbacks",
+        "phases": [
+          "Push back, breathe out",
+          "Return slowly, breathe in"
+        ],
+        "setup": "Ankle strap on the low pulley, hands supported. Count the reps per leg.",
+        "steps": [
+          "Torso still, slightly leaning.",
+          "Take your leg back from the glute.",
+          "Squeeze for a second and return slowly."
+        ],
+        "mistakes": [
+          {
+            "title": "Back arching",
+            "fix": "Lift your leg less and tighten your abs."
+          },
+          {
+            "title": "Momentum",
+            "fix": "Start from a dead stop."
+          },
+          {
+            "title": "Pelvis rotating",
+            "fix": "Keep your hips facing forward."
+          }
+        ],
+        "wrong": "Back arching"
+      },
+      "treadmill": {
+        "name": "Treadmill walk",
+        "phases": [
+          "Step",
+          "Step"
+        ],
+        "setup": "Attach the safety clip. Start slowly and speed up over 2-3 minutes.",
+        "steps": [
+          "Torso tall, look ahead.",
+          "Short, regular steps.",
+          "A pace at which you can still talk."
+        ],
+        "mistakes": [
+          {
+            "title": "Gripping the handrails",
+            "fix": "Slow down until you can let go."
+          },
+          {
+            "title": "Looking at your feet",
+            "fix": "Keep looking ahead."
+          },
+          {
+            "title": "Stopping suddenly",
+            "fix": "Reduce the speed gradually."
+          }
+        ],
+        "wrong": "Holding on and bent forward"
+      },
+      "bike": {
+        "name": "Exercise bike",
+        "phases": [
+          "Pedal",
+          "Pedal"
+        ],
+        "setup": "Saddle at hip height: at the bottom your knee stays slightly bent.",
+        "steps": [
+          "Shoulders relaxed.",
+          "Smooth pedalling.",
+          "Increase the resistance a little at a time."
+        ],
+        "mistakes": [
+          {
+            "title": "Saddle too low",
+            "fix": "Raise it to protect your knees."
+          },
+          {
+            "title": "Rounded back",
+            "fix": "Bring the handlebar closer."
+          },
+          {
+            "title": "Bouncing on the saddle",
+            "fix": "Increase the resistance slightly."
+          }
+        ],
+        "wrong": "Saddle too low"
+      }
+    },
+    "supersets": {
+      "ss1": {
+        "name": "Shoulders with plate",
+        "note": "Dumbbell lateral raises, then straight to front raises with the plate."
+      },
+      "ss2": {
+        "name": "Complete shoulders",
+        "note": "Three sides of the shoulder in one round. Use light weights."
+      },
+      "ss3": {
+        "name": "Shoulders and posture",
+        "note": "Push in front, pull behind."
+      },
+      "ss4": {
+        "name": "Chest and back on the bench",
+        "note": "Opposite muscles: one works, the other rests."
+      },
+      "ss5": {
+        "name": "Chest and back on machines",
+        "note": "The easiest one to set up in the gym."
+      },
+      "ss6": {
+        "name": "Chest: press and flyes",
+        "note": "Heavy first, then isolation."
+      },
+      "ss7": {
+        "name": "Chest on machines",
+        "note": "Pec deck to tire the chest, then press."
+      },
+      "ss8": {
+        "name": "Back: two grips",
+        "note": "Wide grip and close grip. Lower the weight on the second."
+      },
+      "ss9": {
+        "name": "Arms with dumbbells and cable",
+        "note": "Alternating biceps and triceps."
+      },
+      "ss10": {
+        "name": "Arms on cables",
+        "note": "Same station, you only change the attachment."
+      },
+      "ss11": {
+        "name": "Biceps: two grips",
+        "note": "Same dumbbells, change the grip."
+      },
+      "ss12": {
+        "name": "Legs: front and back",
+        "note": "Quads and hamstrings with no load on the back."
+      },
+      "ss13": {
+        "name": "Inner and outer thigh",
+        "note": "It's often the same machine."
+      },
+      "ss14": {
+        "name": "Calves and abs",
+        "note": "Two distant areas, you recover while you work."
+      },
+      "ss16": {
+        "name": "Abs on the bench",
+        "note": "First the torso, then the legs, without changing bench."
+      },
+      "ss17": {
+        "name": "Complete abs",
+        "note": "Three different stimuli in one round."
+      },
+      "ss18": {
+        "name": "Legs with dumbbells",
+        "note": "Same dumbbells for front and back."
+      },
+      "ss19": {
+        "name": "Pull-up bar and parallel bars",
+        "note": "Bodyweight: pull and push."
+      },
+      "ss20": {
+        "name": "Arms on the bench",
+        "note": "Triceps lying down, biceps standing."
+      },
+      "ss15": {
+        "name": "Abs",
+        "note": "Movement first, then the hold."
+      }
+    }
+  }
+}
