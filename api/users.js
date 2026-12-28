@@ -37,9 +37,24 @@ export const PATCH = route(async (request, admin) => {
   const ids = Array.isArray(b?.ids) ? [...new Set(b.ids)] : [b?.id];
   if (!b || !ids.length || ids.length > 200 || !ids.every((x) => typeof x === 'string')) return bad('Richiesta non valida');
   const many = Array.isArray(b.ids);
-  // Sul proprio account l'admin può scegliersi solo il trainer
+  // Cambia il nome con cui si accede. Password, dati e sessioni aperte restano gli stessi.
+  if (!many && 'username' in b) {
+    const name = cleanName(b.username);
+    if (!USERNAME.test(name)) return bad('Nome utente: da 3 a 32 caratteri, solo lettere, numeri, punto, trattino');
+    try {
+      const r = await tx(async (q) => {
+        const { rows: [old] } = await q('SELECT username FROM pt_users WHERE id = $1 FOR UPDATE', [b.id]);
+        if (!old || old.username === name) return old;
+        await q('UPDATE pt_users SET username = $2 WHERE id = $1', [b.id, name]);
+        await audit(q, { username: b.id === admin.id ? name : admin.username }, 'rename', name, `prima ${old.username}`);
+        return old;
+      });
+      return r ? json({ ok: true, username: name }) : bad('Utente non trovato', 404);
+    } catch (e) { if (e.code === '23505') return bad('Questo nome utente esiste già', 409); throw e; }
+  }
+  // Sul proprio account l'admin può cambiare solo nome e trainer
   const own = !many && b.role === 'admin' && !('active' in b || 'reset' in b || 'revoke' in b);
-  if (ids.includes(admin.id) && !own) return bad('Del tuo account puoi cambiare solo il trainer');
+  if (ids.includes(admin.id) && !own) return bad('Del tuo account puoi cambiare solo nome e trainer');
 
   if (typeof b.active === 'boolean') {
     const n = await tx(async (q) => {

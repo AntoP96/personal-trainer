@@ -1,5 +1,5 @@
 const ROLE = { user: 'Utente', trainer: 'Trainer', admin: 'Admin' }, DAY = 864e5, IDLE = 14, FREE = 1024 ** 3;
-const ACT = { create: 'Account creato', disable: 'Disattivato', enable: 'Riattivato', reset: 'Nuova password provvisoria', revoke: 'Disconnesso ovunque', role: 'Ruolo cambiato', trainer: 'Trainer assegnato', delete: 'Account eliminato' };
+const ACT = { create: 'Account creato', disable: 'Disattivato', enable: 'Riattivato', rename: 'Nome utente cambiato', reset: 'Nuova password provvisoria', revoke: 'Disconnesso ovunque', role: 'Ruolo cambiato', trainer: 'Trainer assegnato', delete: 'Account eliminato' };
 let me, all = [], stats, sort = ['username', 1], picked = new Set();
 const options = (s, list, v = '') => { s.replaceChildren(...list.map(([k, t]) => el('option', { value: k, textContent: t }))); s.value = list.some(([k]) => k === v) ? v : list[0][0]; };
 const trainers = () => [['', 'Nessuno'], ...all.filter((u) => u.role === 'trainer').map((u) => [u.id, u.username])];
@@ -41,14 +41,27 @@ function create() {
   };
   dialog('Nuovo utente', [f], [['Annulla', '', null]]); name.focus();
 }
+function rename(u) {
+  const name = el('input', { value: u.username, maxLength: 32, autocapitalize: 'none', spellcheck: false, autocomplete: 'off' }), err = el('p', { className: 'warn', role: 'alert' });
+  const f = el('form', {}, field('rn', 'Nuovo nome utente', name), err, el('button', { className: 'btn go', textContent: 'Salva nome' }));
+  f.onsubmit = async (e) => {
+    e.preventDefault(); const v = name.value.trim().toLowerCase();
+    if (!/^[a-z0-9._-]{3,32}$/.test(v)) { err.textContent = 'Da 3 a 32 caratteri: lettere, numeri, punto, trattino.'; return name.focus(); }
+    if (all.some((x) => x.id !== u.id && x.username === v)) { err.textContent = 'Questo nome utente esiste già.'; return name.focus(); }
+    f.lastChild.disabled = true; const r = await patch({ id: u.id, username: v }, `Dal prossimo accesso il nome è ${v}`); f.lastChild.disabled = false;
+    if (r) { $('dlg').close(); if (u.id === me.id) { me.username = v; $('who').textContent = v; } }
+  };
+  dialog('Cambia nome utente', ['La password e i dati restano gli stessi.', f], [['Annulla', '', null]]); name.select();
+}
 const facts = (l) => el('dl', { className: 'facts' }, ...l.flatMap(([k, v]) => [el('dt', { textContent: k }), el('dd', { textContent: v })]));
 async function manage(u) {
   const own = u.id === me.id, role = el('select'), tr = el('select'), w = field('mt', 'Trainer', tr), last = el('div', {}, el('p', { className: 'mut', textContent: 'Carico' }));
   options(role, Object.entries(ROLE), u.role); options(tr, trainers().filter(([k]) => k !== u.id), u.trainer_id || '');
   const mine = all.filter((x) => x.trainer_id === u.id);
   const info = facts([['Stato', STATE[state(u)][0]], ['Ruolo', ROLE[u.role]], ['Trainer', nameOf(u.trainer_id) || 'nessuno'], ...(u.role === 'trainer' ? [['Segue', mine.map((x) => x.username).join(', ') || 'nessuno']] : []), ['Allenamenti', String(u.sessions)], ['Ultimo allenamento', dt(u.last_session)], ['Ultimo accesso', when(u.last_login)], ['Creato il', dt(u.created)]]);
-  dialog(u.username, [info, ...(own ? [w, 'Questo è il tuo account: ruolo e stato può cambiarli solo un altro admin.'] : [field('mr', 'Ruolo', role), w, ...(mine.length ? ['Se cambi ruolo, le persone che segue restano senza trainer.'] : [])])], own ? [['Salva trainer', 'go', () => patch({ id: u.id, role: 'admin', trainer_id: tr.value || null }, 'Salvato')], ['Chiudi', '', null]] : [
+  dialog(u.username, [info, ...(own ? [w, 'Questo è il tuo account: ruolo e stato può cambiarli solo un altro admin.'] : [field('mr', 'Ruolo', role), w, ...(mine.length ? ['Se cambi ruolo, le persone che segue restano senza trainer.'] : [])])], own ? [['Salva trainer', 'go', () => patch({ id: u.id, role: 'admin', trainer_id: tr.value || null }, 'Salvato')], ['Cambia nome utente', '', () => rename(u)], ['Chiudi', '', null]] : [
     ['Salva ruolo e trainer', 'go', () => patch({ id: u.id, role: role.value, trainer_id: tr.value || null }, 'Salvato')],
+    ['Cambia nome utente', '', () => rename(u)],
     ['Nuova password provvisoria', '', () => confirmTo(`Nuova password per ${u.username}?`, 'Quella attuale smette subito di funzionare e viene disconnesso da tutti i dispositivi.', 'Genera password', async () => { const r = await patch({ id: u.id, reset: true }); if (r) showTemp(r); })],
     ['Disconnetti da tutti i dispositivi', '', () => patch({ id: u.id, revoke: true }, `${u.username} dovrà rientrare con la sua password`)],
     [u.active ? 'Disattiva account' : 'Riattiva account', '', () => patch({ id: u.id, active: !u.active }, u.active ? 'Account disattivato' : 'Account riattivato')],
