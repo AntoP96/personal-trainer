@@ -2788,6 +2788,90 @@
           }
         ],
         "wrong": "Selle trop basse"
+      },
+      "pushup": {
+        "name": "Pompes",
+        "phases": [
+          "Pousse, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Mains un peu plus larges que les épaules, corps aligné. Si tu n'en fais pas 8 propres, pose les mains sur un banc.",
+        "steps": [
+          "Serre les abdos et les fessiers.",
+          "Descends jusqu'à ce que la poitrine frôle le sol, coudes à environ 45°.",
+          "Repousse le sol jusqu'à avoir les bras tendus."
+        ],
+        "mistakes": [
+          {
+            "title": "Bassin qui s'affaisse",
+            "fix": "Serre les abdos, ou surélève les mains sur un banc."
+          },
+          {
+            "title": "Coudes trop ouverts",
+            "fix": "Garde-les à environ 45° du buste."
+          },
+          {
+            "title": "Demi-répétitions",
+            "fix": "Mieux vaut moins, mais complètes."
+          }
+        ],
+        "wrong": "Bassin qui s'affaisse"
+      },
+      "stepup": {
+        "name": "Step-ups aux haltères",
+        "phases": [
+          "Monte, expire",
+          "Descends lentement, inspire"
+        ],
+        "setup": "Box ou banc stable, à hauteur du genou au maximum, haltères le long du corps. Compte les répétitions par jambe.",
+        "steps": [
+          "Tout le pied sur le box.",
+          "Pousse avec le talon posé sur le box jusqu'à tendre la jambe.",
+          "Descends lentement en freinant avec la même jambe."
+        ],
+        "mistakes": [
+          {
+            "title": "Buste qui tombe en avant",
+            "fix": "Poitrine haute et charge plus légère."
+          },
+          {
+            "title": "Élan avec le pied au sol",
+            "fix": "Fais travailler la jambe sur le box."
+          },
+          {
+            "title": "Genou vers l'intérieur",
+            "fix": "Garde-le dans l'axe de la pointe du pied."
+          }
+        ],
+        "wrong": "Buste qui tombe en avant"
+      },
+      "pullthrough": {
+        "name": "Pull-through à la poulie",
+        "phases": [
+          "Pousse les hanches vers l'avant, expire",
+          "Hanches vers l'arrière lentement, inspire"
+        ],
+        "setup": "Corde à la poulie basse, dos à la poulie, corde entre les jambes. Avance d'un pas ou deux.",
+        "steps": [
+          "Genoux à peine fléchis, dos droit.",
+          "Recule les hanches et laisse passer la corde entre les jambes.",
+          "Remonte en serrant les fessiers, bras relâchés."
+        ],
+        "mistakes": [
+          {
+            "title": "Dos rond",
+            "fix": "Descends moins et garde la poitrine ouverte."
+          },
+          {
+            "title": "Tirer avec les bras",
+            "fix": "Ce ne sont que des crochets : ce sont les hanches qui bougent."
+          },
+          {
+            "title": "Descendre en squat",
+            "fix": "Les hanches vont vers l'arrière, pas vers le bas."
+          }
+        ],
+        "wrong": "Dos rond"
       }
     },
     "supersets": {
@@ -2870,6 +2954,50 @@
       "ss15": {
         "name": "Abdominaux",
         "note": "D'abord le mouvement, puis la tenue."
+      },
+      "ss21": {
+        "name": "Pectoraux et dos aux haltères",
+        "note": "Même banc : développé allongé, puis rowing en appui."
+      },
+      "ss22": {
+        "name": "Poussée et tirage verticaux",
+        "note": "Les épaules poussent vers le haut, le dos tire vers le bas."
+      },
+      "ss23": {
+        "name": "Fentes et leg curl",
+        "note": "Fentes pour l'avant, machine pour l'arrière."
+      },
+      "ss24": {
+        "name": "Presse et leg curl",
+        "note": "Travail lourd pour les jambes, sans barre sur le dos."
+      },
+      "ss25": {
+        "name": "Abdominaux et lombaires",
+        "note": "L'avant et l'arrière du buste. Bouge lentement."
+      },
+      "ss26": {
+        "name": "Fessiers : poussée et abducteurs",
+        "note": "D'abord le lourd, puis le côté des fessiers."
+      },
+      "ss27": {
+        "name": "Fessiers : poussée et kickbacks",
+        "note": "D'abord les deux jambes, puis une à la fois."
+      },
+      "ss28": {
+        "name": "Triceps à la poulie",
+        "note": "Bras au-dessus de la tête, puis vers le bas. Réduis le poids si besoin."
+      },
+      "ss29": {
+        "name": "Pompes et tractions",
+        "note": "Poids du corps : pectoraux et dos. Commence par les tractions si elles sont ton point faible."
+      },
+      "ss30": {
+        "name": "Step-ups et leg curl",
+        "note": "Fessiers sur le box, ischio-jambiers à la machine."
+      },
+      "ss31": {
+        "name": "Fessiers sans barre",
+        "note": "Poulie pour les hanches, machine pour le côté."
       }
     }
   }

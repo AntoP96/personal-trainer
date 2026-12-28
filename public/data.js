@@ -66,9 +66,12 @@ X('skull','tricipiti',[],'bilanciere',{w:.2,inc:2.5,no:['gomiti'],k:'skull crush
 X('straightarm','dorso',['tricipiti'],'cavi',{w:.22,inc:2.5,no:['spalle'],k:'pullover cavo straight arm'}),
 X('kickback','glutei',['femorali'],'cavi',{w:.1,inc:2.5,k:'kickback cavigliera glutei'}),
 X('treadmill','quadricipiti',['polpacci'],'cardio',{u:'min',w:0,k:'tappeto treadmill',cx:[['v',.5,5],['p',1,1]],no:[]}),
-X('bike','quadricipiti',['polpacci'],'cardio',{u:'min',w:0,k:'bici',cx:[['livello',1,5]],no:[]})
+X('bike','quadricipiti',['polpacci'],'cardio',{u:'min',w:0,k:'bici',cx:[['livello',1,5]],no:[]}),
+X('pushup','petto',['tricipiti','spalle'],'corpo',{c:1,u:'rip',w:0,rg:[8,20],no:['spalle'],k:'push up flessioni pompes'}),
+X('stepup','glutei',['quadricipiti'],'manubri',{c:1,w:.1,inc:2,per:1,no:['ginocchia'],k:'step up rialzo box panca'}),
+X('pullthrough','glutei',['femorali'],'cavi',{c:1,w:.3,inc:2.5,no:['schiena'],k:'pull through corda'})
 ];
 const BY=Object.assign(Object.create(null),Object.fromEntries(EX.map(e=>[e.id,e])));
 // Superserie pronte: si eseguono di fila, il recupero arriva a fine giro
-const SUPER=Object.entries({ss1:['lateral','platefront'],ss2:['lateral','platefront','reversefly'],ss3:['shoulderpress','facepull'],ss4:['inclbar','tbar'],ss5:['chestpress','rowmachine'],ss6:['incldb','cablefly'],ss7:['pecdeck','chestpress'],ss8:['latpull','latclose'],ss9:['dbcurl','pushdown'],ss10:['cablecurl','overhead'],ss11:['dbcurl','hammer'],ss12:['legext','legcurl'],ss13:['abductor','adductor'],ss14:['calf','crunch'],ss16:['declcrunch','benchleg'],ss17:['cablecrunch','revbench','plank'],ss18:['lunge','rdl'],ss19:['pullup','dips'],ss20:['skull','dbcurl'],ss15:['crunch','plank']}).map(([id,a])=>({id,a,n:tx(`supersets.${id}.name`),y:tx(`supersets.${id}.note`)}));
+const SUPER=Object.entries({ss1:['lateral','platefront'],ss2:['lateral','platefront','reversefly'],ss3:['shoulderpress','facepull'],ss4:['inclbar','tbar'],ss5:['chestpress','rowmachine'],ss6:['incldb','cablefly'],ss7:['pecdeck','chestpress'],ss8:['latpull','latclose'],ss9:['dbcurl','pushdown'],ss10:['cablecurl','overhead'],ss11:['dbcurl','hammer'],ss12:['legext','legcurl'],ss13:['abductor','adductor'],ss14:['calf','crunch'],ss16:['declcrunch','benchleg'],ss17:['cablecrunch','revbench','plank'],ss18:['lunge','rdl'],ss19:['pullup','dips'],ss20:['skull','dbcurl'],ss15:['crunch','plank'],ss21:['dbbench','dbrow'],ss22:['shoulderpress','latpull'],ss23:['lunge','legcurl'],ss24:['legpress','legcurl'],ss25:['crunch','backext'],ss26:['hipthrust','abductor'],ss27:['hipthrust','kickback'],ss28:['overhead','pushdown'],ss29:['pushup','pullup'],ss30:['stepup','legcurl'],ss31:['pullthrough','abductor']}).map(([id,a])=>({id,a,n:tx(`supersets.${id}.name`),y:tx(`supersets.${id}.note`)}));
 if(typeof module!=='undefined')module.exports={MUS,EQ,LIM,EX,BY,SUPER};

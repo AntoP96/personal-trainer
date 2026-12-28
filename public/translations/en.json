@@ -2788,6 +2788,90 @@
           }
         ],
         "wrong": "Saddle too low"
+      },
+      "pushup": {
+        "name": "Push-ups",
+        "phases": [
+          "Push up, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Hands slightly wider than your shoulders, body in one line. If you can't do 8 clean ones, put your hands on a bench.",
+        "steps": [
+          "Squeeze your abs and glutes.",
+          "Lower until your chest almost touches the floor, elbows at about 45°.",
+          "Push the floor away until your arms are straight."
+        ],
+        "mistakes": [
+          {
+            "title": "Hips sagging",
+            "fix": "Tighten your abs, or raise your hands on a bench."
+          },
+          {
+            "title": "Elbows flared out",
+            "fix": "Keep them at about 45° from your torso."
+          },
+          {
+            "title": "Half reps",
+            "fix": "Better fewer, but complete."
+          }
+        ],
+        "wrong": "Hips sagging"
+      },
+      "stepup": {
+        "name": "Dumbbell step-ups",
+        "phases": [
+          "Step up, breathe out",
+          "Lower slowly, breathe in"
+        ],
+        "setup": "Stable box or bench, about knee height or lower, dumbbells at your sides. Count the reps per leg.",
+        "steps": [
+          "Whole foot on the box.",
+          "Push with the heel on the box until your leg is straight.",
+          "Lower slowly, controlling with the same leg."
+        ],
+        "mistakes": [
+          {
+            "title": "Torso falling forward",
+            "fix": "Chest up and a lighter weight."
+          },
+          {
+            "title": "Pushing off the back foot",
+            "fix": "Let the leg on the box do the work."
+          },
+          {
+            "title": "Knee caving in",
+            "fix": "Keep it in line with your toes."
+          }
+        ],
+        "wrong": "Torso falling forward"
+      },
+      "pullthrough": {
+        "name": "Cable pull-through",
+        "phases": [
+          "Drive your hips forward, breathe out",
+          "Hips back slowly, breathe in"
+        ],
+        "setup": "Rope on the low pulley, facing away from it, rope between your legs. Take a step or two forward.",
+        "steps": [
+          "Knees slightly bent, back straight.",
+          "Push your hips back and let the rope pass between your legs.",
+          "Stand up by squeezing your glutes, arms relaxed."
+        ],
+        "mistakes": [
+          {
+            "title": "Rounded back",
+            "fix": "Go down less and keep your chest open."
+          },
+          {
+            "title": "Pulling with your arms",
+            "fix": "They are only hooks: your hips do the moving."
+          },
+          {
+            "title": "Squatting down",
+            "fix": "Hips go back, not down."
+          }
+        ],
+        "wrong": "Rounded back"
       }
     },
     "supersets": {
@@ -2870,6 +2954,50 @@
       "ss15": {
         "name": "Abs",
         "note": "Movement first, then the hold."
+      },
+      "ss21": {
+        "name": "Chest and back with dumbbells",
+        "note": "Same bench: press lying down, then row with support."
+      },
+      "ss22": {
+        "name": "Push and pull overhead",
+        "note": "Shoulders push up, back pulls down."
+      },
+      "ss23": {
+        "name": "Lunges and leg curl",
+        "note": "Lunges for the front, machine for the back."
+      },
+      "ss24": {
+        "name": "Leg press and leg curl",
+        "note": "Heavy work for the legs, without standing under a barbell."
+      },
+      "ss25": {
+        "name": "Abs and lower back",
+        "note": "Front and back of your core. Move slowly."
+      },
+      "ss26": {
+        "name": "Glutes: thrust and abductor",
+        "note": "Heavy first, then the side of the glutes."
+      },
+      "ss27": {
+        "name": "Glutes: thrust and kickbacks",
+        "note": "Both legs first, then one at a time."
+      },
+      "ss28": {
+        "name": "Triceps on cables",
+        "note": "Arms overhead, then down. Lower the weight if you need to."
+      },
+      "ss29": {
+        "name": "Push-ups and pull-ups",
+        "note": "Bodyweight: chest and back. Start with pull-ups if they are your weak point."
+      },
+      "ss30": {
+        "name": "Step-ups and leg curl",
+        "note": "Glutes on the box, hamstrings on the machine."
+      },
+      "ss31": {
+        "name": "Glutes without a barbell",
+        "note": "Cable for the hips, machine for the side."
       }
     }
   }

@@ -2788,6 +2788,90 @@
           }
         ],
         "wrong": "Shala tepër e ulët"
+      },
+      "pushup": {
+        "name": "Pompa në tokë",
+        "phases": [
+          "Shty, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Duart pak më të gjera se supet, trupi në linjë. Nëse nuk arrin 8 të pastra, vendosi duart mbi një stol.",
+        "steps": [
+          "Shtrëngo barkun dhe vithet.",
+          "Zbrit derisa gjoksi të prekë lehtë tokën, bërrylat rreth 45°.",
+          "Shtyje tokën derisa krahët të shtrihen."
+        ],
+        "mistakes": [
+          {
+            "title": "Legeni që bie",
+            "fix": "Shtrëngo barkun, ose ngriji duart mbi një stol."
+          },
+          {
+            "title": "Bërrylat tepër të hapur",
+            "fix": "Mbaji rreth 45° nga trupi."
+          },
+          {
+            "title": "Gjysmë përsëritje",
+            "fix": "Më mirë më pak, por të plota."
+          }
+        ],
+        "wrong": "Legeni që bie drejt tokës"
+      },
+      "stepup": {
+        "name": "Ngjitje në stol me gantera",
+        "phases": [
+          "Ngjitu, nxirr frymën",
+          "Zbrit ngadalë, merr frymë"
+        ],
+        "setup": "Stol ose kuti e qëndrueshme, jo më e lartë se gjuri, ganterat anash. Numëro përsëritjet për këmbë.",
+        "steps": [
+          "E gjithë shputa mbi stol.",
+          "Shty me thembrën mbi stol derisa këmba të shtrihet.",
+          "Zbrit ngadalë, duke frenuar me të njëjtën këmbë."
+        ],
+        "mistakes": [
+          {
+            "title": "Trupi që bie përpara",
+            "fix": "Gjoksi lart dhe peshë më e lehtë."
+          },
+          {
+            "title": "Shtytje me këmbën në tokë",
+            "fix": "Lëre të punojë këmba mbi stol."
+          },
+          {
+            "title": "Gjuri nga brenda",
+            "fix": "Mbaje në linjë me majën e këmbës."
+          }
+        ],
+        "wrong": "Trupi që bie përpara"
+      },
+      "pullthrough": {
+        "name": "Pull-through në kabllo",
+        "phases": [
+          "Shty ijet përpara, nxirr frymën",
+          "Ijet prapa ngadalë, merr frymë"
+        ],
+        "setup": "Litari te rrotulla e ulët, me shpinë nga kablloja, litari mes këmbëve. Bëj një ose dy hapa përpara.",
+        "steps": [
+          "Gjunjët pak të përkulur, shpina drejt.",
+          "Çoji ijet prapa dhe lëre litarin të kalojë mes këmbëve.",
+          "Ngrihu duke shtrënguar vithet, krahët të lirshëm."
+        ],
+        "mistakes": [
+          {
+            "title": "Shpina e përkulur",
+            "fix": "Zbrit më pak dhe mbaje gjoksin hapur."
+          },
+          {
+            "title": "Tërheqje me krahë",
+            "fix": "Janë vetëm grepa: lëvizin ijet."
+          },
+          {
+            "title": "Zbritje si në squat",
+            "fix": "Ijet shkojnë prapa, jo poshtë."
+          }
+        ],
+        "wrong": "Shpina e përkulur"
       }
     },
     "supersets": {
@@ -2870,6 +2954,50 @@
       "ss15": {
         "name": "Barku",
         "note": "Së pari lëvizja, pastaj mbajtja."
+      },
+      "ss21": {
+        "name": "Gjoksi dhe shpina me gantera",
+        "note": "I njëjti stol: shtytje shtrirë, pastaj tërheqje me mbështetje."
+      },
+      "ss22": {
+        "name": "Shtytje dhe tërheqje lart",
+        "note": "Supet shtyjnë lart, shpina tërheq poshtë."
+      },
+      "ss23": {
+        "name": "Hapa dhe leg curl",
+        "note": "Hapa për përpara, makina për prapa."
+      },
+      "ss24": {
+        "name": "Presë këmbësh dhe leg curl",
+        "note": "Punë e rëndë për këmbët, pa shufër mbi shpinë."
+      },
+      "ss25": {
+        "name": "Barku dhe mesi",
+        "note": "Përpara dhe prapa trupit. Lëviz ngadalë."
+      },
+      "ss26": {
+        "name": "Vithet: shtytje dhe abduktor",
+        "note": "Së pari e rënda, pastaj ana e vitheve."
+      },
+      "ss27": {
+        "name": "Vithet: shtytje dhe shtytje prapa",
+        "note": "Së pari të dyja këmbët, pastaj një nga një."
+      },
+      "ss28": {
+        "name": "Tricepsi në kabllo",
+        "note": "Krahët mbi kokë, pastaj poshtë. Ule peshën nëse duhet."
+      },
+      "ss29": {
+        "name": "Pompa dhe tërheqje",
+        "note": "Pesha e trupit: gjoksi dhe shpina. Fillo me tërheqjet nëse janë pika jote e dobët."
+      },
+      "ss30": {
+        "name": "Ngjitje në stol dhe leg curl",
+        "note": "Vithet mbi stol, kofsha e pasme në makinë."
+      },
+      "ss31": {
+        "name": "Vithet pa shufër",
+        "note": "Kabllo për ijet, makina për anën."
       }
     }
   }

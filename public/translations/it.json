@@ -2788,6 +2788,90 @@
           }
         ],
         "wrong": "Sella troppo bassa"
+      },
+      "pushup": {
+        "name": "Piegamenti a terra",
+        "phases": [
+          "Spingi, espira",
+          "Scendi lento, inspira"
+        ],
+        "setup": "Mani poco più larghe delle spalle, corpo in linea. Se non arrivi a 8 puliti, appoggia le mani su una panca.",
+        "steps": [
+          "Stringi addome e glutei.",
+          "Scendi finché il petto sfiora terra, gomiti a circa 45°.",
+          "Spingi via il pavimento fino a braccia distese."
+        ],
+        "mistakes": [
+          {
+            "title": "Bacino che cede",
+            "fix": "Stringi l'addome, o alza le mani su una panca."
+          },
+          {
+            "title": "Gomiti troppo aperti",
+            "fix": "Tienili a circa 45° dal busto."
+          },
+          {
+            "title": "Mezze ripetizioni",
+            "fix": "Meglio meno, ma complete."
+          }
+        ],
+        "wrong": "Bacino che cede verso terra"
+      },
+      "stepup": {
+        "name": "Step-up con manubri",
+        "phases": [
+          "Sali, espira",
+          "Scendi lento, inspira"
+        ],
+        "setup": "Rialzo o panca stabile, alto al massimo come il ginocchio, manubri ai fianchi. Conta le ripetizioni per gamba.",
+        "steps": [
+          "Tutto il piede sul rialzo.",
+          "Spingi con il tallone sul rialzo fino a gamba distesa.",
+          "Scendi lento, frenando con la stessa gamba."
+        ],
+        "mistakes": [
+          {
+            "title": "Busto che cade in avanti",
+            "fix": "Petto alto e carico più leggero."
+          },
+          {
+            "title": "Spinta con il piede a terra",
+            "fix": "Fai lavorare la gamba sul rialzo."
+          },
+          {
+            "title": "Ginocchio verso l'interno",
+            "fix": "Tienilo in linea con la punta del piede."
+          }
+        ],
+        "wrong": "Busto che cade in avanti"
+      },
+      "pullthrough": {
+        "name": "Pull-through al cavo",
+        "phases": [
+          "Spingi le anche avanti, espira",
+          "Anche indietro lento, inspira"
+        ],
+        "setup": "Corda alla carrucola bassa, spalle al cavo, corda tra le gambe. Fai un passo o due in avanti.",
+        "steps": [
+          "Ginocchia appena piegate, schiena dritta.",
+          "Porta le anche indietro e lascia passare la corda tra le gambe.",
+          "Torna su stringendo i glutei, braccia rilassate."
+        ],
+        "mistakes": [
+          {
+            "title": "Schiena curva",
+            "fix": "Scendi meno e tieni il petto aperto."
+          },
+          {
+            "title": "Tirata con le braccia",
+            "fix": "Sono solo ganci: si muovono le anche."
+          },
+          {
+            "title": "Discesa in squat",
+            "fix": "Le anche vanno indietro, non in basso."
+          }
+        ],
+        "wrong": "Schiena curva"
       }
     },
     "supersets": {
@@ -2870,6 +2954,50 @@
       "ss15": {
         "name": "Addome",
         "note": "Prima il movimento, poi la tenuta."
+      },
+      "ss21": {
+        "name": "Petto e dorso con manubri",
+        "note": "Stessa panca: spinta da sdraiato, poi rematore in appoggio."
+      },
+      "ss22": {
+        "name": "Spinta e tirata in alto",
+        "note": "Le spalle spingono su, il dorso tira giù."
+      },
+      "ss23": {
+        "name": "Affondi e leg curl",
+        "note": "Affondi per davanti, macchina per dietro."
+      },
+      "ss24": {
+        "name": "Leg press e leg curl",
+        "note": "Lavoro pesante per le gambe, senza bilanciere sulla schiena."
+      },
+      "ss25": {
+        "name": "Addome e lombari",
+        "note": "Davanti e dietro del busto. Muoviti lento."
+      },
+      "ss26": {
+        "name": "Glutei: spinta e abductor",
+        "note": "Prima il pesante, poi il lato dei glutei."
+      },
+      "ss27": {
+        "name": "Glutei: spinta e slanci",
+        "note": "Prima due gambe insieme, poi una alla volta."
+      },
+      "ss28": {
+        "name": "Tricipiti ai cavi",
+        "note": "Braccia sopra la testa, poi in basso. Se serve, riduci il peso."
+      },
+      "ss29": {
+        "name": "Piegamenti e trazioni",
+        "note": "Corpo libero: petto e dorso. Parti dalle trazioni se sono il tuo punto debole."
+      },
+      "ss30": {
+        "name": "Step-up e leg curl",
+        "note": "Glutei sul rialzo, femorali alla macchina."
+      },
+      "ss31": {
+        "name": "Glutei senza bilanciere",
+        "note": "Cavo per la spinta delle anche, macchina per il lato."
       }
     }
   }
