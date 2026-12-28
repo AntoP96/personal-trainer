@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<title>Feedback e segnalazioni, FORENTRA</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#11151A"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/icon-180.png"><link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/vercel.css">
+</head><body class="panel">
+<main><div class="blue"><a class="lnk wh" href="/" id="back">Torna all'app</a><h1>Feedback e segnalazioni</h1><p class="mut">Il messaggio arriva agli amministratori dell'app, non al tuo trainer.</p></div>
+<form id="ff"><div class="fld"><b>Di cosa si tratta?</b><div class="chips" id="kinds"><button type="button" class="chip" data-k="problema" aria-pressed="true">Problema</button><button type="button" class="chip" data-k="idea" aria-pressed="false">Idea</button><button type="button" class="chip" data-k="altro" aria-pressed="false">Altro</button></div></div>
+<p><label for="ft">Messaggio</label><textarea class="in" id="ft" rows="5" maxlength="2000" required placeholder="Cosa stavi facendo e cosa è successo?"></textarea></p>
+<p class="mut">Insieme al messaggio inviamo il tuo nome utente e il tipo di telefono.</p><p><button class="btn go" id="send">Invia</button></p></form>
+<h2>Le tue segnalazioni</h2><div id="mine"><p class="mut">Carico</p></div></main>
+<dialog id="dlg"></dialog><div id="toast" role="status"></div>
+<script src="/ui.js"></script>
+<script src="/feedback.js"></script>
+</body></html>

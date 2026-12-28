@@ -1,19 +1,36 @@
 <!DOCTYPE html>
 <html lang="it"><head><meta charset="utf-8">
-<title>Pannello admin, Personal trainer</title>
+<title>Amministrazione, FORENTRA</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#1746d1"><link rel="icon" href="/icon-192.png"><link rel="apple-touch-icon" href="/icon-180.png"><link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/vercel.css">
-</head><body class="panel">
-<main><div class="blue"><h1>Pannello admin</h1><p class="mut" id="who">Carico</p></div>
-<div class="seg"><button id="t-u" aria-pressed="true">Utenti</button><button id="t-a" aria-pressed="false">Accessi</button></div>
-<section id="users"><form id="nf"><h2>Nuovo utente</h2><p><label for="nu">Nome utente</label><input class="in" id="nu" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="es. marco.rossi" required></p>
-<div class="row"><p><label for="nr">Ruolo</label><select class="in" id="nr"></select></p><p id="ntw"><label for="nt">Trainer</label><select class="in" id="nt"></select></p></div><p><button class="btn go">Crea utente</button></p></form>
-<h2 id="cnt">Utenti</h2><input class="in" id="q" type="search" placeholder="Cerca per nome" aria-label="Cerca utente"><div id="list"></div></section>
-<section id="access" hidden><p class="mut">Ultimi 90 giorni, tentativi falliti compresi.</p><div id="log"></div><p><button class="btn" id="more" hidden>Mostra altri</button></p></section>
-<div class="row foot"><a class="btn" href="/">Apri l'app</a><a class="btn" href="/account.html">Account</a><button class="btn red" id="out">Esci</button></div></main>
+<meta name="theme-color" content="#11151A"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/icon-180.png"><link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/vercel.css"><link rel="stylesheet" href="/admin.css">
+</head><body class="adm">
+<header id="side"><div class="brand"><img src="/favicon.svg" width="36" height="36" alt=""><span><b>FORENTRA</b><small id="who">Amministrazione</small></span></div>
+<nav id="nav" aria-label="Sezioni">
+<button data-t="home"><svg class="ic" viewBox="0 0 24 24"><path d="M4 13h6V4H4zM14 20h6v-9h-6zM4 20h6v-3H4zM14 7h6V4h-6z"/></svg>Panoramica</button>
+<button data-t="users"><svg class="ic" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.500-6s6.500 2.400 6.500 6M16 4.800a3.500 3.500 0 0 1 0 6.400M18 14.500c2.200.8 3.500 2.800 3.500 5.500"/></svg>Utenti</button>
+<button data-t="access"><svg class="ic" viewBox="0 0 24 24"><path d="M14 4h5a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1h-5M4 12h11M11 8l4 4-4 4"/></svg>Accessi</button>
+<button data-t="audit"><svg class="ic" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h5"/></svg>Modifiche</button>
+<button data-t="tickets"><svg class="ic" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4zM12 8v3M12 13.500v.1"/></svg>Segnalazioni</button></nav>
+<div class="acts"><a href="/">Apri l'app</a><a href="/account.html">Account</a><button id="out">Esci</button></div></header>
+<main>
+<section id="home"><div class="head"><h1>Panoramica</h1></div><div class="kpi" id="kpi"></div>
+<div class="cols"><div class="card"><h2>Accessi, ultimi 14 giorni</h2><p class="key"><span class="k1"></span>Riusciti<span class="k2"></span>Rifiutati</p><div id="chart"></div></div>
+<div class="card"><h2>Da controllare</h2><div id="todo"></div></div></div>
+<div id="pbox"></div><div class="cols"><div class="card"><h2>Trainer</h2><div id="load"></div></div><div class="card"><h2>Sistema</h2><dl id="sys"></dl></div></div></section>
+<section id="users" hidden><div class="head"><h1>Utenti</h1><div class="tools"><button class="b" id="ucsv">Esporta CSV</button><button class="b pri" id="add">Nuovo utente</button></div></div>
+<div class="filt"><input class="in" id="q" type="search" placeholder="Cerca per nome" aria-label="Cerca utente"><select class="in" id="fr" aria-label="Ruolo"></select><select class="in" id="fs" aria-label="Stato"></select><select class="in" id="ft" aria-label="Trainer"></select></div>
+<div id="bulk" hidden><b id="bn"></b><button class="b" data-b="tr">Assegna trainer</button><button class="b" data-b="off">Disattiva</button><button class="b" data-b="on">Riattiva</button><button class="b" data-b="no">Annulla selezione</button></div>
+<div class="card flush"><table id="ut"></table></div><p class="mut" id="cnt"></p></section>
+<section id="access" hidden><div class="head"><h1>Accessi</h1><div class="tools"><button class="b" id="acsv">Esporta CSV</button></div></div>
+<div class="filt"><select class="in" id="ao" aria-label="Esito"></select><select class="in" id="au" aria-label="Utente"></select></div>
+<div class="card flush"><table id="at"></table></div><p><button class="b" id="amore" hidden>Mostra altri</button></p><p class="mut">Conservati 90 giorni, tentativi rifiutati compresi.</p></section>
+<section id="tickets" hidden><div class="head"><h1>Segnalazioni</h1></div><div class="filt"><select class="in" id="td" aria-label="Stato"></select></div><div id="tl"></div><p><button class="b" id="tmore" hidden>Mostra altre</button></p><p class="mut">Chi scrive vede la tua risposta in Feedback e segnalazioni.</p></section>
+<section id="audit" hidden><div class="head"><h1>Modifiche</h1><div class="tools"><button class="b" id="gcsv">Esporta CSV</button></div></div>
+<div class="card flush"><table id="gt"></table></div><p><button class="b" id="gmore" hidden>Mostra altri</button></p><p class="mut">Chi ha modificato gli account e quando. Conservate un anno.</p></section>
+</main>
 <dialog id="dlg"></dialog><div id="toast" role="status"></div>
 <script src="/ui.js"></script>
+<script src="/push.js"></script>
 <script src="/admin.js"></script>
 </body></html>

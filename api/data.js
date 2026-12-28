@@ -15,6 +15,6 @@ export const PUT = route(async (request, user) => {
   if (!b || !PATH.test(b.path) || !b.body || typeof b.body !== 'object' || Array.isArray(b.body)) return json({ error: 'Dati non validi' }, 400);
   if (b.user !== user.id) return json({ error: 'Sessione di un altro utente' }, 409);
   await query(`INSERT INTO pt_docs (user_id, path, body, rev) VALUES ($1, $2, $3, nextval('pt_rev'))
-    ON CONFLICT (user_id, path) DO UPDATE SET body = EXCLUDED.body, rev = EXCLUDED.rev`, [user.id, b.path, JSON.stringify(b.body)]);
+    ON CONFLICT (user_id, path) DO UPDATE SET body = EXCLUDED.body, rev = EXCLUDED.rev, at = now()`, [user.id, b.path, JSON.stringify(b.body)]);
   return json({ ok: true });
 }, 'user');

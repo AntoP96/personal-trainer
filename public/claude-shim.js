@@ -1,4 +1,4 @@
-// Sostituisce i servizi che l'app usa dentro Claude (archivio, download, coach) con quelli di questo progetto.
+// Sostituisce i servizi che l'app usa dentro Claude (archivio, download) con quelli di questo progetto.
 (() => {
   const docs = new Map(), listeners = new Set();
   const uid = localStorage.getItem('pt-auth'), base = `data/users/${uid}/`;
@@ -48,34 +48,16 @@
     },
   };
 
-  // Coach: gli strumenti (storico, crea seduta) girano nel telefono, la chiave API resta sul server.
-  async function sample(input, { tools = [], signal, onText } = {}) {
-    const messages = structuredClone(input), defs = tools.map((t) => ({ name: t.name, description: t.description, input_schema: t.inputSchema }));
-    for (let i = 0; i < 6; i++) {
-      const r = await send('/api/coach', 'POST', { messages, tools: defs }, signal);
-      const text = r.content.filter((c) => c.type === 'text').map((c) => c.text).join('');
-      if (r.stop_reason !== 'tool_use') { onText?.({ text, delta: text }); return { text, truncated: r.stop_reason === 'max_tokens' }; }
-      messages.push({ role: 'assistant', content: r.content });
-      const results = [];
-      for (const c of r.content.filter((x) => x.type === 'tool_use')) {
-        try { const out = await tools.find((t) => t.name === c.name).execute(c.input); results.push({ type: 'tool_result', tool_use_id: c.id, content: typeof out === 'string' ? out : JSON.stringify(out) }); }
-        catch { results.push({ type: 'tool_result', tool_use_id: c.id, is_error: true, content: 'Strumento non riuscito' }); }
-      }
-      messages.push({ role: 'user', content: results });
-    }
-    throw fail('unavailable');
-  }
-
-  const services = { db, downloads, sample, user: { id: async () => uid } };
+  const services = { db, downloads, user: { id: async () => uid } };
   window.claude = { use: async (n) => services[n] || null };
   window.PT = {
     info() { try { return JSON.parse(localStorage.getItem('pt-me')) || {}; } catch { return {}; } },
     panel() { return { admin: ['Pannello admin', '/admin.html'], trainer: ['Le persone che segui', '/trainer.html'] }[this.info().role]; },
     noauth: 'Dati salvati solo su questo dispositivo.',
-    coach: 'Il coach non è attivo: aggiungi ANTHROPIC_API_KEY nelle variabili di Vercel. Il resto dell\'app funziona lo stesso.',
     async logout(pending) {
       const t = document.getElementById('toast'), say = (m) => { t.textContent = m; t.classList.add('on'); setTimeout(() => t.classList.remove('on'), 4000); };
       if (pending) return say('Ci sono dati non ancora salvati online. Riprova tra poco, con la rete attiva.');
+      await Push.off();
       try { await call('/api/login', { method: 'DELETE' }); } catch { return say('Serve la connessione per uscire.'); }
       for (const k of ['pt-auth', 'pt-v1', 'pt-me']) localStorage.removeItem(k); location.replace('/login.html');
     },

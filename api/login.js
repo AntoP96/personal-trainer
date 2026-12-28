@@ -1,7 +1,7 @@
 import { USERNAME, cleanName, clearCookie, configured, currentUser, hashPassword, json, newId, okPassword, readJson, route, sessionCookie, verifyPassword } from '../lib/auth.js';
 import { allowed, query } from '../lib/db.js';
 
-const me = (u) => ({ logged: true, id: u.id, username: u.username, role: u.role, trainer: u.trainer || null, must: u.must_change, coach: !!process.env.ANTHROPIC_API_KEY });
+const me = (u) => ({ logged: true, id: u.id, username: u.username, role: u.role, trainer: u.trainer || null, must: u.must_change });
 
 export const GET = route(async (request) => {
   const u = await currentUser(request);
@@ -29,6 +29,7 @@ export const POST = route(async (request) => {
   if (!good) return json({ error: 'Utente o password non corretti' }, 401);
   await query('UPDATE pt_users SET last_login = now() WHERE id = $1', [u.id]);
   await query("DELETE FROM pt_access WHERE at < now() - interval '90 days'");
+  await query("DELETE FROM pt_msgs WHERE at < now() - interval '30 days'");
   await query('DELETE FROM pt_limits WHERE key = ANY($1) OR until < now()', [['ip:' + ip, 'u:' + name]]);
   return json(me(u), 200, { 'Set-Cookie': sessionCookie(u) });
 });

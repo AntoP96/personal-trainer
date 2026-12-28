@@ -20,21 +20,25 @@ function weekSets(ss,now){const a=weekStart(now),o=Object.fromEntries(Object.key
  for(const s of ss)if(weekStart(s.start)===a)for(const it of s.items){const e=BY[it.ex];if(!e||e.q==='cardio')continue;const n=work(it).length;o[e.m]+=n;for(const m of e.s)o[m]+=n/2}return o}
 function weekTarget(m,p){let b=[8,11,14][p.level]*({massa:1,forza:.85,dimagrimento:.8,salute:.7}[p.goal])*Math.min(1,.55+p.days*.12);
  if(!BIG.includes(m))b*=.6;if(['adduttori','lombari'].includes(m))b*=.5;if((p.focus||[]).includes(m))b*=1.35;return Math.max(2,Math.round(b))}
-function usable(e,p,ss,now,extra=[]){if(!p.eq.includes(e.q)||(p.off||[]).includes(e.id))return false;
+// Esercizi esclusi dal trainer
+const ban=new Set();
+function usable(e,p,ss,now,extra=[]){if(ban.has(e.id)||!p.eq.includes(e.q)||(p.off||[]).includes(e.id))return false;
  if(e.no.some(x=>p.lim.includes(x)||extra.includes(x)))return false;
  const h=exHistory(e.id,ss)[0];return !(h&&h.pain&&now-h.t<14*DAY)}
 // Obiettivo: proposta del motore, oppure il carico scelto a mano se più recente dell'ultima seduta
-function target(e,p,ss,now,energy=2){const b=suggest(e,p,ss,now,energy);if(p.rests?.[e.id]&&b.rest)b.rest=p.rests[e.id];const o=p.loads&&p.loads[e.id],l=exHistory(e.id,ss)[0];
- if(!o||now-o.t>21*DAY||(l&&l.t>=o.t))return b;return{...b,w:o.w,reps:o.reps,sets:o.sets,man:1,sug:{w:b.w,reps:b.reps,sets:b.sets},why:'Carico scelto da te.'}}
-function suggest(e,p,ss,now,energy=2){
- if(e.q==='cardio'){const l=exHistory(e.id,ss)[0],m=l&&l.sets.at(-1).r;return{w:0,reps:m?Math.min(40,m<20?m+1:m):p.goal==='dimagrimento'?15:8,lo:5,hi:40,sets:1,rest:0,why:m?`Ultima volta ${m} minuti. Tieni un ritmo in cui riesci ancora a parlare.`:'Ritmo in cui riesci ancora a parlare.'}}
+// c: esercizio della scheda del trainer, con serie, ripetizioni, recupero e, se fissato, carico
+function target(e,p,ss,now,energy=2,c){let b=suggest(e,p,ss,now,energy,c);if(!c&&p.rests?.[e.id]&&b.rest)b.rest=p.rests[e.id];const o=p.loads&&p.loads[e.id],l=exHistory(e.id,ss)[0];
+ if(c&&c.w!=null&&e.q!=='cardio'&&!l?.pain)b={...b,reps:b.w===c.w&&!b.first?b.reps:c.lo,w:c.w,fix:1,first:0,why:'Carico fissato dal tuo trainer.'};
+ if(!o||now-o.t>21*DAY||(l&&l.t>=o.t)||(c&&c.at>=o.t))return b;return{...b,w:o.w,reps:o.reps,sets:o.sets,man:1,sug:{w:b.w,reps:b.reps,sets:b.sets},why:'Carico scelto da te.'}}
+function suggest(e,p,ss,now,energy=2,c){
+ if(e.q==='cardio'){if(c)return{w:0,reps:c.hi,lo:c.lo,hi:c.hi,sets:1,rest:0,why:'Durata scelta dal tuo trainer.'};const l=exHistory(e.id,ss)[0],m=l&&l.sets.at(-1).r;return{w:0,reps:m?Math.min(40,m<20?m+1:m):p.goal==='dimagrimento'?15:8,lo:5,hi:40,sets:1,rest:0,why:m?`Ultima volta ${m} minuti. Tieni un ritmo in cui riesci ancora a parlare.`:'Ritmo in cui riesci ancora a parlare.'}}
  let[lo,hi,rest]=RANGE[p.goal][e.c?'c':'i'];if(p.goal==='forza'&&(p.level===0||e.q!=='bilanciere')&&e.c)[lo,hi]=[6,8];
  if(e.u==='sec')[lo,hi]=[20,60];else if(e.u==='rip')[lo,hi]=e.rg||[8,20];
- let sets=energy===1?2:(p.level===2&&e.c&&energy===3?4:3);const T=o=>({lo,hi,sets,rest,...o});const un=e.u==='sec'?'secondi':'ripetizioni';
+ let sets=energy===1?2:(p.level===2&&e.c&&energy===3?4:3);if(c){lo=c.lo;hi=c.hi;rest=c.rest;sets=energy===1?Math.max(1,c.sets-1):c.sets}const T=o=>({lo,hi,sets,rest,...o});const un=e.u==='sec'?'secondi':'ripetizioni';
  const H=exHistory(e.id,ss),L=H[0];
  if(!L){if(e.u!=='kg')return T({w:0,reps:lo,first:1,why:`Prima volta: fermati quando la tecnica peggiora.`});
   const w=Math.max(e.inc,Math.floor(p.kg*e.w*[.55,.9,1.2][p.level]*(p.sex==='f'?.65:1)*.85/e.inc)*e.inc);
-  return T({w,reps:lo+1,first:1,why:'Stima prudente per la prima volta. Se è troppo leggero o pesante, correggo dalla serie dopo.'})}
+  return T({w,reps:Math.min(hi,lo+1),first:1,why:'Stima prudente per la prima volta. Se è troppo leggero o pesante, correggo dalla serie dopo.'})}
  const cnt={};L.sets.forEach(s=>cnt[s.w]=(cnt[s.w]||0)+1);const w=+Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a]||b-a)[0];
  const at=L.sets.filter(s=>s.w===w),mn=Math.min(...at.map(s=>s.r)),rir=at.reduce((a,s)=>a+(s.rir??2),0)/at.length,gap=(now-L.t)/DAY;
  const txt=`ultima volta ${e.u==='kg'?kg(w)+' kg × ':''}${at.map(s=>s.r).join(', ')}`;
@@ -46,7 +50,7 @@ function suggest(e,p,ss,now,energy=2){
  if(L.pain)return T({w:lower(.8),reps:lo,why:'Riprendi più leggero: l\'ultima volta avevi segnalato fastidio.'});
  if(gap>21)return T({w:lower(.85),reps:lo,why:`Riduco del 15%: ${Math.round(gap)} giorni di pausa da questo esercizio.`});
  const best=H.slice(0,3).map(h=>Math.max(...h.sets.map(e1)));
- if(best.length===3&&best[0]<best[1]*.97&&best[1]<best[2]*.97){sets=2;return T({w:lower(.9),reps:lo+1,why:'Scarico: due cali di fila. Meno peso e meno serie per recuperare.'})}
+ if(best.length===3&&best[0]<best[1]*.97&&best[1]<best[2]*.97){sets=Math.min(sets,2);return T({w:lower(.9),reps:Math.min(hi,lo+1),why:'Scarico: due cali di fila. Meno peso e meno serie per recuperare.'})}
  if(energy===1)return T({w:lower(.95),reps:lo,why:'Oggi energia bassa: una serie in meno e carico più leggero.'});
  if(mn<lo)return T({w:lower(.95),reps:lo,why:`Scendo di poco: ${txt}, sotto le ${lo} previste.`});
  if((mn>=hi&&rir>=1)||(rir>=3.5&&mn>=lo)){
@@ -57,6 +61,7 @@ function suggest(e,p,ss,now,energy=2){
 // Dopo ogni serie: cosa fare nella prossima
 function adapt(e,tg,set,prev=[]){const n={w:set.w,reps:tg.reps,msg:''};
  if(e.u!=='kg'){if(set.rir===0){n.reps=Math.max(e.u==='sec'?15:5,Math.round(set.r*.85));n.msg='Eri al limite: accorcio la prossima serie.'}else if(set.rir>=4){n.reps=set.r+(e.u==='sec'?10:3);n.msg='Facile: allungo la prossima serie.'}else n.msg='Bene così, stesso obiettivo.';return n}
+ if(tg.fix){n.msg=set.r<tg.lo?`Sotto le ${tg.lo} previste: recupera bene. Se succede ancora, abbassa il peso e scrivilo al trainer.`:set.rir>=4?'Facile: scrivilo al trainer, può alzare il carico.':'Bene così, stesso carico.';return n}
  const hard=prev.some(x=>x.w>set.w&&(x.rir===0||x.r<tg.lo));
  if(set.rir>=4&&set.r>=tg.lo&&!hard){const k=tg.first?2:1,cap=Math.max(e.inc,set.w*.2);n.w=set.w+(e.inc*k<=cap?e.inc*k:e.inc);n.msg=`Troppo leggero: salgo a ${kg(n.w)} kg.`}
  else if(set.rir===0&&set.r>=tg.lo){n.reps=Math.max(tg.lo,set.r-1);n.msg=`Eri al limite: stesso peso, punta a ${n.reps}.`}
@@ -113,12 +118,30 @@ const blank=()=>({goal:'massa',level:0,days:3,min:60,kg:'',sex:'',eq:Object.keys
 const GO={massa:'Massa muscolare',forza:'Forza',dimagrimento:'Dimagrimento',salute:'Tenersi in forma'},LV=['Principiante','Intermedio','Avanzato'];
 const BF=[['kg','Peso (kg)'],['vita','Vita (cm)'],['petto','Petto (cm)'],['braccio','Braccio (cm)'],['coscia','Coscia (cm)']];
 const okId=v=>typeof v==='string'&&/^[A-Za-z0-9_-]{1,64}$/.test(v),nn=(v,m=1e4)=>{v=+v;return isFinite(v)&&v>=0?Math.min(v,m):0},only=(a,o)=>Array.isArray(a)?a.filter(x=>typeof x==='string'&&Object.hasOwn(o,x)):[];
+const cleanItems=s=>s.items.filter(i=>i&&Object.hasOwn(BY,i.ex)&&Array.isArray(i.sets)).map(i=>({ex:i.ex,sets:i.sets.filter(x=>x&&nn(x.r)>0).map(x=>({w:nn(x.w,999),r:nn(x.r,999),rir:x.rir==null?null:nn(x.rir,4),t:nn(x.t,1e14),...(x.pw==null?{}:{pw:nn(x.pw,999),pr:nn(x.pr,999)}),...(BY[i.ex].cx&&x.x?{x:Object.fromEntries(BY[i.ex].cx.filter(c=>x.x[c[0]]!=null).map(c=>[c[0],nn(x.x[c[0]],999)]))}:{})})),
+  tgt:{w:nn(i.tgt?.w,999),reps:nn(i.tgt?.reps,999),sets:nn(i.tgt?.sets,20),rest:nn(i.tgt?.rest,600),lo:nn(i.tgt?.lo,999),hi:nn(i.tgt?.hi,999)},...(okId(i.ss)?{ss:i.ss}:{}),...(i.pain?{pain:true}:{}),...(i.skip?{skip:true}:{}),...(i.note?{note:String(i.note).slice(0,300)}:{})}));
+// Seduta ancora in corso, come la vede il trainer
+function cleanLive(s){if(!s||s.done!==false||!okId(s.id)||!(+s.start>0)||!Array.isArray(s.items))return null;const items=cleanItems(s),c=s.items[s.cur];const cur=Math.max(0,items.findIndex(i=>i.ex===c?.ex));
+ return{id:s.id,start:+s.start,title:String(s.title||'Allenamento').slice(0,80),cur,items,next:c?.nx?{w:nn(c.nx.w,999),r:nn(c.nx.r,999)}:null,rest:+s.rest?.end>0?+s.rest.end:0}}
 function cleanSes(s){if(!s||!okId(s.id)||!(+s.start>0)||!Array.isArray(s.items))return null;
- const items=s.items.filter(i=>i&&Object.hasOwn(BY,i.ex)&&Array.isArray(i.sets)).map(i=>({ex:i.ex,sets:i.sets.filter(x=>x&&nn(x.r)>0).map(x=>({w:nn(x.w,999),r:nn(x.r,999),rir:x.rir==null?null:nn(x.rir,4),t:nn(x.t,1e14),...(x.pw==null?{}:{pw:nn(x.pw,999),pr:nn(x.pr,999)}),...(BY[i.ex].cx&&x.x?{x:Object.fromEntries(BY[i.ex].cx.filter(c=>x.x[c[0]]!=null).map(c=>[c[0],nn(x.x[c[0]],999)]))}:{})})),
-  tgt:{w:nn(i.tgt?.w,999),reps:nn(i.tgt?.reps,999),sets:nn(i.tgt?.sets,20),rest:nn(i.tgt?.rest,600),lo:nn(i.tgt?.lo,999),hi:nn(i.tgt?.hi,999)},...(okId(i.ss)?{ss:i.ss}:{}),...(i.pain?{pain:true}:{}),...(i.note?{note:String(i.note).slice(0,300)}:{})})).filter(i=>i.sets.length||i.pain);
- return items.length?{id:s.id,start:+s.start,end:nn(s.end,1e14)||+s.start+36e5,done:true,title:String(s.title||'Allenamento').slice(0,80),min:nn(s.min,300),energy:nn(s.energy,3)||2,items}:null}
+ const items=cleanItems(s).filter(i=>i.sets.length||i.pain);
+ return items.length?{id:s.id,start:+s.start,end:nn(s.end,1e14)||+s.start+36e5,done:true,title:String(s.title||'Allenamento').slice(0,80),...(okId(s.day)?{day:s.day,cp:only(s.cp,BY)}:{}),min:nn(s.min,300),energy:nn(s.energy,3)||2,items}:null}
 function cleanPro(p){if(!p||!Object.hasOwn(GO,p.goal)||![0,1,2].includes(p.level)||!(p.kg>=30&&p.kg<=300))return null;const nums=o=>Object.fromEntries(Object.entries(o||{}).filter(([k])=>Object.hasOwn(BY,k)));
- return{...blank(),goal:p.goal,level:p.level,days:Math.max(2,nn(p.days,6)),min:Math.max(20,nn(p.min,90)),kg:+p.kg,sex:['m','f'].includes(p.sex)?p.sex:'',eq:only(p.eq,EQ),lim:only(p.lim,LIM),focus:only(p.focus,MUS),off:only(p.off,BY),fav:only(p.fav,BY),
+ return{...blank(),goal:p.goal,level:p.level,days:Math.max(2,nn(p.days,6)),min:Math.max(20,nn(p.min,90)),kg:+p.kg,sex:['m','f'].includes(p.sex)?p.sex:'',eq:only(p.eq,EQ),lim:only(p.lim,LIM),focus:only(p.focus,MUS),off:only(p.off,BY),fav:only(p.fav,BY),wd:Array.isArray(p.wd)?[...new Set(p.wd.filter(x=>Number.isInteger(x)&&x>=0&&x<7))]:[],
   rests:Object.fromEntries(Object.entries(nums(p.rests)).map(([k,v])=>[k,Math.max(15,nn(v,300))])),loads:Object.fromEntries(Object.entries(nums(p.loads)).map(([k,v])=>[k,{w:nn(v?.w,999),reps:nn(v?.reps,600)||1,sets:nn(v?.sets,10)||1,t:nn(v?.t,1e14)}]))}}
 const cleanBody=x=>{if(!x||!okId(x.id)||!(+x.t>0))return null;const m={id:x.id,t:+x.t};for(const[k]of BF)if(nn(x[k]))m[k]=nn(x[k],400);return m};
-if(typeof module!=='undefined')module.exports={plan,target,adapt,recovery,weekSets,weekTarget,alternatives,record,volume,exHistory,weekStart,nSets,usable,estMins,pairUp,fixSS};
+// Mese: una riga per settimana, con quante sedute sull'obiettivo. info(giorno) dice cosa c'è in quel giorno
+function monthGrid(m,info,goal){const key=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'),t=key(new Date()),M=m.getMonth();let d=new Date(m.getFullYear(),M,1-(m.getDay()+6)%7,12),h='LMMGVSD'.split('').map(x=>`<b>${x}</b>`).join('')+'<b></b>';
+ do{let n=0;for(let i=0;i<7;i++){const k=key(d),o=info(k);n+=o.done||0;h+=d.getMonth()===M?`<button data-a="cd" data-v="${k}" class="${o.done?'dn':o.sel?'sl':o.plan?'pl':''} ${k===t?'td':''}" aria-pressed="${!!o.sel}" aria-label="${d.getDate()}${o.done?', allenamento fatto':o.plan?', programmato':''}">${d.getDate()}</button>`:'<i></i>';d=new Date(d.getFullYear(),d.getMonth(),d.getDate()+1,12)}h+=`<em class="${goal&&n>=goal?'ok':''}">${goal?`${n}/${goal}`:n}</em>`}while(d.getMonth()===M);return`<div class="cal">${h}</div>`}
+// Scheda del trainer, ripulita: solo esercizi conosciuti e valori possibili
+function cleanProg(v){if(!v||v.del||!Array.isArray(v.days))return null;const at=nn(v.at,1e14);
+ const days=v.days.filter(d=>d&&okId(d.id)&&Array.isArray(d.items)).map(d=>({id:d.id,name:String(d.name||'Allenamento').slice(0,40),items:fixSS(d.items.filter(i=>i&&Object.hasOwn(BY,i.ex)).map(i=>{const lo=Math.max(1,nn(i.lo,600));return{ex:i.ex,sets:Math.max(1,nn(i.sets,10)),lo,hi:Math.max(lo,nn(i.hi,600)),rest:nn(i.rest,600),w:i.w==null?null:nn(i.w,999),note:String(i.note||'').slice(0,300),at,...(okId(i.ss)?{ss:i.ss}:{})}}))})).filter(d=>d.items.length);
+ return{by:String(v.by||'').slice(0,40),at,note:String(v.note||'').slice(0,600),off:only(v.off,BY),days}}
+// Giorno della scheda: quello dopo l'ultimo svolto
+function nextDay(pg,ss){const l=[...ss].sort((a,b)=>b.start-a.start).find(s=>pg.days.some(d=>d.id===s.day));return pg.days[l?(pg.days.findIndex(d=>d.id===l.day)+1)%pg.days.length:0]}
+function coachPlan(pg,day,p,ss,now,o={}){const no=day.items.filter(i=>BY[i.ex].no.some(x=>(o.avoid||[]).includes(x)));
+ const items=fixSS(day.items.filter(i=>!no.includes(i)).map(i=>({ex:i.ex,sets:[],tgt:target(BY[i.ex],p,ss,now,o.energy||2,i),...(i.ss?{ss:i.ss}:{}),...(i.note?{cn:i.note}:{})})));
+ for(const i of items)if(i.ss)i.tgt.sets=Math.max(...items.filter(x=>x.ss===i.ss).map(x=>x.tgt.sets));
+ const why=[],last=ss.reduce((a,s)=>Math.max(a,s.start),0);if(now-last<12*36e5)why.push('Ti sei già allenato oggi: meglio riposare.');if(pg.note)why.push(pg.note);if(no.length)why.push(`Tolti per il fastidio di oggi: ${no.map(i=>BY[i.ex].n).join(', ')}.`);
+ return{title:day.name,items,why,coach:1,mins:estMins(items)}}
+if(typeof module!=='undefined')module.exports={plan,target,adapt,recovery,weekSets,weekTarget,alternatives,record,volume,exHistory,weekStart,nSets,usable,estMins,pairUp,fixSS,cleanLive,cleanProg,nextDay,coachPlan,ban};

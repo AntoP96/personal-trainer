@@ -11,7 +11,7 @@
     // Aggiorna ruolo e trainer senza far aspettare
     fetch('/api/login').then((r) => r.ok && r.json()).then((s) => { if (s?.logged && s.id === localStorage.getItem('pt-auth')) localStorage.setItem('pt-me', JSON.stringify(s)); }).catch(() => {});
   }
-  for (const f of ['claude-shim', 'data', 'engine', 'poses', 'figure', 'store', 'app']) {
+  for (const f of ['claude-shim', 'data', 'engine', 'poses', 'figure', 'store', 'push', 'chat', 'app']) {
     await new Promise((ok, no) => { const s = document.createElement('script'); s.src = `/${f}.js`; s.onload = ok; s.onerror = no; document.body.append(s); });
   }
 })().catch(() => { document.getElementById('app').innerHTML = '<p class="boot">Non riesco a caricare l\'app. Controlla la connessione e riapri.</p>'; });

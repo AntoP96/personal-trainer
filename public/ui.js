@@ -34,6 +34,7 @@ async function logout() {
   let dirty = 0;
   try { dirty = Object.keys(JSON.parse(localStorage.getItem('pt-v1'))?.dirty || {}).length; } catch { /* nessun dato locale */ }
   if (dirty) return toast('Hai allenamenti non ancora salvati online: apri l\'app con la rete attiva, poi esci.');
+  try { const s = await (await navigator.serviceWorker?.getRegistration())?.pushManager?.getSubscription(); if (s) { await fetch('/api/push', { method: 'DELETE', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ endpoint: s.endpoint }) }); await s.unsubscribe(); } } catch { /* nessuna notifica attiva */ }
   if (await api('/api/login', 'DELETE')) { for (const k of ['pt-auth', 'pt-v1', 'pt-me']) localStorage.removeItem(k); location.replace('/login.html'); }
 }
 $('out')?.addEventListener('click', logout);
