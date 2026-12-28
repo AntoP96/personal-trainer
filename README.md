@@ -1,6 +1,6 @@
 # FORENTRA
 
-Train. Grow. Evolve.
+Force. Energy. Training.
 
 La tua piattaforma di allenamento personalizzato: segui le schede del tuo coach, registra le prestazioni e controlla i progressi.
 
