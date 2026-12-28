@@ -18,7 +18,7 @@ const Store=(()=>{const KEY='pt-v1';let d={uid:null,profile:null,sessions:{},bod
   db.doc(base+'/profile').onSnapshot(s=>{if(s.exists&&!d.dirty['profile/x']&&st(s.data())!==st(d.profile)){d.profile=structuredClone(s.data());saveLocal();cb('data')}
    if(!s.metadata.fromCache){if(!s.exists&&d.profile&&!d.dirty['profile/x'])d.dirty['profile/x']=1;seen('profile')}},bad);
   for(const t of['sessions','body'])db.collection(base+'/lists/'+t).onSnapshot(q=>{let ch=false;const ids=new Set();
-   for(const x of q.docs){ids.add(x.id);const k=t+'/'+x.id;if(d.dirty[k]||d.dead[k])continue;const v=x.data();if(v.del){if(d[t][x.id]){delete d[t][x.id];ch=true}continue}if(st(v)!==st(d[t][x.id])){d[t][x.id]=structuredClone(v);ch=true}}
+   for(const x of q.docs){ids.add(x.id);const k=t+'/'+x.id;if(d.dirty[k]||d.dead[k])continue;const v=x.data();if(t==='sessions'&&!v.del&&!(v.id===x.id&&+v.start>0&&Array.isArray(v.items)&&v.items.every(i=>i&&Array.isArray(i.sets)&&BY[i.ex])))continue;if(v.del){if(d[t][x.id]){delete d[t][x.id];ch=true}continue}if(st(v)!==st(d[t][x.id])){d[t][x.id]=structuredClone(v);ch=true}}
    if(!q.metadata.fromCache){ // manca online ma non è stato eliminato: la copia locale è buona, si ricarica
     let up=0;for(const id in d[t])if(!ids.has(id)&&!d.dirty[t+'/'+id]){d.dirty[t+'/'+id]=1;up=1}seen(t);if(up){saveLocal();clearTimeout(timer);timer=setTimeout(push,400)}}
    if(ch){saveLocal();cb('data')}},bad)}

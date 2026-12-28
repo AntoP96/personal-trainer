@@ -108,4 +108,17 @@ function alternatives(id,p,ss,now,used=[],avoid=[]){const e=BY[id];return EX.fil
 function record(id,ss){let b=null;for(const h of exHistory(id,ss))for(const s of h.sets)if(!b||(BY[id].u==='kg'?s.w>b.w||(s.w===b.w&&s.r>b.r):s.r>b.r))b={...s,t:h.t};return b}
 function volume(s){return s.items.reduce((a,it)=>a+(BY[it.ex]?.u==='kg'?work(it).reduce((x,y)=>x+y.w*y.r*(BY[it.ex].per&&it.ex!=='goblet'?2:1),0):0),0)}
 function nSets(s){return s.items.reduce((a,it)=>a+work(it).length,0)}
+// Profilo, misure e controllo dei dati che arrivano da file o da altre persone
+const blank=()=>({goal:'massa',level:0,days:3,min:60,kg:'',sex:'',eq:Object.keys(EQ),lim:[],focus:[],off:[],fav:[]});
+const GO={massa:'Massa muscolare',forza:'Forza',dimagrimento:'Dimagrimento',salute:'Tenersi in forma'},LV=['Principiante','Intermedio','Avanzato'];
+const BF=[['kg','Peso (kg)'],['vita','Vita (cm)'],['petto','Petto (cm)'],['braccio','Braccio (cm)'],['coscia','Coscia (cm)']];
+const okId=v=>typeof v==='string'&&/^[A-Za-z0-9_-]{1,64}$/.test(v),nn=(v,m=1e4)=>{v=+v;return isFinite(v)&&v>=0?Math.min(v,m):0},only=(a,o)=>Array.isArray(a)?a.filter(x=>typeof x==='string'&&Object.hasOwn(o,x)):[];
+function cleanSes(s){if(!s||!okId(s.id)||!(+s.start>0)||!Array.isArray(s.items))return null;
+ const items=s.items.filter(i=>i&&Object.hasOwn(BY,i.ex)&&Array.isArray(i.sets)).map(i=>({ex:i.ex,sets:i.sets.filter(x=>x&&nn(x.r)>0).map(x=>({w:nn(x.w,999),r:nn(x.r,999),rir:x.rir==null?null:nn(x.rir,4),t:nn(x.t,1e14),...(x.pw==null?{}:{pw:nn(x.pw,999),pr:nn(x.pr,999)}),...(BY[i.ex].cx&&x.x?{x:Object.fromEntries(BY[i.ex].cx.filter(c=>x.x[c[0]]!=null).map(c=>[c[0],nn(x.x[c[0]],999)]))}:{})})),
+  tgt:{w:nn(i.tgt?.w,999),reps:nn(i.tgt?.reps,999),sets:nn(i.tgt?.sets,20),rest:nn(i.tgt?.rest,600),lo:nn(i.tgt?.lo,999),hi:nn(i.tgt?.hi,999)},...(okId(i.ss)?{ss:i.ss}:{}),...(i.pain?{pain:true}:{}),...(i.note?{note:String(i.note).slice(0,300)}:{})})).filter(i=>i.sets.length||i.pain);
+ return items.length?{id:s.id,start:+s.start,end:nn(s.end,1e14)||+s.start+36e5,done:true,title:String(s.title||'Allenamento').slice(0,80),min:nn(s.min,300),energy:nn(s.energy,3)||2,items}:null}
+function cleanPro(p){if(!p||!Object.hasOwn(GO,p.goal)||![0,1,2].includes(p.level)||!(p.kg>=30&&p.kg<=300))return null;const nums=o=>Object.fromEntries(Object.entries(o||{}).filter(([k])=>Object.hasOwn(BY,k)));
+ return{...blank(),goal:p.goal,level:p.level,days:Math.max(2,nn(p.days,6)),min:Math.max(20,nn(p.min,90)),kg:+p.kg,sex:['m','f'].includes(p.sex)?p.sex:'',eq:only(p.eq,EQ),lim:only(p.lim,LIM),focus:only(p.focus,MUS),off:only(p.off,BY),fav:only(p.fav,BY),
+  rests:Object.fromEntries(Object.entries(nums(p.rests)).map(([k,v])=>[k,Math.max(15,nn(v,300))])),loads:Object.fromEntries(Object.entries(nums(p.loads)).map(([k,v])=>[k,{w:nn(v?.w,999),reps:nn(v?.reps,600)||1,sets:nn(v?.sets,10)||1,t:nn(v?.t,1e14)}]))}}
+const cleanBody=x=>{if(!x||!okId(x.id)||!(+x.t>0))return null;const m={id:x.id,t:+x.t};for(const[k]of BF)if(nn(x[k]))m[k]=nn(x[k],400);return m};
 if(typeof module!=='undefined')module.exports={plan,target,adapt,recovery,weekSets,weekTarget,alternatives,record,volume,exHistory,weekStart,nSets,usable,estMins,pairUp,fixSS};

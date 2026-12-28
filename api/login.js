@@ -1,7 +1,7 @@
 import { USERNAME, cleanName, clearCookie, configured, currentUser, hashPassword, json, newId, okPassword, readJson, route, sessionCookie, verifyPassword } from '../lib/auth.js';
 import { allowed, query } from '../lib/db.js';
 
-const me = (u) => ({ logged: true, id: u.id, username: u.username, admin: u.admin, must: u.must_change, coach: !!process.env.ANTHROPIC_API_KEY });
+const me = (u) => ({ logged: true, id: u.id, username: u.username, role: u.role, trainer: u.trainer || null, must: u.must_change, coach: !!process.env.ANTHROPIC_API_KEY });
 
 export const GET = route(async (request) => {
   const u = await currentUser(request);
@@ -20,11 +20,15 @@ export const POST = route(async (request) => {
   if (ADMIN_USER && ADMIN_PASSWORD && name === cleanName(ADMIN_USER) && b.password === ADMIN_PASSWORD) {
     if (!okPassword(ADMIN_PASSWORD) || !USERNAME.test(name)) return json({ error: 'ADMIN_PASSWORD deve avere almeno 10 caratteri e ADMIN_USER solo lettere, numeri, punto, trattino.' }, 503);
     // Solo se non esiste ancora nessuno
-    await query('INSERT INTO pt_users (id, username, hash, admin) SELECT $1, $2, $3, true WHERE NOT EXISTS (SELECT 1 FROM pt_users) ON CONFLICT DO NOTHING', [newId(), name, await hashPassword(ADMIN_PASSWORD)]);
+    await query("INSERT INTO pt_users (id, username, hash, role) SELECT $1, $2, $3, 'admin' WHERE NOT EXISTS (SELECT 1 FROM pt_users) ON CONFLICT DO NOTHING", [newId(), name, await hashPassword(ADMIN_PASSWORD)]);
   }
-  const { rows: [u] } = await query('SELECT * FROM pt_users WHERE username = $1 AND active', [name]);
-  if (!(await verifyPassword(b.password, u?.hash))) return json({ error: 'Utente o password non corretti' }, 401);
+  const { rows: [u] } = await query('SELECT u.*, t.username AS trainer FROM pt_users u LEFT JOIN pt_users t ON t.id = u.trainer_id WHERE u.username = $1 AND u.active', [name]);
+  const good = await verifyPassword(b.password, u?.hash);
+  // Registro accessi: il nome digitato non si salva se l'utente non esiste, potrebbe essere una password scritta nel campo sbagliato
+  await query('INSERT INTO pt_access (ok, user_id, ip, agent) VALUES ($1, $2, $3, $4)', [good, u?.id ?? null, ip, (request.headers.get('user-agent') || '').slice(0, 300)]);
+  if (!good) return json({ error: 'Utente o password non corretti' }, 401);
   await query('UPDATE pt_users SET last_login = now() WHERE id = $1', [u.id]);
+  await query("DELETE FROM pt_access WHERE at < now() - interval '90 days'");
   await query('DELETE FROM pt_limits WHERE key = ANY($1) OR until < now()', [['ip:' + ip, 'u:' + name]]);
   return json(me(u), 200, { 'Set-Cookie': sessionCookie(u) });
 });

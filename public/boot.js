@@ -6,7 +6,10 @@
     const s = await fetch('/api/login').then((r) => r.json()).catch(() => null);
     if (!s?.logged) return toLogin();
     if (s.must) return location.replace('/account.html');
-    localStorage.setItem('pt-auth', s.id);
+    localStorage.setItem('pt-auth', s.id); localStorage.setItem('pt-me', JSON.stringify(s));
+  } else {
+    // Aggiorna ruolo e trainer senza far aspettare
+    fetch('/api/login').then((r) => r.ok && r.json()).then((s) => { if (s?.logged && s.id === localStorage.getItem('pt-auth')) localStorage.setItem('pt-me', JSON.stringify(s)); }).catch(() => {});
   }
   for (const f of ['claude-shim', 'data', 'engine', 'poses', 'figure', 'store', 'app']) {
     await new Promise((ok, no) => { const s = document.createElement('script'); s.src = `/${f}.js`; s.onload = ok; s.onerror = no; document.body.append(s); });

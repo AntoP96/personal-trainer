@@ -320,7 +320,7 @@ X('bike','Cyclette','quadricipiti',['polpacci'],'cardio',{u:'min',w:0,k:'bici',c
  er:[['Sella troppo bassa','Alzala per proteggere le ginocchia.'],['Schiena curva','Avvicina il manubrio.'],['Rimbalzare sulla sella','Aumenta un po\' la resistenza.']],
  })
 ];
-const BY=Object.fromEntries(EX.map(e=>[e.id,e]));
+const BY=Object.assign(Object.create(null),Object.fromEntries(EX.map(e=>[e.id,e])));
 // Superserie pronte: si eseguono di fila, il recupero arriva a fine giro
 const SUPER=[
 ['ss1','Spalle con disco',['lateral','platefront'],'Alzate laterali con i manubri e subito dopo il disco davanti.'],

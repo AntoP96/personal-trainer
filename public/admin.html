@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<title>Pannello admin, Personal trainer</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1746d1"><link rel="icon" href="/icon-192.png"><link rel="apple-touch-icon" href="/icon-180.png"><link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/vercel.css">
+</head><body class="panel">
+<main><div class="blue"><h1>Pannello admin</h1><p class="mut" id="who">Carico</p></div>
+<div class="seg"><button id="t-u" aria-pressed="true">Utenti</button><button id="t-a" aria-pressed="false">Accessi</button></div>
+<section id="users"><form id="nf"><h2>Nuovo utente</h2><p><label for="nu">Nome utente</label><input class="in" id="nu" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="es. marco.rossi" required></p>
+<div class="row"><p><label for="nr">Ruolo</label><select class="in" id="nr"></select></p><p id="ntw"><label for="nt">Trainer</label><select class="in" id="nt"></select></p></div><p><button class="btn go">Crea utente</button></p></form>
+<h2 id="cnt">Utenti</h2><input class="in" id="q" type="search" placeholder="Cerca per nome" aria-label="Cerca utente"><div id="list"></div></section>
+<section id="access" hidden><p class="mut">Ultimi 90 giorni, tentativi falliti compresi.</p><div id="log"></div><p><button class="btn" id="more" hidden>Mostra altri</button></p></section>
+<div class="row foot"><a class="btn" href="/">Apri l'app</a><a class="btn" href="/account.html">Account</a><button class="btn red" id="out">Esci</button></div></main>
+<dialog id="dlg"></dialog><div id="toast" role="status"></div>
+<script src="/ui.js"></script>
+<script src="/admin.js"></script>
+</body></html>

@@ -2,17 +2,17 @@
 <html lang="it"><head><meta charset="utf-8">
 <title>Account, Personal trainer</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#1746d1"><link rel="icon" href="/icon-192.png">
+<meta name="theme-color" content="#1746d1"><link rel="icon" href="/icon-192.png"><link rel="apple-touch-icon" href="/icon-180.png"><link rel="manifest" href="/manifest.webmanifest">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/vercel.css">
-</head><body>
+</head><body class="panel">
 <main><div class="blue"><h1>Account</h1><p class="mut" id="who">Carico</p></div>
 <section id="pw" hidden><h2>Cambia password</h2><p class="mut" id="must" hidden>Stai usando una password provvisoria: scegline una tua per continuare.</p>
 <form id="pf"><input id="un" autocomplete="username" hidden><p><label for="old">Password attuale</label><input class="in" id="old" type="password" autocomplete="current-password" required></p>
 <p><label for="new1">Nuova password, almeno 10 caratteri</label><input class="in" id="new1" type="password" autocomplete="new-password" minlength="10" required></p>
 <p><button class="btn go">Salva password</button></p></form></section>
-<section id="ad" hidden><h2>Utenti</h2><div id="list"></div>
-<form id="nf"><p><label for="nu">Nuovo utente</label><input class="in" id="nu" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="es. marco.rossi" required></p><p><button class="btn go">Crea utente</button></p></form></section>
-<p id="back" hidden><a class="btn lnkb" href="/">Torna all'app</a></p></main>
+<div class="row foot" id="nav" hidden><a class="btn" id="back" href="/">Indietro</a><button class="btn red" id="out">Esci</button></div></main>
 <dialog id="dlg"></dialog><div id="toast" role="status"></div>
-<script src="/account.js"></script></body></html>
+<script src="/ui.js"></script>
+<script src="/account.js"></script>
+</body></html>

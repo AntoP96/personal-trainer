@@ -69,14 +69,15 @@
   const services = { db, downloads, sample, user: { id: async () => uid } };
   window.claude = { use: async (n) => services[n] || null };
   window.PT = {
+    info() { try { return JSON.parse(localStorage.getItem('pt-me')) || {}; } catch { return {}; } },
+    panel() { return { admin: ['Pannello admin', '/admin.html'], trainer: ['Le persone che segui', '/trainer.html'] }[this.info().role]; },
     noauth: 'Dati salvati solo su questo dispositivo.',
     coach: 'Il coach non è attivo: aggiungi ANTHROPIC_API_KEY nelle variabili di Vercel. Il resto dell\'app funziona lo stesso.',
-    account() { location.href = '/account.html'; },
     async logout(pending) {
       const t = document.getElementById('toast'), say = (m) => { t.textContent = m; t.classList.add('on'); setTimeout(() => t.classList.remove('on'), 4000); };
       if (pending) return say('Ci sono dati non ancora salvati online. Riprova tra poco, con la rete attiva.');
       try { await call('/api/login', { method: 'DELETE' }); } catch { return say('Serve la connessione per uscire.'); }
-      localStorage.removeItem('pt-auth'); localStorage.removeItem('pt-v1'); location.replace('/login.html');
+      for (const k of ['pt-auth', 'pt-v1', 'pt-me']) localStorage.removeItem(k); location.replace('/login.html');
     },
   };
 })();
