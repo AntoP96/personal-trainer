@@ -1,5 +1,5 @@
 // Uso offline: rete per prima, copia salvata se la palestra non prende. I dati (/api) non passano mai da qui.
-const CACHE = 'pt-11';
+const CACHE = 'pt-14';
 const FILES = ['/', '/login.html', '/login.js', '/account.html', '/account.js', '/ui.js', '/admin.html', '/admin.js', '/admin.css', '/trainer.html', '/trainer.js', '/boot.js', '/claude-shim.js', '/data.js', '/engine.js', '/poses.js', '/figure.js', '/store.js', '/chat.js', '/push.js', '/program.js', '/feedback.html', '/feedback.js', '/app.js', '/style.css', '/vercel.css', '/manifest.webmanifest', '/inter.woff2', '/space-grotesk.woff2', '/logo.svg', '/favicon.svg', '/favicon.ico', '/icon-180.png', '/icon-192.png', '/icon-512.png', '/badge-96.png'];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((k) => Promise.all(k.filter((x) => x !== CACHE).map((x) => caches.delete(x)))).then(() => self.clients.claim())));

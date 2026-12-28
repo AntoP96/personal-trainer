@@ -39,4 +39,4 @@
 .adm thead{display:table-header-group}.adm tr,#ut tr{display:table-row}.adm th,.adm td,.adm td.sm{padding:10px 14px;text-align:left;font-size:15px;color:var(--ink);border-top:1px solid var(--line)}.adm td.sm:empty{display:table-cell}.adm td.sm[data-l]::before{content:none}
 .adm th{border:0;font-weight:500;font-size:14px;color:var(--mut);background:var(--soft)}.adm th button{color:inherit;font-weight:inherit;min-height:28px}.adm th[aria-sort] button{color:var(--ink);font-weight:600}.adm tbody tr:hover{background:light-dark(#f7f7f9,#2d2f35)}.nm{font-size:15px}#ut .ck{display:table-cell;width:48px}.ck input{width:18px;height:18px}
 .adm dialog{max-width:460px;height:100vh;max-height:none;margin:0 0 0 auto;border-radius:0}.adm dialog>.top{padding:20px 20px 10px}.adm dialog #sb{padding:0 20px 30px}}
-.adm .card>.tools{margin-top:12px}.adm .push .btn{max-width:360px;background:var(--panel);border:1px solid var(--line)}#tl .it{min-height:0;padding:0}
+.adm .card>.tools{margin-top:12px}.adm .push{margin:0}.adm .push .btn{max-width:320px;background:var(--act);color:var(--on)}#tl .it{min-height:0;padding:0}

@@ -21,6 +21,27 @@ const Push = (() => {
   async function sync() { try { if (await current() && Notification.permission === 'granted') await call('POST', (await subscribe()).toJSON()); } catch { /* alla prossima apertura */ } }
   async function off() { try { const s = await current(); if (!s) return; await call('DELETE', { endpoint: s.endpoint }).catch(() => {}); await s.unsubscribe(); } catch { /* niente da togliere */ } }
 
+  // Da chiamare dopo un tocco: il telefono mostra la sua richiesta solo così
+  async function turnOn() {
+    try {
+      if (await Notification.requestPermission() !== 'granted') return '';
+      const r = await call('POST', { ...(await subscribe()).toJSON(), test: true });
+      return r.sent ? 'Ti ho mandato una notifica di prova.' : 'Notifiche attivate, ma la prova non è partita. Disattiva e riprova.';
+    } catch (e) { return e.message === 'Nessuna connessione' ? 'Serve la connessione. Riprova.' : 'Non sono riuscito ad attivarle. Riprova.'; }
+  }
+  // All'apertura le propone una volta. Con "Non ora" lo richiede dopo 14 giorni, mai se sono già state negate.
+  function ask(why) {
+    const install = ios && !home && !can; let last = 0; try { last = +localStorage.getItem('pt-ask') || 0; } catch { /* memoria non disponibile */ }
+    if ((!install && (!can || Notification.permission !== 'default')) || Date.now() - last < 14 * 864e5 || document.querySelector('dialog[open]')) return;
+    const later = mk('button', { className: 'btn', textContent: install ? 'Ho capito' : 'Non ora' }), go = mk('button', { className: 'btn go', textContent: 'Attiva le notifiche' }), text = mk('p', { role: 'status', textContent: install ? 'Su iPhone le notifiche arrivano solo nell\'app aggiunta alla schermata Home. In Safari tocca Condividi, poi Aggiungi alla schermata Home, ed entra da lì.' : why });
+    const d = mk('dialog', { className: 'ask' }, mk('h2', { textContent: install ? 'Aggiungi FORENTRA alla Home' : 'Vuoi ricevere le notifiche?' }), text, install ? null : go, later);
+    d.setAttribute('aria-label', 'Notifiche');
+    d.onclose = () => { try { localStorage.setItem('pt-ask', Date.now()); } catch { /* lo richiederà */ } d.remove(); };
+    later.onclick = () => d.close();
+    go.onclick = async () => { go.disabled = true; const m = await turnOn(); dispatchEvent(new Event('pt-push')); if (!m) return d.close(); text.textContent = m; go.remove(); later.textContent = 'Chiudi'; };
+    document.body.append(d); d.showModal();
+  }
+
   function box() {
     const node = mk('div', { className: 'push' }); let said = '';
     const show = async () => {
@@ -30,16 +51,13 @@ const Push = (() => {
       const on = Notification.permission === 'granted' && await current(), b = mk('button', { className: on ? 'lnk' : 'btn', textContent: on ? 'Disattiva' : 'Attiva le notifiche' });
       b.onclick = async () => {
         b.disabled = true; said = '';
-        try {
-          if (on) await off();
-          else if (await Notification.requestPermission() === 'granted') { const r = await call('POST', { ...(await subscribe()).toJSON(), test: true }); said = r.sent ? 'Ti ho mandato una notifica di prova.' : 'Notifiche attivate, ma la prova non è partita. Disattiva e riprova.'; }
-        } catch (e) { said = e.message === 'Nessuna connessione' ? 'Serve la connessione. Riprova.' : 'Non sono riuscito ad attivarle. Riprova.'; }
+        if (on) await off(); else said = await turnOn();
         show();
       };
       node.replaceChildren(...[on ? mk('div', { className: 'top' }, text('Notifiche attive su questo dispositivo'), b) : b, msg].filter(Boolean));
     };
-    show(); return node;
+    addEventListener('pt-push', show); show(); return node;
   }
   const badge = (n) => { try { (n ? navigator.setAppBadge?.(n) : navigator.clearAppBadge?.())?.catch(() => {}); } catch { /* non supportato */ } };
-  return { box, sync, off, badge };
+  return { box, ask, sync, off, badge };
 })();

@@ -58,10 +58,14 @@ async function manage(u) {
   const own = u.id === me.id, role = el('select'), tr = el('select'), w = field('mt', 'Trainer', tr), last = el('div', {}, el('p', { className: 'mut', textContent: 'Carico' }));
   options(role, Object.entries(ROLE), u.role); options(tr, trainers().filter(([k]) => k !== u.id), u.trainer_id || '');
   const mine = all.filter((x) => x.trainer_id === u.id);
-  const info = facts([['Stato', STATE[state(u)][0]], ['Ruolo', ROLE[u.role]], ['Trainer', nameOf(u.trainer_id) || 'nessuno'], ...(u.role === 'trainer' ? [['Segue', mine.map((x) => x.username).join(', ') || 'nessuno']] : []), ['Allenamenti', String(u.sessions)], ['Ultimo allenamento', dt(u.last_session)], ['Ultimo accesso', when(u.last_login)], ['Creato il', dt(u.created)]]);
-  dialog(u.username, [info, ...(own ? [w, 'Questo è il tuo account: ruolo e stato può cambiarli solo un altro admin.'] : [field('mr', 'Ruolo', role), w, ...(mine.length ? ['Se cambi ruolo, le persone che segue restano senza trainer.'] : [])])], own ? [['Salva trainer', 'go', () => patch({ id: u.id, role: 'admin', trainer_id: tr.value || null }, 'Salvato')], ['Cambia nome utente', '', () => rename(u)], ['Chiudi', '', null]] : [
+  const info = facts([['Stato', STATE[state(u)][0]], ['Ruolo', ROLE[u.role]], ['Trainer', nameOf(u.trainer_id) || 'nessuno'], ...(u.role === 'trainer' ? [['Segue', mine.map((x) => x.username).join(', ') || 'nessuno']] : []), ['Allenamenti', String(u.sessions)], ['Ultimo allenamento', dt(u.last_session)], ['Ultimo accesso', when(u.last_login)], ['Notifiche', u.devices ? `attive su ${n(u.devices, 'dispositivo', 'dispositivi')}` : 'non attive'], ['Creato il', dt(u.created)]]);
+  const testPush = ['Invia notifica di prova', '', async () => {
+    if (!u.devices) return dialog('Notifiche non attive', [`${own ? 'Non le hai' : u.username + ' non le ha'} ancora attivate su nessun telefono. Si attivano dal telefono: all'apertura dell'app, oppure in Coach con "Attiva le notifiche".`], [['Chiudi', '', null]]);
+    const r = await api('/api/users', 'PATCH', { id: u.id, test: true }); if (r) { toast(r.sent ? `Inviata a ${n(r.sent, 'dispositivo', 'dispositivi')} su ${r.devices}` : 'Non inviata: il telefono non è più raggiungibile. Va riattivata da lì.'); load(); }
+  }];
+  dialog(u.username, [info, ...(own ? [w, 'Questo è il tuo account: ruolo e stato può cambiarli solo un altro admin.'] : [field('mr', 'Ruolo', role), w, ...(mine.length ? ['Se cambi ruolo, le persone che segue restano senza trainer.'] : [])])], own ? [testPush, ['Salva trainer', 'go', () => patch({ id: u.id, role: 'admin', trainer_id: tr.value || null }, 'Salvato')], ['Cambia nome utente', '', () => rename(u)], ['Chiudi', '', null]] : [
     ['Salva ruolo e trainer', 'go', () => patch({ id: u.id, role: role.value, trainer_id: tr.value || null }, 'Salvato')],
-    ['Cambia nome utente', '', () => rename(u)],
+    testPush, ['Cambia nome utente', '', () => rename(u)],
     ['Nuova password provvisoria', '', () => confirmTo(`Nuova password per ${u.username}?`, 'Quella attuale smette subito di funzionare e viene disconnesso da tutti i dispositivi.', 'Genera password', async () => { const r = await patch({ id: u.id, reset: true }); if (r) showTemp(r); })],
     ['Disconnetti da tutti i dispositivi', '', () => patch({ id: u.id, revoke: true }, `${u.username} dovrà rientrare con la sua password`)],
     [u.active ? 'Disattiva account' : 'Riattiva account', '', () => patch({ id: u.id, active: !u.active }, u.active ? 'Account disattivato' : 'Account riattivato')],
@@ -177,5 +181,5 @@ $('add').onclick = create; $('q').oninput = $('fr').onchange = $('fs').onchange 
   options($('fr'), [['', 'Tutti i ruoli'], ...Object.entries(ROLE)]); options($('fs'), FILT); options($('ao'), [['', 'Tutti gli esiti'], ['1', 'Entrati'], ['0', 'Rifiutati']]);
   options($('td'), [['', 'Tutte'], ['0', 'Aperte'], ['1', 'Chiuse']], '0'); $('pbox').append(Push.box()); Push.sync();
   const route = () => { const h = location.hash.slice(1); tab(['home', 'users', 'access', 'audit', 'tickets'].includes(h) ? h : 'home'); };
-  await load(); route(); addEventListener('hashchange', route);
+  await load(); route(); Push.ask('Ti avviso quando arriva una nuova segnalazione.'); addEventListener('hashchange', route);
 })();

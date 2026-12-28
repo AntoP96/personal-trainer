@@ -1,5 +1,6 @@
 import { USERNAME, cleanName, hashPassword, json, newId, readJson, route, tempPassword } from '../lib/auth.js';
 import { query, tx } from '../lib/db.js';
+import { notify, originOf } from '../lib/push.js';
 
 const ROLES = ['admin', 'trainer', 'user'], LABEL = { admin: 'Admin', trainer: 'Trainer', user: 'Utente' };
 const okTrainer = async (q, id) => id === null || (typeof id === 'string' && (await q("SELECT 1 FROM pt_users WHERE id = $1 AND role = 'trainer'", [id])).rowCount === 1);
@@ -11,7 +12,8 @@ const audit = (q, admin, action, target, detail = '') => q('INSERT INTO pt_audit
 // Gestione utenti, solo per l'admin. Mostra quanti allenamenti ha ciascuno e quando, non il contenuto.
 export const GET = route(async () => {
   const { rows } = await query(`SELECT u.id, u.username, u.role, u.trainer_id, u.active, u.must_change, u.last_login, u.created,
-      COALESCE(s.n, 0) AS sessions, s.last AS last_session
+      COALESCE(s.n, 0) AS sessions, s.last AS last_session,
+      (SELECT count(*)::int FROM pt_push p WHERE p.user_id = u.id) AS devices
     FROM pt_users u LEFT JOIN (SELECT user_id, count(*)::int AS n,
         max(CASE WHEN body->'done' = 'true'::jsonb AND jsonb_typeof(body->'start') = 'number' THEN (body->>'start')::numeric END)::float8 AS last
       FROM pt_docs WHERE path LIKE 'lists/sessions/%' AND NOT body ? 'del' GROUP BY user_id) s ON s.user_id = u.id
@@ -37,6 +39,12 @@ export const PATCH = route(async (request, admin) => {
   const ids = Array.isArray(b?.ids) ? [...new Set(b.ids)] : [b?.id];
   if (!b || !ids.length || ids.length > 200 || !ids.every((x) => typeof x === 'string')) return bad('Richiesta non valida');
   const many = Array.isArray(b.ids);
+  // Notifica di prova: dice quanti dispositivi l'hanno accettata
+  if (!many && b.test === true) {
+    const { rows: [d] } = await query('SELECT count(*)::int AS n FROM pt_push p JOIN pt_users u ON u.id = p.user_id AND u.active WHERE p.user_id = $1', [b.id]);
+    const sent = d.n ? await notify(b.id, originOf(request), { title: 'Notifica di prova', body: `Inviata da ${admin.username}. Se la leggi, funziona tutto.`, url: '/', tag: 'prova' }) : 0;
+    return json({ ok: true, devices: d.n, sent });
+  }
   // Cambia il nome con cui si accede. Password, dati e sessioni aperte restano gli stessi.
   if (!many && 'username' in b) {
     const name = cleanName(b.username);

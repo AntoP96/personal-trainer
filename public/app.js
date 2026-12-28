@@ -2,7 +2,7 @@
 const $=s=>document.querySelector(s),app=$('#app'),sheet=$('#sheet'),restEl=$('#rest');
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const I=p=>`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${p}</svg>`;
-const IC={oggi:I('<path d="M3 9v6M6 6v12M18 6v12M21 9v6M6 12h12"/>'),es:I('<path d="M4 6h16M4 12h16M4 18h10"/>'),st:I('<path d="M12 7v5l3 2M4 12a8 8 0 1 0 3-6L4 8M4 4v4h4"/>'),pr:I('<path d="M4 19V5M4 19h16M8 15l4-5 3 3 5-7"/>'),co:I('<path d="M4 5h16v11H10l-5 4v-4H4z"/>'),me:I('<circle cx="12" cy="8" r="4"/><path d="M4.500 20.500c.6-4 3.700-6 7.500-6s6.900 2 7.500 6"/>'),x:I('<path d="M6 6l12 12M18 6L6 18"/>'),r:I('<path d="M9 5l7 7-7 7"/>'),bin:I('<path d="M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13"/>')};
+const IC={oggi:I('<path d="M3 9v6M6 6v12M18 6v12M21 9v6M6 12h12"/>'),es:I('<path d="M4 6h16M4 12h16M4 18h10"/>'),st:I('<path d="M12 7v5l3 2M4 12a8 8 0 1 0 3-6L4 8M4 4v4h4"/>'),pr:I('<path d="M4 19V5M4 19h16M8 15l4-5 3 3 5-7"/>'),co:I('<path d="M4 5h16v11H10l-5 4v-4H4z"/>'),adm:I('<path d="M12 2.500l8 3v6c0 5-3.300 8.300-8 10-4.700-1.700-8-5-8-10v-6z"/><circle cx="12" cy="9.500" r="2.300"/><path d="M8.200 16.300c.5-2 1.900-3 3.800-3s3.300 1 3.800 3"/>'),ppl:I('<circle cx="9" cy="8" r="3.500"/><path d="M2.500 20c0-3.600 2.900-6 6.500-6s6.500 2.400 6.500 6M16 4.800a3.500 3.500 0 0 1 0 6.400M18 14.500c2.200.8 3.500 2.800 3.500 5.500"/>'),me:I('<circle cx="12" cy="8" r="4"/><path d="M4.500 20.500c.6-4 3.700-6 7.500-6s6.900 2 7.500 6"/>'),x:I('<path d="M6 6l12 12M18 6L6 18"/>'),r:I('<path d="M9 5l7 7-7 7"/>'),bin:I('<path d="M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13"/>')};
 const D=()=>Store.d,P=()=>D().profile;
 const done=()=>Object.values(D().sessions).filter(s=>s.done).sort((a,b)=>b.start-a.start);
 const active=()=>Object.values(D().sessions).filter(s=>!s.done).sort((a,b)=>b.start-a.start)[0];
@@ -30,10 +30,10 @@ const keep=f=>{const y=$('#sb')?.scrollTop||0;f();const b=$('#sb');if(b)b.scroll
 const head=t=>`<div class="top"><h3>${esc(t)}</h3><button class="ib" data-a="close" aria-label="Chiudi">${IC.x}</button></div><!--b-->`;
 sheet.addEventListener('click',e=>{if(e.target===sheet)sheet.close()});sheet.addEventListener('close',()=>{sheet.innerHTML='';document.documentElement.classList.remove('lock')});
 
-const pnl=()=>{const p=self.PT?.panel();return p?`<button class="pnl" data-a="panel">${esc(p[0])}</button>`:''};
+const pnl=()=>{const p=self.PT?.panel();return p?`<button class="ib pnl" data-a="panel" aria-label="${esc(p[0])}" title="${esc(p[0])}">${self.PT.info().role==='admin'?IC.adm:IC.ppl}</button>`:''};
 // ---- profilo
 function vForm(){const f=form,first=!P();const g=(t,h,c)=>`<div class="fld"><b>${t}</b>${h?`<br><small>${h}</small>`:''}${c}</div>`,ch=(k,o)=>`<div class="chips">${o.map(([v,l])=>press(k+':'+v,'pf',l,Array.isArray(f[k])?f[k].includes(v):String(f[k])===String(v))).join('')}</div>`;
- return`<div class="blue">${pnl()}<div class="top"><h1>${first?'Benvenuto in FORENTRA':'Il tuo profilo'}</h1>${first?'':`<button class="ib" data-a="pfx" aria-label="Chiudi">${IC.x}</button>`}</div><p class="mut">${first?'Rispondi una volta sola. Poi scheda e carichi si adattano a ogni serie che fai.':'Le modifiche valgono dalla prossima seduta.'}</p>${first?`<div style="height:200px"><svg viewBox="${vb(BY.latpull)}" class="fig" data-fig="latpull">${figure(BY.latpull,.6)}</svg></div>`:''}</div>
+ return`<div class="blue"><div class="top"><h1>${first?'Benvenuto in FORENTRA':'Il tuo profilo'}</h1><span class="tk">${pnl()}${first?'':`<button class="ib" data-a="pfx" aria-label="Chiudi">${IC.x}</button>`}</span></div><p class="mut">${first?'Rispondi una volta sola. Poi scheda e carichi si adattano a ogni serie che fai.':'Le modifiche valgono dalla prossima seduta.'}</p>${first?`<div style="height:200px"><svg viewBox="${vb(BY.latpull)}" class="fig" data-fig="latpull">${figure(BY.latpull,.6)}</svg></div>`:''}</div>
  ${g('Obiettivo','',ch('goal',Object.entries(GO)))}${g('Esperienza in palestra','',ch('level',LV.map((l,i)=>[i,l])))}
  ${g('Giorni a settimana','',ch('days',[2,3,4,5,6].map(n=>[n,n])))}${g('Durata di una seduta','',ch('min',[30,45,60,75,90].map(n=>[n,n+' min'])))}
  ${g('Peso corporeo','Serve a stimare i primi carichi.',`<p><input class="in" id="pf-kg" inputmode="decimal" placeholder="Es. 78" aria-label="Peso corporeo in kg" value="${esc(f.kg)}"></p>`)}
@@ -244,7 +244,7 @@ function mountChat(){if(tab!=='co'||!$('#chat'))return;const fresh=!chat;if(self
 async function unread(now){if(document.hidden||!now&&Date.now()-newsT<3e4)return;newsT=Date.now();const n=await Chat.count();if(!n)return;news=n;Push.badge(n.mine+Object.values(n.clients).reduce((a,b)=>a+b,0));badges()}
 function badges(){const b=document.querySelector('#tabs [data-v=co]');if(b){b.querySelector('.bdg')?.remove();if(news.mine&&tab!=='co')b.insertAdjacentHTML('beforeend',`<span class="bdg">${news.mine}<span class="vh"> messaggi nuovi</span></span>`)}
  const c=Object.values(news.clients).reduce((a,b)=>a+b,0),f=document.querySelector('.pfi');if(f){f.querySelector('.bdg')?.remove();if(c)f.insertAdjacentHTML('beforeend',`<span class="bdg">${c}<span class="vh"> messaggi nuovi dalle persone che segui</span></span>`)}
- const p=document.querySelector('.pnl');if(p){p.textContent=self.PT.panel()[0]+(c?`, ${c} ${c===1?'messaggio nuovo':'messaggi nuovi'}`:'')}}
+ const p=document.querySelector('.pnl');if(p){p.querySelector('.bdg')?.remove();if(c)p.insertAdjacentHTML('beforeend',`<span class="bdg">${c}<span class="vh"> messaggi nuovi</span></span>`)}}
 document.addEventListener('visibilitychange',()=>unread());
 
 // ---- suono, schermo, recupero
@@ -271,7 +271,7 @@ function render(){if(!form&&!P()&&!Store.loaded&&!noauth&&!waited){app.innerHTML
 const togg=(a,v)=>a.includes(v)?a.filter(x=>x!==v):[...a,v];
 const A={close(){sheet.close()},bkx:backup,logout(){self.PT.logout(Store.pending)},account(){A.leave('/account.html')},panel(){A.leave(PT.panel()[1])},async leave(u){for(let i=0;i<15&&Store.pending;i++)await new Promise(r=>setTimeout(r,200));location.href=u},tab(v){tab=v;render();if(v!=='co')scrollTo(0,0);unread()},
  pf(){form=structuredClone(P());render();scrollTo(0,0)},pfx(){form=null;render()},
- pfs(){form.kg=nval($('#pf-kg').value);if(form.kg<30||form.kg>300){$('#pf-kg').focus();return toast('Scrivi il tuo peso in kg')}if(!form.eq.length)return toast('Scegli almeno un tipo di attrezzatura');const w=okKg(form.kg),newW=!P()||w!==P().kg||!wts().length;Store.profile(form);if(newW&&w)setWt(w,Date.now());form=null;delete D().opts.draft;Store.local();today={};tab='oggi';render();scrollTo(0,0)},
+ pfs(){form.kg=nval($('#pf-kg').value);if(form.kg<30||form.kg>300){$('#pf-kg').focus();return toast('Scrivi il tuo peso in kg')}if(!form.eq.length)return toast('Scegli almeno un tipo di attrezzatura');const w=okKg(form.kg),newW=!P()||w!==P().kg||!wts().length;Store.profile(form);if(newW&&w)setWt(w,Date.now());form=null;delete D().opts.draft;Store.local();today={};tab='oggi';render();scrollTo(0,0);setTimeout(()=>askPush(),600)},
  ssopen(){vSuper()},ssadd(v){addSuper(SUPER.find(s=>s.id===v).a)},ssnew(){pickList('ss1','Primo esercizio')},ss1(v){pickList('ss2','Secondo esercizio',{one:v,no:[v],sub:'Con '+BY[v].n+'. In alto trovi gli abbinamenti più adatti.',pref:prefer([v])})},ss2(v){addSuper([pk.one,v])},
  pair(v){const it=today.plan.items[v],g=it.ss?today.plan.items.filter(i=>i.ss===it.ss).map(i=>i.ex):[it.ex];pickList('pair2','Abbina a '+BY[it.ex].n,{g,no:g,pref:prefer(g)})},pair2(v){addToday([...pk.g,v]);sheet.close();render();toast('Superserie creata')},
  unpair(v){const g=today.plan.items[v].ss,ids=today.plan.items.filter(i=>i.ss===g).map(i=>i.ex);today.adds=[...(today.adds||[]).filter(a=>!ids.every(i=>a.includes(i))),...ids.map(i=>[i])];for(const i of today.plan.items)if(i.ss===g)delete i.ss;sheet.close();render()},
@@ -317,8 +317,9 @@ let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(charts,150)
 Store.on(k=>{if(k==='sync'){document.querySelectorAll('.sync').forEach(n=>n.outerHTML=sync());return}
  if(k==='noauth')noauth=true;let force=false;if(k==='data'){delete today.plan;today.adds=(today.adds||[]).filter(g=>g.every(i=>BY[i]));if(form&&P()&&!app.querySelector('[data-a=pfx]')){form=null;force=true}}
  const f=document.activeElement,typing=f&&/INPUT|TEXTAREA|SELECT/.test(f.tagName);
- if(force||(!typing&&!sheet.open&&!(form&&app.querySelector('.fld')))){const y=scrollY;render();scrollTo(0,y)}});
+ if(force||(!typing&&!sheet.open&&!(form&&app.querySelector('.fld')))){const y=scrollY;render();scrollTo(0,y)}if(k==='data'&&!typing)setTimeout(()=>askPush(),600)});
 if(active()&&Date.now()-active().start<6*36e5&&P())tab='oggi';
 const byHash=()=>{if(location.hash!=='#co')return false;history.replaceState(null,'','/');if(!P())return false;tab='co';return true};byHash();addEventListener('hashchange',()=>{if(byHash()){sheet.close();render();chat?.start();unread(true)}});
-render();Store.connect();unread();Push.sync();
+const askPush=()=>{const i=self.PT?.info();if(P()&&!form&&!active()&&i&&(i.trainer||i.role!=='user'))Push.ask(i.role==='admin'?'Ti avviso quando arriva una segnalazione o un messaggio del tuo trainer.':i.role==='trainer'?'Ti avviso quando ti scrive una persona che segui.':'Ti avviso quando il tuo trainer ti scrive o aggiorna la scheda.')};
+render();Store.connect();unread();Push.sync();askPush();
 }

@@ -121,4 +121,4 @@ async function client(id) {
   scrollTo(0, 0);
 }
 const go = () => { const l = /^#l-([0-9a-f]{24})$/.exec(location.hash); if (l) return live(l[1]); const g = /^#p-([0-9a-f]{24})$/.exec(location.hash); if (g) return program(g[1]); const t = /^#m-([0-9a-f]{24})$/.exec(location.hash); if (t) return talk(t[1]); const m = /^#c-([0-9a-f]{24})$/.exec(location.hash); return m ? client(m[1]) : list(); };
-(async () => { if (await enter('trainer')) { addEventListener('hashchange', go); go(); Push.sync(); } })();
+(async () => { if (await enter('trainer')) { addEventListener('hashchange', go); go(); Push.sync(); Push.ask('Ti avviso quando ti scrive una persona che segui.'); } })();
